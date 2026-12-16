@@ -11,10 +11,23 @@ import type {
   GameMode,
   ModeStats,
   SkillMetric,
+  SubjectId,
+  VnSpellingGroup,
 } from '@/engine/types';
+
+export const DEFAULT_VN_SPELLING_GROUPS: VnSpellingGroup[] = [
+  'rule_ck_ggh_ngngh',
+  'south_hoi_nga',
+  'south_d_gi',
+  'south_tr_ch',
+  'south_s_x',
+  'south_coda_n_ng',
+  'south_coda_t_c',
+];
 
 export interface AppState {
   route: AppRoute;
+  activeSubject: SubjectId;
   activeMode: GameMode | null;
   settings: AppSettings;
   skillMetrics: Record<string, SkillMetric>;
@@ -25,6 +38,7 @@ export interface AppState {
   todaySessionsDate: string | null;
   modeStats: Partial<Record<GameMode, ModeStats>>;
   setRoute: (route: AppRoute) => void;
+  setActiveSubject: (subject: SubjectId) => void;
   setActiveMode: (mode: GameMode | null) => void;
   updateSettings: (partial: Partial<AppSettings>) => void;
   recordAnswerMetric: (
@@ -51,6 +65,10 @@ const DEFAULT_SETTINGS: AppSettings = {
   dailyGoalSessions: 2,
   soundEnabled: true,
   speechEnabled: false,
+  vnLevel: 'hk1-mid',
+  vnSpellingGroups: DEFAULT_VN_SPELLING_GROUPS,
+  vnSightFlashMode: 'always',
+  vnAutoSpeak: true,
 };
 
 function computeNextStreak(
@@ -77,6 +95,7 @@ export const useAppStore = create<AppState>()(
   persist(
     (set) => ({
       route: 'home',
+      activeSubject: 'math',
       activeMode: null,
       settings: DEFAULT_SETTINGS,
       skillMetrics: {},
@@ -87,6 +106,7 @@ export const useAppStore = create<AppState>()(
       todaySessionsDate: null,
       modeStats: {},
       setRoute: (route) => set({ route }),
+      setActiveSubject: (activeSubject) => set({ activeSubject }),
       setActiveMode: (activeMode) => set({ activeMode }),
       updateSettings: (partial) =>
         set((state) => ({
@@ -157,6 +177,7 @@ export const useAppStore = create<AppState>()(
     {
       name: 'renphanxa-storage-v1',
       partialize: (state) => ({
+        activeSubject: state.activeSubject,
         settings: state.settings,
         skillMetrics: state.skillMetrics,
         streakDays: state.streakDays,
@@ -168,12 +189,20 @@ export const useAppStore = create<AppState>()(
       }),
       merge: (persistedState, currentState) => {
         const persisted = persistedState as Partial<AppState> | undefined;
+        const mergedGroups =
+          persisted?.settings?.vnSpellingGroups &&
+          persisted.settings.vnSpellingGroups.length > 0
+            ? persisted.settings.vnSpellingGroups
+            : DEFAULT_VN_SPELLING_GROUPS;
+
         return {
           ...currentState,
           ...persisted,
+          activeSubject: persisted?.activeSubject ?? 'math',
           settings: {
             ...DEFAULT_SETTINGS,
             ...persisted?.settings,
+            vnSpellingGroups: mergedGroups,
           },
           totalStars: persisted?.totalStars ?? 0,
           todaySessionsCount: persisted?.todaySessionsCount ?? 0,

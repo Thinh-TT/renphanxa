@@ -5,3 +5,8 @@ export { QuickMathCardSVG } from './QuickMathCardSVG';
 export { ShapeCanvasSVG } from './ShapeCanvasSVG';
 export { TenFrameSVG } from './TenFrameSVG';
 export type { TenFrameVisualState } from './TenFrameSVG';
+export { BlendingCard } from './vn/BlendingCard';
+export { SentenceCard } from './vn/SentenceCard';
+export { SightReadingCard } from './vn/SightReadingCard';
+export { SpellingCard } from './vn/SpellingCard';
+export { VnIllustrationSVG } from './vn/VnIllustrationSVG';

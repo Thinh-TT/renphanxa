@@ -1,4 +1,4 @@
-# Tài Liệu Đặc Tả Sản Phẩm (PRD): Toán Phản Xạ Lớp 1
+# Tài Liệu Đặc Tả Sản Phẩm (PRD): Rèn Phản Xạ — Toán & Tiếng Việt Lớp 1
 
 ## 1. Tổng quan & Mục tiêu
 
@@ -12,7 +12,9 @@
 
   * **Người quản lý:** Phụ huynh hoặc người hướng dẫn cấu hình phạm vi bài tập và theo dõi điểm yếu của bé.
 
-* **Mục tiêu cốt lõi:** Rèn tư duy phản xạ tính nhẩm không đếm ngón tay, nhận diện nhanh số lượng theo cụm (Subitizing), tách gộp mốc tròn 10 (Number Bonds) và phân loại gom nhóm hình học trong các phiên luyện ngắn 3–5 phút mỗi ngày.
+* **Mục tiêu cốt lõi:**
+  * **Toán lớp 1:** Rèn tư duy phản xạ tính nhẩm không đếm ngón tay, nhận diện nhanh số lượng theo cụm (Subitizing), tách gộp mốc tròn 10 (Number Bonds) và phân loại gom nhóm hình học.
+  * **Tiếng Việt lớp 1 (GDPT 2018 — HK1, giọng miền Nam):** Rèn phản xạ ghép vần & thanh điệu, luật chính tả (`c/k, g/gh, ng/ngh`) & cặp chính tả miền Nam (`hỏi/ngã`, `d/gi`, `tr/ch`, `s/x`, `-n/-ng`, `-t/-c`), đọc trơn qua hình và xếp từ thành câu ngắn trong các phiên luyện ngắn 3–5 phút mỗi ngày.
 
 * **Nguyên tắc thiết kế (Child-first):** Không quảng cáo, không pop-up, không chữ dài dòng, vùng chạm nút tối thiểu `56x56px` (ưu tiên `64px` trở lên cho nút đáp án), phản hồi âm thanh và hình ảnh tức thì, không phạt "Game Over" gây áp lực tiêu cực.
 
@@ -34,6 +36,24 @@
 * Số lượng hình thực tế vẽ trên `ShapeCanvasSVG` phải khớp 100% với đáp án đúng của câu hỏi.
 
 * Không lặp lại y hệt cùng một câu hỏi ở 2 lượt liên tiếp.
+
+## 2B. 4 Chế độ chơi Tiếng Việt Lớp 1 (HK1 — Giọng Miền Nam)
+
+* **3 mức trình độ HK1:** `hk1-early` (Đầu HK1: chữ cái, chữ ghép, tiếng mở), `hk1-mid` (Giữa–cuối HK1 — **mặc định**: học vần thông dụng, từ/câu ngắn), `hk1-late` (Cuối HK1–HK2: vần phức tạp, đọc nhanh & xếp câu 4–5 thẻ).
+
+| Chế độ (`mode`) | Cơ chế hiển thị | Tương tác của bé | Kỹ năng rèn luyện |
+| --- | --- | --- | --- |
+| **Ghép vần & Thanh điệu** (`vn-blending`) | Hiện tranh SVG phẳng + nút Loa + công thức 3 khối màu (`Âm đầu` + `Vần` + `Dấu thanh`). | 3 dạng: Điền vần (4 nút), Chọn dấu (6 nút dấu thanh màu sắc), Ghép mảnh (chạm âm đầu/vần/dấu vào khay). Sai lần 2: tách màu + đọc chậm *âm đầu → vần → tiếng*. | Nắm cấu trúc tiếng và ghép vần linh hoạt. |
+| **Thám tử chính tả** (`vn-spelling`) | Hiện tranh SVG + từ khuyết âm/vần/dấu + nút Loa. | Chọn 1 trong 2 nút đối lập lớn: luật bắt buộc (`c/k`, `g/gh`, `ng/ngh`) hoặc cặp dễ nhầm miền Nam (`hỏi/ngã`, `d/gi`, `tr/ch`, `s/x`, `-n/-ng`, `-t/-c`). Sai lần 2: tô sáng chữ `e/ê/i` hoặc hiện mẹo ngắn. | Phản xạ luật chính tả HK1 và sửa lỗi phát âm vùng miền. |
+| **Nhìn nhanh bắt chữ** (`vn-sight-reading`) | Hỗ trợ 2 hướng: `Hình → Chữ` (1 tranh + 4 từ) và `Chữ → Hình` (1 từ + 4 tranh SVG, tùy chọn ẩn sau `3s` + **Xem lại**). | Chạm thẻ từ hoặc thẻ tranh đúng; từ nhiễu dùng cặp gần âm/vần để ép đọc thật. Sai lần 2: tách màu `âm đầu – vần` từng tiếng + đọc mẫu. | Chuyển từ đánh vần sang đọc trơn nhanh. |
+| **Xếp câu & Đọc hiểu mini** (`vn-sentence`) | Tranh SVG minh họa + khay câu (3–5 thẻ từ xáo trộn) hoặc câu ngắn 1–2 dòng khuyết 1 từ. | Xếp câu: chạm lần lượt thẻ từ lên khay (chạm lại để gỡ) rồi bấm **Kiểm tra ✓**. Điền từ: chọn 1 trong 4 thẻ từ. Sai lần 2: khóa thẻ đầu câu viết hoa hoặc tô sáng từ khóa. | Tư duy trật tự câu và đọc hiểu câu ngắn. |
+
+### Quy tắc sinh đề an toàn cho Tiếng Việt
+
+* Từ vựng và câu ngắn bám sát chuẩn GDPT 2018, gần gũi với trẻ miền Nam; mọi tiếng trong `lexicon` phải khớp công thức `composeSyllable(onset, rime, tone) === targetSyllable`.
+* Đáp án nhiễu khác nhau đôi một, không trùng đáp án đúng; dạng `word-to-picture` đảm bảo 4 thẻ hình có `svgId` phân biệt.
+* Mọi `svgId` trong bộ từ vựng, chính tả và câu phải khớp 100% với bộ minh họa SVG phẳng nội bộ.
+* Không lặp lại cùng một từ/câu ở 2 lượt liên tiếp.
 
 ## 3. Cơ chế sinh đề thích ứng & Phản hồi
 
@@ -71,7 +91,9 @@
 
 * **Âm thanh không cần file ngoài:** Dùng **Web Audio API** tổng hợp âm thanh bằng `OscillatorNode` (nhẹ, không trễ khi chạy offline).
 
-* **Giọng đọc tiếng Việt (tùy chọn):** Tích hợp **Web Speech API** (`speechSynthesis`, ưu tiên giọng `vi-VN`) đọc câu hỏi ở chế độ Gom nhóm hình học hoặc khi bé bấm nút loa; có công tắc bật/tắt độc lập trong Cài đặt.
+* **Giọng đọc tiếng Việt (Hybrid Audio — ưu tiên giọng nữ miền Nam):**
+  * **Lớp 1 (Ưu tiên):** Gói file `.mp3` tĩnh nhẹ tại `public/audio/vi-south/` (tạo từ **VieNeu-TTS** giọng nữ miền Nam như *Thục Đoan / Mỹ Duyên*, nén `24kHz / 48kbps mono` và cache offline qua PWA `CacheFirst`). Gia đình có thể ghi đè bất kỳ file nào bằng giọng thu âm của mẹ/chị mà không cần sửa code.
+  * **Lớp 2 (Dự phòng):** Tự động fallback sang **Web Speech API** (`speechSynthesis`, ưu tiên giọng `vi-VN`) khi chưa có file tĩnh hoặc thiết bị không phát được MP3; luôn kèm hình minh họa SVG để bé chơi được ngay cả khi tắt loa.
 
 ## 5. Khu vực người lớn (Parent Zone)
 
@@ -87,7 +109,9 @@
 
   * Chọn số câu mỗi phiên (`10` hoặc `15`), bật/tắt âm thanh và giọng đọc.
 
-* **Dashboard Báo cáo nhanh:** Hiển thị chuỗi ngày luyện (streak), độ chính xác theo 4 chế độ và Top 5 dạng bài bé hay sai hoặc phản xạ chậm nhất, kèm nút reset dữ liệu.
+* **Trang chủ 2 môn dùng chung phần thưởng:** Trang chủ có 2 tab chuyển môn lớn (`Toán` | `Tiếng Việt`), dùng chung Hũ sao, Mục tiêu ngày và Chuỗi ngày (`streak`).
+
+* **Dashboard Báo cáo nhanh:** Hiển thị chuỗi ngày luyện (streak), bộ lọc môn (`Tất cả | Toán | Tiếng Việt`), độ chính xác theo 8 chế độ và Top 5 dạng bài bé hay sai hoặc phản xạ chậm nhất, kèm cài đặt trình độ HK1 & 7 nhóm chính tả miền Nam và nút reset dữ liệu.
 
 ## 6. Kiến trúc kỹ thuật, Triển khai 
 

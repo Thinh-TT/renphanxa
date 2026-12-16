@@ -1,6 +1,6 @@
 import { Star } from 'lucide-react';
 
-type ProgressAccent = 'sky' | 'emerald' | 'amber' | 'violet';
+type ProgressAccent = 'sky' | 'emerald' | 'amber' | 'violet' | 'rose' | 'teal';
 
 interface ProgressBarProps {
   current: number; // 1-based current question index (or completed count)
@@ -14,6 +14,8 @@ const FILL_CLASSES: Record<ProgressAccent, string> = {
   emerald: 'from-emerald-400 to-teal-400',
   amber: 'from-amber-400 to-orange-400',
   violet: 'from-violet-400 to-fuchsia-400',
+  rose: 'from-rose-400 to-pink-400',
+  teal: 'from-teal-400 to-emerald-400',
 };
 
 export function ProgressBar({

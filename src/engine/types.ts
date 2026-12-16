@@ -1,8 +1,45 @@
-export type GameMode =
+export type SubjectId = 'math' | 'vietnamese';
+
+export type MathGameMode =
   | 'subitizing'
   | 'number-bonds'
   | 'shape-grouping'
   | 'quick-math';
+
+export type VietnameseGameMode =
+  | 'vn-blending'
+  | 'vn-spelling'
+  | 'vn-sight-reading'
+  | 'vn-sentence';
+
+export type GameMode = MathGameMode | VietnameseGameMode;
+
+export type VnLevelSetting = 'hk1-early' | 'hk1-mid' | 'hk1-late';
+
+export type VnTone = 'ngang' | 'sac' | 'huyen' | 'hoi' | 'nga' | 'nang';
+
+export type VnSpellingGroup =
+  | 'rule_ck_ggh_ngngh'
+  | 'south_hoi_nga'
+  | 'south_d_gi'
+  | 'south_tr_ch'
+  | 'south_s_x'
+  | 'south_coda_n_ng'
+  | 'south_coda_t_c';
+
+export type VnSightFlashMode = 'always' | 'flash-3s';
+
+export type VnBlendingVariant = 'missing-rime' | 'missing-tone' | 'assemble-syllable';
+
+export type VnBlendingPreference = 'mixed' | VnBlendingVariant;
+
+export type VnSightVariant = 'picture-to-word' | 'word-to-picture';
+
+export type VnSightPreference = 'mixed' | VnSightVariant;
+
+export type VnSentenceVariant = 'order-words' | 'cloze-reading';
+
+export type VnSentencePreference = 'mixed' | VnSentenceVariant;
 
 export type NumberRangeSetting = '0-10' | '0-20-no-carry' | '0-20-carry' | '0-100-tens';
 
@@ -22,6 +59,10 @@ export interface AppSettings {
   dailyGoalSessions?: DailyGoalSetting;
   soundEnabled: boolean;
   speechEnabled: boolean;
+  vnLevel?: VnLevelSetting;
+  vnSpellingGroups?: VnSpellingGroup[];
+  vnSightFlashMode?: VnSightFlashMode;
+  vnAutoSpeak?: boolean;
 }
 
 export interface SkillMetric {
@@ -129,4 +170,87 @@ export interface Question {
   correctAnswer: number;
   choices: number[];
   visual?: QuestionVisual;
+}
+
+export interface VnBlendingVisual {
+  kind: 'vn-blending';
+  variant: VnBlendingVariant;
+  entryId: string;
+  word: string;
+  targetSyllable: string;
+  onset: string;
+  rime: string;
+  tone: VnTone;
+  svgId: string;
+  audioId: string;
+  targetAudioId: string;
+  onsetPool?: string[];
+  rimePool?: string[];
+  tonePool?: VnTone[];
+}
+
+export interface VnSpellingVisual {
+  kind: 'vn-spelling';
+  entryId: string;
+  group: VnSpellingGroup;
+  svgId: string;
+  audioId: string;
+  fullWord: string;
+  beforeBlank: string;
+  afterBlank: string;
+  triggerHighlight?: string;
+  ruleHint: string;
+}
+
+export interface VnSightImageChoice {
+  id: string;
+  word: string;
+  svgId: string;
+}
+
+export interface VnSyllablePart {
+  raw: string;
+  onset: string;
+  rimeWithTone: string;
+}
+
+export interface VnSightReadingVisual {
+  kind: 'vn-sight-reading';
+  variant: VnSightVariant;
+  entryId: string;
+  word: string;
+  svgId: string;
+  audioId: string;
+  syllableParts: VnSyllablePart[];
+  imageChoices?: VnSightImageChoice[];
+}
+
+export interface VnSentenceVisual {
+  kind: 'vn-sentence';
+  variant: VnSentenceVariant;
+  entryId: string;
+  svgId: string;
+  audioId: string;
+  tokens?: string[];
+  scrambledTokens?: string[];
+  acceptedOrders?: string[][];
+  beforeBlank?: string;
+  afterBlank?: string;
+  keywordHint?: string;
+}
+
+export type VnQuestionVisual =
+  | VnBlendingVisual
+  | VnSpellingVisual
+  | VnSightReadingVisual
+  | VnSentenceVisual;
+
+export interface VnQuestion {
+  id: string;
+  mode: VietnameseGameMode;
+  skillKey: string;
+  prompt: string;
+  correctAnswer: string;
+  choices: string[];
+  visual: VnQuestionVisual;
 }

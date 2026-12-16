@@ -115,7 +115,6 @@ export function ModePreviewSVG({ mode }: ModePreviewSVGProps) {
           stroke="#fcd34d"
           strokeWidth="2"
         />
-        {/* Red triangle */}
         <path
           d="M 24 14 L 35 32 Q 36 34 33 34 L 15 34 Q 12 34 13 32 Z"
           fill="#f43f5e"
@@ -123,7 +122,6 @@ export function ModePreviewSVG({ mode }: ModePreviewSVGProps) {
           strokeWidth="2"
           strokeLinejoin="round"
         />
-        {/* Blue circle */}
         <circle
           cx="49"
           cy="25"
@@ -133,7 +131,6 @@ export function ModePreviewSVG({ mode }: ModePreviewSVGProps) {
           strokeWidth="2"
         />
         <circle cx="45.5" cy="21.5" r="2.2" fill="rgba(255,255,255,0.5)" />
-        {/* Golden star */}
         <polygon
           points="36,35 39.5,43 48,43.5 41.5,49 43.5,57 36,52.5 28.5,57 30.5,49 24,43.5 32.5,43"
           fill="#facc15"
@@ -141,6 +138,130 @@ export function ModePreviewSVG({ mode }: ModePreviewSVGProps) {
           strokeWidth="2"
           strokeLinejoin="round"
         />
+      </svg>
+    );
+  }
+
+  if (mode === 'vn-blending') {
+    return (
+      <svg
+        viewBox="0 0 72 72"
+        className="h-16 w-16 shrink-0 select-none sm:h-18 sm:w-18"
+        aria-hidden="true"
+      >
+        <rect
+          x="4"
+          y="4"
+          width="64"
+          height="64"
+          rx="18"
+          fill="#ffe4e6"
+          stroke="#fda4af"
+          strokeWidth="2"
+        />
+        <rect x="11" y="21" width="22" height="30" rx="8" fill="#ffffff" stroke="#fb7185" strokeWidth="2" />
+        <text x="22" y="42" textAnchor="middle" className="fill-rose-600 text-[18px] font-black">
+          c
+        </text>
+        <text x="36" y="41" textAnchor="middle" className="fill-rose-400 text-[14px] font-black">
+          +
+        </text>
+        <rect x="39" y="21" width="22" height="30" rx="8" fill="#f43f5e" />
+        <text x="50" y="42" textAnchor="middle" className="fill-white text-[18px] font-black">
+          á
+        </text>
+      </svg>
+    );
+  }
+
+  if (mode === 'vn-spelling') {
+    return (
+      <svg
+        viewBox="0 0 72 72"
+        className="h-16 w-16 shrink-0 select-none sm:h-18 sm:w-18"
+        aria-hidden="true"
+      >
+        <rect
+          x="4"
+          y="4"
+          width="64"
+          height="64"
+          rx="18"
+          fill="#ccfbf1"
+          stroke="#5eead4"
+          strokeWidth="2"
+        />
+        <rect x="12" y="20" width="21" height="32" rx="8" fill="#ffffff" stroke="#14b8a6" strokeWidth="2" />
+        <text x="22.5" y="42" textAnchor="middle" className="fill-teal-700 text-[17px] font-black">
+          c
+        </text>
+        <rect x="39" y="20" width="21" height="32" rx="8" fill="#0d9488" />
+        <text x="49.5" y="42" textAnchor="middle" className="fill-white text-[17px] font-black">
+          k
+        </text>
+      </svg>
+    );
+  }
+
+  if (mode === 'vn-sight-reading') {
+    return (
+      <svg
+        viewBox="0 0 72 72"
+        className="h-16 w-16 shrink-0 select-none sm:h-18 sm:w-18"
+        aria-hidden="true"
+      >
+        <rect
+          x="4"
+          y="4"
+          width="64"
+          height="64"
+          rx="18"
+          fill="#fef3c7"
+          stroke="#fcd34d"
+          strokeWidth="2"
+        />
+        <circle cx="36" cy="28" r="11" fill="#fb923c" />
+        <polygon points="27,22 28,13 33,19" fill="#fb923c" />
+        <polygon points="45,22 44,13 39,19" fill="#fb923c" />
+        <circle cx="32" cy="27" r="1.7" fill="#1e293b" />
+        <circle cx="40" cy="27" r="1.7" fill="#1e293b" />
+        <rect x="15" y="44" width="42" height="16" rx="7" fill="#ffffff" stroke="#f59e0b" strokeWidth="2" />
+        <text x="36" y="56" textAnchor="middle" className="fill-amber-900 text-[11px] font-black">
+          mèo
+        </text>
+      </svg>
+    );
+  }
+
+  if (mode === 'vn-sentence') {
+    return (
+      <svg
+        viewBox="0 0 72 72"
+        className="h-16 w-16 shrink-0 select-none sm:h-18 sm:w-18"
+        aria-hidden="true"
+      >
+        <rect
+          x="4"
+          y="4"
+          width="64"
+          height="64"
+          rx="18"
+          fill="#ede9fe"
+          stroke="#c4b5fd"
+          strokeWidth="2"
+        />
+        <rect x="12" y="18" width="22" height="15" rx="6" fill="#8b5cf6" />
+        <text x="23" y="29" textAnchor="middle" className="fill-white text-[9.5px] font-black">
+          Bé
+        </text>
+        <rect x="38" y="18" width="22" height="15" rx="6" fill="#ffffff" stroke="#a78bfa" strokeWidth="1.8" />
+        <text x="49" y="29" textAnchor="middle" className="fill-violet-700 text-[9.5px] font-black">
+          đi
+        </text>
+        <rect x="20" y="39" width="32" height="15" rx="6" fill="#ffffff" stroke="#a78bfa" strokeWidth="1.8" />
+        <text x="36" y="50" textAnchor="middle" className="fill-violet-700 text-[9.5px] font-black">
+          học.
+        </text>
       </svg>
     );
   }

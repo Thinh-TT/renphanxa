@@ -8,3 +8,5 @@ dev-dist
 *.tsbuildinfo
 .DS_Store
 Thumbs.db
+.venv-tts
+scripts/tmp-wav

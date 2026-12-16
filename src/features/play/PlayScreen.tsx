@@ -4,6 +4,10 @@ import { NumberBondsPlayView } from './NumberBondsPlayView';
 import { QuickMathPlayView } from './QuickMathPlayView';
 import { ShapeGroupingPlayView } from './ShapeGroupingPlayView';
 import { SubitizingPlayView } from './SubitizingPlayView';
+import { VnBlendingPlayView } from './VnBlendingPlayView';
+import { VnSentencePlayView } from './VnSentencePlayView';
+import { VnSightReadingPlayView } from './VnSightReadingPlayView';
+import { VnSpellingPlayView } from './VnSpellingPlayView';
 
 interface PlayScreenProps {
   mode: GameMode | null;
@@ -22,6 +26,18 @@ export function PlayScreen({ mode, onBack }: PlayScreenProps) {
   }
   if (mode === 'quick-math') {
     return <QuickMathPlayView onBack={onBack} />;
+  }
+  if (mode === 'vn-blending') {
+    return <VnBlendingPlayView onBack={onBack} />;
+  }
+  if (mode === 'vn-spelling') {
+    return <VnSpellingPlayView onBack={onBack} />;
+  }
+  if (mode === 'vn-sight-reading') {
+    return <VnSightReadingPlayView onBack={onBack} />;
+  }
+  if (mode === 'vn-sentence') {
+    return <VnSentencePlayView onBack={onBack} />;
   }
 
   return (
