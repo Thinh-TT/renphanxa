@@ -2,6 +2,10 @@ import { create } from 'zustand';
 import { persist } from 'zustand/middleware';
 import type { AppRoute } from '@/app/router';
 import { updateSkillMetric } from '@/engine/adaptive';
+import {
+  getEffectiveTodaySessions,
+  getLocalDateKey,
+} from '@/engine/progress';
 import type {
   AppSettings,
   GameMode,
@@ -16,6 +20,9 @@ export interface AppState {
   skillMetrics: Record<string, SkillMetric>;
   streakDays: number;
   lastPracticeDate: string | null;
+  totalStars: number;
+  todaySessionsCount: number;
+  todaySessionsDate: string | null;
   modeStats: Partial<Record<GameMode, ModeStats>>;
   setRoute: (route: AppRoute) => void;
   setActiveMode: (mode: GameMode | null) => void;
@@ -27,7 +34,11 @@ export interface AppState {
   ) => void;
   completeSession: (
     mode: GameMode,
-    summary: { totalQuestions: number; firstTryCorrect: number },
+    summary: {
+      totalQuestions: number;
+      firstTryCorrect: number;
+      starsEarned?: number;
+    },
   ) => void;
   resetProgress: () => void;
 }
@@ -37,16 +48,10 @@ const DEFAULT_SETTINGS: AppSettings = {
   bondTarget: 10,
   subitizingDurationMs: 1800,
   sessionLength: 10,
+  dailyGoalSessions: 2,
   soundEnabled: true,
   speechEnabled: false,
 };
-
-function getLocalDateKey(date: Date = new Date()): string {
-  const year = date.getFullYear();
-  const month = String(date.getMonth() + 1).padStart(2, '0');
-  const day = String(date.getDate()).padStart(2, '0');
-  return `${year}-${month}-${day}`;
-}
 
 function computeNextStreak(
   prevStreak: number,
@@ -77,6 +82,9 @@ export const useAppStore = create<AppState>()(
       skillMetrics: {},
       streakDays: 0,
       lastPracticeDate: null,
+      totalStars: 0,
+      todaySessionsCount: 0,
+      todaySessionsDate: null,
       modeStats: {},
       setRoute: (route) => set({ route }),
       setActiveMode: (activeMode) => set({ activeMode }),
@@ -104,6 +112,15 @@ export const useAppStore = create<AppState>()(
             totalAttempts: 0,
             firstTryCorrect: 0,
           };
+          const effectiveToday = getEffectiveTodaySessions(
+            state.todaySessionsCount ?? 0,
+            state.todaySessionsDate ?? null,
+            todayKey,
+          );
+          const starsDelta = Math.max(
+            0,
+            summary.starsEarned ?? summary.totalQuestions,
+          );
 
           return {
             streakDays: computeNextStreak(
@@ -112,6 +129,9 @@ export const useAppStore = create<AppState>()(
               todayKey,
             ),
             lastPracticeDate: todayKey,
+            totalStars: (state.totalStars ?? 0) + starsDelta,
+            todaySessionsCount: effectiveToday + 1,
+            todaySessionsDate: todayKey,
             modeStats: {
               ...state.modeStats,
               [mode]: {
@@ -128,6 +148,9 @@ export const useAppStore = create<AppState>()(
           skillMetrics: {},
           streakDays: 0,
           lastPracticeDate: null,
+          totalStars: 0,
+          todaySessionsCount: 0,
+          todaySessionsDate: null,
           modeStats: {},
         }),
     }),
@@ -138,8 +161,27 @@ export const useAppStore = create<AppState>()(
         skillMetrics: state.skillMetrics,
         streakDays: state.streakDays,
         lastPracticeDate: state.lastPracticeDate,
+        totalStars: state.totalStars,
+        todaySessionsCount: state.todaySessionsCount,
+        todaySessionsDate: state.todaySessionsDate,
         modeStats: state.modeStats,
       }),
+      merge: (persistedState, currentState) => {
+        const persisted = persistedState as Partial<AppState> | undefined;
+        return {
+          ...currentState,
+          ...persisted,
+          settings: {
+            ...DEFAULT_SETTINGS,
+            ...persisted?.settings,
+          },
+          totalStars: persisted?.totalStars ?? 0,
+          todaySessionsCount: persisted?.todaySessionsCount ?? 0,
+          todaySessionsDate: persisted?.todaySessionsDate ?? null,
+          modeStats: persisted?.modeStats ?? {},
+          skillMetrics: persisted?.skillMetrics ?? {},
+        };
+      },
     },
   ),
 );

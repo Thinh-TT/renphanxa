@@ -1,4 +1,4 @@
-import { Lightbulb } from 'lucide-react';
+import { Mascot } from '@/components/ui';
 import type { DotColorToken, NumberBondVisual } from '@/engine/types';
 
 export type TenFrameVisualState = 'normal' | 'hint' | 'solved';
@@ -102,12 +102,12 @@ export function TenFrameSVG({ visual, visualState }: TenFrameSVGProps) {
   const isHint = visualState === 'hint';
 
   return (
-    <div className="flex flex-col items-center gap-3 rounded-3xl border-2 border-slate-200 bg-white px-4 py-4 shadow-sm sm:px-6 sm:py-5">
+    <div className="clay-card flex flex-col items-center gap-2.5 px-4 py-3.5 sm:gap-3 sm:px-6 sm:py-5">
       {/* Number Bond Tree Diagram */}
-      <div className="flex flex-col items-center gap-1.5">
+      <div className="flex flex-col items-center gap-1">
         <svg
           viewBox="0 0 260 94"
-          className="h-22 w-60 select-none sm:h-24 sm:w-64"
+          className="h-20 w-56 select-none sm:h-24 sm:w-64"
           role="img"
           aria-label={`Sơ đồ tách gộp: ${target} gồm ${given} và ${isSolved ? missing : 'số cần tìm'}`}
         >
@@ -294,8 +294,8 @@ export function TenFrameSVG({ visual, visualState }: TenFrameSVGProps) {
       </svg>
 
       {isHint && (
-        <div className="flex w-full items-center justify-center gap-2 rounded-2xl border border-amber-200 bg-amber-50 px-3 py-2 text-center text-sm font-bold text-amber-900">
-          <Lightbulb className="h-4 w-4 shrink-0 text-amber-600" />
+        <div className="animate-clay-pop-in flex w-full items-center justify-center gap-2 rounded-2xl border border-amber-200 bg-amber-50 px-3 py-1.5 text-center text-xs font-extrabold text-amber-900 sm:text-sm">
+          <Mascot mood="encourage" size="sm" />
           <span>Gợi ý: thử đếm các ô trống có viền nổi nhé!</span>
         </div>
       )}

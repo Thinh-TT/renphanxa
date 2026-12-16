@@ -1,5 +1,5 @@
-import { Eye, Lightbulb } from 'lucide-react';
-import { BigButton } from '@/components/ui';
+import { Eye } from 'lucide-react';
+import { BigButton, Mascot } from '@/components/ui';
 import type { DotColorToken, SubitizingDot, SubitizingVisual } from '@/engine/types';
 
 export type VisualVisibility = 'visible' | 'hidden' | 'hint';
@@ -55,11 +55,11 @@ function computeGroupBounds(
     maxY = Math.max(maxY, dot.y);
   }
 
-  const pad = DOT_RADIUS + 9;
+  const pad = DOT_RADIUS + 8;
   const x = Math.max(8, minX - pad);
   const y = Math.max(8, minY - pad);
   const right = Math.min(312, maxX + pad);
-  const bottom = Math.min(182, maxY + pad);
+  const bottom = Math.min(162, maxY + pad);
 
   return {
     x,
@@ -90,14 +90,14 @@ export function DotClusterSVG({
       : null;
 
   return (
-    <div className="relative overflow-hidden rounded-3xl border-2 border-slate-200 bg-white shadow-sm">
-      <div className="relative aspect-[16/10] w-full">
+    <div className="clay-card relative overflow-hidden">
+      <div className="relative aspect-[16/9] max-h-[38dvh] w-full">
         {isHidden ? (
-          <div className="flex h-full w-full flex-col items-center justify-center gap-4 bg-gradient-to-b from-sky-50/70 to-slate-50 px-6 text-center">
-            <div className="flex h-14 w-14 items-center justify-center rounded-2xl bg-sky-100 text-sky-600">
-              <Eye className="h-7 w-7" />
+          <div className="flex h-full w-full flex-col items-center justify-center gap-3 bg-gradient-to-b from-sky-50/70 to-white px-6 text-center">
+            <div className="flex h-12 w-12 items-center justify-center rounded-2xl bg-sky-100 text-sky-600 sm:h-14 sm:w-14">
+              <Eye className="h-6 w-6 sm:h-7 sm:w-7" />
             </div>
-            <p className="text-lg font-bold text-slate-700 sm:text-xl">
+            <p className="font-display text-lg font-extrabold text-[var(--ink-kid)] sm:text-xl">
               Bạn vừa nhìn thấy mấy chấm?
             </p>
             <BigButton variant="secondary" onClick={onReplay}>
@@ -218,8 +218,8 @@ export function DotClusterSVG({
 
         {/* Hint banner overlay at bottom when 2nd mistake happened */}
         {isHint && (
-          <div className="absolute inset-x-3 bottom-2.5 flex items-center justify-center gap-2 rounded-2xl border border-amber-200 bg-amber-50/95 px-3 py-1.5 text-sm font-bold text-amber-900 shadow-xs">
-            <Lightbulb className="h-4 w-4 shrink-0 text-amber-600" />
+          <div className="animate-clay-pop-in absolute inset-x-3 bottom-2.5 flex items-center justify-center gap-2 rounded-2xl border border-amber-200 bg-amber-50/95 px-3 py-1.5 text-xs font-extrabold text-amber-900 shadow-xs sm:text-sm">
+            <Mascot mood="encourage" size="sm" />
             <span>
               {visual.groups.length > 1
                 ? `Gợi ý: thử gộp ${visual.groups[0]} và ${visual.groups[1]} nhé!`

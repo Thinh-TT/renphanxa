@@ -1,4 +1,4 @@
-import { Lightbulb } from 'lucide-react';
+import { Mascot } from '@/components/ui';
 import type { QuickMathInputMode, QuickMathVisual } from '@/engine/types';
 
 interface QuickMathCardSVGProps {
@@ -106,10 +106,10 @@ export function QuickMathCardSVG({
   );
 
   return (
-    <div className="flex flex-col items-center gap-4 rounded-3xl border-2 border-slate-200 bg-white px-4 py-6 shadow-sm sm:px-6 sm:py-7">
+    <div className="clay-card flex flex-col items-center gap-3 px-4 py-4 sm:gap-4 sm:px-6 sm:py-6">
       {/* Arithmetic Expression */}
       <div
-        className="flex flex-wrap items-center justify-center gap-2.5 text-3xl font-black text-slate-900 sm:gap-3.5 sm:text-5xl"
+        className="font-display tabular-nums flex flex-wrap items-center justify-center gap-2 text-3xl font-extrabold text-[var(--ink-kid)] sm:gap-3.5 sm:text-5xl"
         aria-label={`Phép tính ${
           format === 'standard'
             ? `${left} ${operator} ${right} bằng mấy`
@@ -273,8 +273,8 @@ export function QuickMathCardSVG({
             })}
           </svg>
 
-          <div className="flex w-full items-center justify-center gap-2 rounded-2xl border border-amber-200 bg-amber-50 px-3 py-2 text-center text-sm font-bold text-amber-900">
-            <Lightbulb className="h-4 w-4 shrink-0 text-amber-600" />
+          <div className="animate-clay-pop-in flex w-full items-center justify-center gap-2 rounded-2xl border border-amber-200 bg-amber-50 px-3 py-1.5 text-center text-xs font-extrabold text-amber-900 sm:text-sm">
+            <Mascot mood="encourage" size="sm" />
             <span>{getHintMessage(visual)}</span>
           </div>
         </div>

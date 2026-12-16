@@ -12,11 +12,14 @@ export type SubitizingDurationMs = 1200 | 1800 | 2500;
 
 export type SessionLengthSetting = 10 | 15;
 
+export type DailyGoalSetting = 1 | 2 | 3;
+
 export interface AppSettings {
   numberRange: NumberRangeSetting;
   bondTarget: BondTargetSetting;
   subitizingDurationMs: SubitizingDurationMs;
   sessionLength: SessionLengthSetting;
+  dailyGoalSessions?: DailyGoalSetting;
   soundEnabled: boolean;
   speechEnabled: boolean;
 }

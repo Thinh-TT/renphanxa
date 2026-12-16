@@ -14,28 +14,40 @@ export function App() {
     setRoute('play');
   };
 
+  const canvasClass =
+    route === 'parent'
+      ? 'bg-[var(--canvas-parent)] text-slate-900'
+      : 'clay-canvas text-[var(--ink-kid)]';
+
+  const containerPadding =
+    route === 'play'
+      ? 'min-h-[100dvh] px-3.5 py-3 sm:px-6 sm:py-5'
+      : 'min-h-[100dvh] px-4 py-5 sm:px-6 sm:py-7';
+
   return (
-    <main className="mx-auto flex min-h-full w-full max-w-3xl flex-col px-4 py-6 sm:px-6">
-      {route === 'home' && (
-        <HomeScreen
-          onSelectMode={handleSelectMode}
-          onOpenParent={() => setRoute('parent')}
-        />
-      )}
+    <div className={`min-h-[100dvh] w-full transition-colors duration-200 ${canvasClass}`}>
+      <main className={`mx-auto flex w-full max-w-3xl flex-col ${containerPadding}`}>
+        {route === 'home' && (
+          <HomeScreen
+            onSelectMode={handleSelectMode}
+            onOpenParent={() => setRoute('parent')}
+          />
+        )}
 
-      {route === 'play' && (
-        <PlayScreen
-          mode={activeMode}
-          onBack={() => {
-            setActiveMode(null);
-            setRoute('home');
-          }}
-        />
-      )}
+        {route === 'play' && (
+          <PlayScreen
+            mode={activeMode}
+            onBack={() => {
+              setActiveMode(null);
+              setRoute('home');
+            }}
+          />
+        )}
 
-      {route === 'parent' && (
-        <ParentScreen onBack={() => setRoute('home')} />
-      )}
-    </main>
+        {route === 'parent' && (
+          <ParentScreen onBack={() => setRoute('home')} />
+        )}
+      </main>
+    </div>
   );
 }

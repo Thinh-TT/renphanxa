@@ -11,19 +11,24 @@ export function ParentScreen({ onBack }: ParentScreenProps) {
   const [unlocked, setUnlocked] = useState(false);
 
   return (
-    <div className="flex flex-col gap-6">
+    <div className="flex flex-col gap-5">
       <header className="flex items-center gap-3">
         <button
           type="button"
           onClick={onBack}
-          className="inline-flex min-h-14 min-w-14 items-center justify-center rounded-2xl border border-slate-200 bg-white text-slate-700 shadow-sm active:scale-95"
+          className="inline-flex min-h-12 min-w-12 items-center justify-center rounded-2xl border border-slate-200 bg-white text-slate-700 shadow-xs transition-transform hover:bg-slate-50 active:scale-95 sm:min-h-14 sm:min-w-14"
           aria-label="Quay lại trang chủ"
         >
-          <ArrowLeft className="h-6 w-6" />
+          <ArrowLeft className="h-5 w-5 sm:h-6 sm:w-6" />
         </button>
-        <h1 className="text-xl font-extrabold text-slate-900">
-          Khu vực phụ huynh
-        </h1>
+        <div>
+          <h1 className="text-xl font-extrabold text-slate-900">
+            Khu vực phụ huynh
+          </h1>
+          <p className="text-xs font-medium text-slate-500 sm:text-sm">
+            Cài đặt bài tập & theo dõi phản xạ của bé
+          </p>
+        </div>
       </header>
 
       {unlocked ? (

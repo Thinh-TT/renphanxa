@@ -18,8 +18,8 @@ export default defineConfig({
         name: 'Rèn Phản Xạ - Toán Lớp 1',
         short_name: 'Rèn Phản Xạ',
         description: 'Ứng dụng rèn tư duy phản xạ toán học lớp 1',
-        theme_color: '#f8fafc',
-        background_color: '#f8fafc',
+        theme_color: '#FFF8EE',
+        background_color: '#FFF8EE',
         display: 'standalone',
         orientation: 'portrait',
         icons: [
@@ -32,6 +32,38 @@ export default defineConfig({
             src: 'icons/icon-512.png',
             sizes: '512x512',
             type: 'image/png',
+          },
+        ],
+      },
+      workbox: {
+        runtimeCaching: [
+          {
+            urlPattern: /^https:\/\/fonts\.googleapis\.com\/.*/i,
+            handler: 'CacheFirst',
+            options: {
+              cacheName: 'google-fonts-stylesheets',
+              expiration: {
+                maxEntries: 10,
+                maxAgeSeconds: 60 * 60 * 24 * 365,
+              },
+              cacheableResponse: {
+                statuses: [0, 200],
+              },
+            },
+          },
+          {
+            urlPattern: /^https:\/\/fonts\.gstatic\.com\/.*/i,
+            handler: 'CacheFirst',
+            options: {
+              cacheName: 'google-fonts-webfonts',
+              expiration: {
+                maxEntries: 20,
+                maxAgeSeconds: 60 * 60 * 24 * 365,
+              },
+              cacheableResponse: {
+                statuses: [0, 200],
+              },
+            },
           },
         ],
       },

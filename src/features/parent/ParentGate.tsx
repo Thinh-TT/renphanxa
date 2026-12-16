@@ -43,7 +43,7 @@ export function ParentGate({ onUnlock }: ParentGateProps) {
   };
 
   return (
-    <div className="mx-auto flex w-full max-w-sm flex-col gap-5 rounded-3xl border-2 border-slate-200 bg-white p-6 shadow-sm">
+    <div className="bento-card mx-auto flex w-full max-w-sm flex-col gap-5 p-6">
       <div className="flex flex-col items-center gap-2 text-center">
         <div className="flex h-12 w-12 items-center justify-center rounded-2xl bg-slate-100 text-slate-700">
           <Lock className="h-6 w-6" />
@@ -88,6 +88,7 @@ export function ParentGate({ onUnlock }: ParentGateProps) {
       <CustomNumPad
         value={input}
         maxLength={2}
+        variant="clean"
         onChange={(next) => {
           setErrorMsg(null);
           setInput(next);

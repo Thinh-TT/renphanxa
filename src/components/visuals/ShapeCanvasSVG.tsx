@@ -1,4 +1,5 @@
-import { Lightbulb, ShoppingBasket } from 'lucide-react';
+import { ShoppingBasket } from 'lucide-react';
+import { Mascot } from '@/components/ui';
 import {
   SHAPE_COLOR_LABELS,
   SHAPE_KIND_LABELS,
@@ -123,10 +124,10 @@ export function ShapeCanvasSVG({
   const showBasket = visual.variant === 'tap-to-basket';
 
   return (
-    <div className="flex flex-col gap-3 rounded-3xl border-2 border-slate-200 bg-white p-3.5 shadow-sm sm:p-4">
+    <div className="clay-card flex flex-col gap-2.5 p-3 sm:gap-3 sm:p-4">
       <svg
         viewBox="0 0 360 240"
-        className="w-full select-none rounded-2xl bg-slate-50/70"
+        className="max-h-[36dvh] w-full select-none rounded-2xl bg-slate-50/80"
         role="img"
         aria-label={`Khung gồm ${visual.totalCount} hình học`}
       >
@@ -237,8 +238,8 @@ export function ShapeCanvasSVG({
       )}
 
       {dimNonTarget && !solved && (
-        <div className="flex items-center justify-center gap-2 rounded-2xl border border-amber-200 bg-amber-50 px-3 py-2 text-center text-sm font-bold text-amber-900">
-          <Lightbulb className="h-4 w-4 shrink-0 text-amber-600" />
+        <div className="animate-clay-pop-in flex items-center justify-center gap-2 rounded-2xl border border-amber-200 bg-amber-50 px-3 py-1.5 text-center text-xs font-extrabold text-amber-900 sm:text-sm">
+          <Mascot mood="encourage" size="sm" />
           <span>Gợi ý: các hình không cần tìm đã được làm mờ rồi nhé!</span>
         </div>
       )}

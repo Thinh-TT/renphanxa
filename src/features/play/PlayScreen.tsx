@@ -10,15 +10,19 @@ interface PlayScreenProps {
   onBack: () => void;
 }
 
-const MODE_LABELS: Record<GameMode, string> = {
-  subitizing: 'Nhìn nhanh đoán số',
-  'number-bonds': 'Ghép tròn 10',
-  'shape-grouping': 'Gom nhóm & Đếm hình',
-  'quick-math': 'Phản xạ cộng trừ',
-};
-
 export function PlayScreen({ mode, onBack }: PlayScreenProps) {
-  const modeTitle = mode ? MODE_LABELS[mode] : 'Chưa chọn chế độ';
+  if (mode === 'subitizing') {
+    return <SubitizingPlayView onBack={onBack} />;
+  }
+  if (mode === 'number-bonds') {
+    return <NumberBondsPlayView onBack={onBack} />;
+  }
+  if (mode === 'shape-grouping') {
+    return <ShapeGroupingPlayView onBack={onBack} />;
+  }
+  if (mode === 'quick-math') {
+    return <QuickMathPlayView onBack={onBack} />;
+  }
 
   return (
     <div className="flex flex-col gap-5">
@@ -26,31 +30,18 @@ export function PlayScreen({ mode, onBack }: PlayScreenProps) {
         <button
           type="button"
           onClick={onBack}
-          className="inline-flex min-h-14 min-w-14 items-center justify-center rounded-2xl border border-slate-200 bg-white text-slate-700 shadow-sm active:scale-95"
+          className="clay-btn clay-btn-white inline-flex min-h-14 min-w-14 items-center justify-center rounded-2xl"
           aria-label="Quay lại trang chủ"
         >
           <ArrowLeft className="h-6 w-6" />
         </button>
-        <div>
-          <h1 className="text-lg font-extrabold text-slate-900 sm:text-xl">
-            {modeTitle}
-          </h1>
-        </div>
+        <h1 className="font-display text-xl font-extrabold text-[var(--ink-kid)]">
+          Chưa chọn chế độ
+        </h1>
       </header>
-
-      {mode === 'subitizing' ? (
-        <SubitizingPlayView onBack={onBack} />
-      ) : mode === 'number-bonds' ? (
-        <NumberBondsPlayView onBack={onBack} />
-      ) : mode === 'shape-grouping' ? (
-        <ShapeGroupingPlayView onBack={onBack} />
-      ) : mode === 'quick-math' ? (
-        <QuickMathPlayView onBack={onBack} />
-      ) : (
-        <div className="rounded-3xl border border-dashed border-slate-300 bg-white p-8 text-center text-slate-600">
-          Chế độ <strong>{modeTitle}</strong> chưa được chọn.
-        </div>
-      )}
+      <div className="clay-card p-8 text-center font-semibold text-[var(--ink-muted)]">
+        Bé hãy quay lại trang chủ để chọn một trò chơi nhé!
+      </div>
     </div>
   );
 }

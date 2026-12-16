@@ -1,8 +1,8 @@
 import { useEffect, useRef, useState } from 'react';
-import { Grid2x2, Keyboard, Volume2, VolumeX } from 'lucide-react';
+import { Grid2x2, Keyboard, Volume2 } from 'lucide-react';
 import { ChoiceGrid, CustomNumPad } from '@/components/keypad';
-import { ProgressBar } from '@/components/ui';
 import { QuickMathCardSVG } from '@/components/visuals';
+import { PlayTopBar } from './PlayTopBar';
 import {
   playCelebrationSound,
   playFeedbackTone,
@@ -165,6 +165,7 @@ export function QuickMathPlayView({ onBack }: QuickMathPlayViewProps) {
           completeSession('quick-math', {
             totalQuestions: sessionLength,
             firstTryCorrect: nextFirstTry,
+            starsEarned: sessionLength,
           });
           if (useAppStore.getState().settings.soundEnabled) {
             playCelebrationSound();
@@ -251,101 +252,105 @@ export function QuickMathPlayView({ onBack }: QuickMathPlayViewProps) {
         firstTryCorrect={firstTryCount}
         avgResponseMs={avgMs}
         streakDays={streakDays}
+        starsAdded={starsEarned}
         onPlayAgain={handlePlayAgain}
         onBackHome={onBack}
       />
     );
   }
 
-  return (
-    <div className="flex flex-col gap-4">
-      {/* Progress & audio controls */}
-      <div className="flex items-center gap-3">
-        <ProgressBar
-          current={questionIndex + 1}
-          total={sessionLength}
-          stars={starsEarned}
-        />
+  const activeRangeLabel =
+    RANGE_OPTIONS.find((o) => o.value === settings.numberRange)?.label ?? '0–10';
 
+  return (
+    <div className="flex flex-col gap-3 sm:gap-4">
+      <PlayTopBar
+        current={questionIndex + 1}
+        total={sessionLength}
+        stars={starsEarned}
+        accent="violet"
+        soundEnabled={settings.soundEnabled}
+        onToggleSound={() =>
+          updateSettings({ soundEnabled: !settings.soundEnabled })
+        }
+        onBack={onBack}
+        quickOptionLabel={activeRangeLabel}
+        quickOptionAriaLabel="Chọn nhanh dải số và kiểu nhập"
+        quickOptionContent={
+          <div className="flex flex-col gap-3">
+            <div>
+              <div className="mb-1.5 text-xs font-extrabold uppercase tracking-wide text-[var(--ink-muted)]">
+                Phạm vi số
+              </div>
+              <div className="grid grid-cols-2 gap-1.5">
+                {RANGE_OPTIONS.map((opt) => {
+                  const isActive = settings.numberRange === opt.value;
+                  return (
+                    <button
+                      key={opt.value}
+                      type="button"
+                      onClick={() => handleRangeChange(opt.value)}
+                      className={`min-h-11 rounded-xl px-2.5 text-xs font-extrabold transition-colors sm:text-sm ${
+                        isActive
+                          ? 'bg-violet-500 text-white shadow-xs'
+                          : 'bg-slate-50 text-[var(--ink-kid)] hover:bg-violet-50'
+                      }`}
+                    >
+                      {opt.label}
+                    </button>
+                  );
+                })}
+              </div>
+            </div>
+
+            <div className="border-t border-slate-100 pt-2.5">
+              <div className="mb-1.5 text-xs font-extrabold uppercase tracking-wide text-[var(--ink-muted)]">
+                Kiểu nhập đáp án
+              </div>
+              <div className="grid grid-cols-2 gap-1.5">
+                <button
+                  type="button"
+                  onClick={() => handleInputModeChange('choices')}
+                  className={`inline-flex min-h-11 items-center justify-center gap-1.5 rounded-xl px-2.5 text-xs font-extrabold transition-colors ${
+                    inputMode === 'choices'
+                      ? 'bg-[var(--ink-kid)] text-white shadow-xs'
+                      : 'bg-slate-50 text-[var(--ink-kid)] hover:bg-slate-100'
+                  }`}
+                >
+                  <Grid2x2 className="h-4 w-4" />
+                  4 đáp án
+                </button>
+                <button
+                  type="button"
+                  onClick={() => handleInputModeChange('numpad')}
+                  className={`inline-flex min-h-11 items-center justify-center gap-1.5 rounded-xl px-2.5 text-xs font-extrabold transition-colors ${
+                    inputMode === 'numpad'
+                      ? 'bg-[var(--ink-kid)] text-white shadow-xs'
+                      : 'bg-slate-50 text-[var(--ink-kid)] hover:bg-slate-100'
+                  }`}
+                >
+                  <Keyboard className="h-4 w-4" />
+                  Bàn phím
+                </button>
+              </div>
+            </div>
+          </div>
+        }
+      />
+
+      {/* Prompt + Read aloud */}
+      <div className="flex items-center justify-center gap-2">
+        <h2 className="font-display text-center text-lg font-extrabold text-[var(--ink-kid)] sm:text-xl">
+          Tính nhanh kết quả
+        </h2>
         <button
           type="button"
           onClick={() => speakVietnamese(buildSpokenExpression(question))}
           aria-label="Đọc phép tính"
-          className="inline-flex min-h-14 min-w-14 shrink-0 items-center justify-center rounded-2xl border border-slate-200 bg-white text-violet-600 shadow-sm active:scale-95"
+          className="inline-flex h-10 w-10 items-center justify-center rounded-xl text-violet-600 hover:bg-violet-50 active:scale-95"
         >
           <Volume2 className="h-5 w-5" />
         </button>
-
-        <button
-          type="button"
-          onClick={() => updateSettings({ soundEnabled: !settings.soundEnabled })}
-          aria-label={settings.soundEnabled ? 'Tắt âm thanh' : 'Bật âm thanh'}
-          className="inline-flex min-h-14 min-w-14 shrink-0 items-center justify-center rounded-2xl border border-slate-200 bg-white text-slate-700 shadow-sm active:scale-95"
-        >
-          {settings.soundEnabled ? (
-            <Volume2 className="h-6 w-6 text-violet-600" />
-          ) : (
-            <VolumeX className="h-6 w-6 text-slate-400" />
-          )}
-        </button>
-      </div>
-
-      {/* Quick number-range & input-mode bars */}
-      <div className="flex flex-col gap-2 sm:flex-row">
-        <div
-          className="flex flex-1 items-center gap-1.5 rounded-2xl border border-slate-200 bg-white p-1.5 shadow-xs"
-          role="group"
-          aria-label="Chọn nhanh dải số"
-        >
-          {RANGE_OPTIONS.map((opt) => {
-            const isActive = settings.numberRange === opt.value;
-            return (
-              <button
-                key={opt.value}
-                type="button"
-                onClick={() => handleRangeChange(opt.value)}
-                className={`min-h-11 flex-1 rounded-xl px-2 text-xs font-bold transition-colors sm:text-sm ${
-                  isActive
-                    ? 'bg-violet-500 text-white shadow-xs'
-                    : 'text-slate-600 hover:bg-slate-100'
-                }`}
-              >
-                {opt.label}
-              </button>
-            );
-          })}
-        </div>
-
-        <div
-          className="flex items-center gap-1.5 rounded-2xl border border-slate-200 bg-white p-1.5 shadow-xs"
-          role="group"
-          aria-label="Chọn kiểu nhập đáp án"
-        >
-          <button
-            type="button"
-            onClick={() => handleInputModeChange('choices')}
-            className={`inline-flex min-h-11 flex-1 items-center justify-center gap-1.5 rounded-xl px-3 text-xs font-bold transition-colors sm:text-sm ${
-              inputMode === 'choices'
-                ? 'bg-slate-900 text-white shadow-xs'
-                : 'text-slate-600 hover:bg-slate-100'
-            }`}
-          >
-            <Grid2x2 className="h-4 w-4" />
-            4 đáp án
-          </button>
-          <button
-            type="button"
-            onClick={() => handleInputModeChange('numpad')}
-            className={`inline-flex min-h-11 flex-1 items-center justify-center gap-1.5 rounded-xl px-3 text-xs font-bold transition-colors sm:text-sm ${
-              inputMode === 'numpad'
-                ? 'bg-slate-900 text-white shadow-xs'
-                : 'text-slate-600 hover:bg-slate-100'
-            }`}
-          >
-            <Keyboard className="h-4 w-4" />
-            Bàn phím số
-          </button>
-        </div>
       </div>
 
       {/* Expression Card + Ten-Frame Hint */}
@@ -367,6 +372,7 @@ export function QuickMathPlayView({ onBack }: QuickMathPlayViewProps) {
           eliminatedValues={eliminatedValues}
           shakingValue={shakingValue}
           correctValue={correctValue}
+          accent="violet"
           onSelect={(val) => evaluateAnswer(val, false)}
         />
       ) : (

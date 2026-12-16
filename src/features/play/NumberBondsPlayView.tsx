@@ -1,8 +1,8 @@
 import { useEffect, useRef, useState } from 'react';
-import { Volume2, VolumeX } from 'lucide-react';
+import { Volume2 } from 'lucide-react';
 import { ChoiceGrid } from '@/components/keypad';
-import { ProgressBar } from '@/components/ui';
 import { TenFrameSVG, type TenFrameVisualState } from '@/components/visuals';
+import { PlayTopBar } from './PlayTopBar';
 import {
   playCelebrationSound,
   playFeedbackTone,
@@ -143,6 +143,7 @@ export function NumberBondsPlayView({ onBack }: NumberBondsPlayViewProps) {
           completeSession('number-bonds', {
             totalQuestions: sessionLength,
             firstTryCorrect: nextFirstTry,
+            starsEarned: sessionLength,
           });
           if (useAppStore.getState().settings.soundEnabled) {
             playCelebrationSound();
@@ -214,6 +215,7 @@ export function NumberBondsPlayView({ onBack }: NumberBondsPlayViewProps) {
         firstTryCorrect={firstTryCount}
         avgResponseMs={avgMs}
         streakDays={streakDays}
+        starsAdded={starsEarned}
         onPlayAgain={handlePlayAgain}
         onBackHome={onBack}
       />
@@ -221,64 +223,57 @@ export function NumberBondsPlayView({ onBack }: NumberBondsPlayViewProps) {
   }
 
   return (
-    <div className="flex flex-col gap-4 sm:gap-5">
-      {/* Progress & audio controls */}
-      <div className="flex items-center gap-3">
-        <ProgressBar
-          current={questionIndex + 1}
-          total={sessionLength}
-          stars={starsEarned}
-        />
-
-        <button
-          type="button"
-          onClick={() => updateSettings({ soundEnabled: !settings.soundEnabled })}
-          aria-label={settings.soundEnabled ? 'Tắt âm thanh' : 'Bật âm thanh'}
-          className="inline-flex min-h-14 min-w-14 shrink-0 items-center justify-center rounded-2xl border border-slate-200 bg-white text-slate-700 shadow-sm active:scale-95"
-        >
-          {settings.soundEnabled ? (
-            <Volume2 className="h-6 w-6 text-emerald-600" />
-          ) : (
-            <VolumeX className="h-6 w-6 text-slate-400" />
-          )}
-        </button>
-      </div>
-
-      {/* Quick bond-target selector */}
-      <div
-        className="flex items-center justify-between gap-2 rounded-2xl border border-slate-200 bg-white p-1.5 shadow-xs"
-        role="group"
-        aria-label="Chọn nhanh mốc tách gộp"
-      >
-        {TARGET_OPTIONS.map((opt) => {
-          const isActive = settings.bondTarget === opt.value;
-          return (
-            <button
-              key={opt.value}
-              type="button"
-              onClick={() => handleQuickTargetChange(opt.value)}
-              className={`min-h-11 flex-1 rounded-xl px-2 text-xs font-bold transition-colors sm:text-sm ${
-                isActive
-                  ? 'bg-emerald-500 text-white shadow-xs'
-                  : 'text-slate-600 hover:bg-slate-100'
-              }`}
-            >
-              {opt.label}
-            </button>
-          );
-        })}
-      </div>
+    <div className="flex flex-col gap-3 sm:gap-4">
+      <PlayTopBar
+        current={questionIndex + 1}
+        total={sessionLength}
+        stars={starsEarned}
+        accent="emerald"
+        soundEnabled={settings.soundEnabled}
+        onToggleSound={() =>
+          updateSettings({ soundEnabled: !settings.soundEnabled })
+        }
+        onBack={onBack}
+        quickOptionLabel={`Mốc ${settings.bondTarget}`}
+        quickOptionAriaLabel="Chọn nhanh mốc tách gộp"
+        quickOptionContent={
+          <div className="flex flex-col gap-2">
+            <div className="text-xs font-extrabold uppercase tracking-wide text-[var(--ink-muted)]">
+              Mốc tách gộp
+            </div>
+            <div className="flex flex-col gap-1.5">
+              {TARGET_OPTIONS.map((opt) => {
+                const isActive = settings.bondTarget === opt.value;
+                return (
+                  <button
+                    key={opt.value}
+                    type="button"
+                    onClick={() => handleQuickTargetChange(opt.value)}
+                    className={`min-h-12 w-full rounded-xl px-3 text-left text-sm font-extrabold transition-colors ${
+                      isActive
+                        ? 'bg-emerald-500 text-white shadow-xs'
+                        : 'bg-slate-50 text-[var(--ink-kid)] hover:bg-emerald-50'
+                    }`}
+                  >
+                    {opt.label}
+                  </button>
+                );
+              })}
+            </div>
+          </div>
+        }
+      />
 
       {/* Prompt row */}
       <div className="flex items-center justify-center gap-2">
-        <h2 className="text-center text-xl font-extrabold text-slate-900 sm:text-2xl">
+        <h2 className="font-display text-center text-xl font-extrabold text-[var(--ink-kid)] sm:text-2xl">
           {question.prompt}
         </h2>
         <button
           type="button"
           onClick={() => speakVietnamese(question.prompt)}
           aria-label="Đọc câu hỏi"
-          className="inline-flex h-11 w-11 items-center justify-center rounded-xl text-emerald-600 hover:bg-emerald-50 active:scale-95"
+          className="inline-flex h-10 w-10 items-center justify-center rounded-xl text-emerald-600 hover:bg-emerald-50 active:scale-95"
         >
           <Volume2 className="h-5 w-5" />
         </button>
@@ -295,6 +290,7 @@ export function NumberBondsPlayView({ onBack }: NumberBondsPlayViewProps) {
         eliminatedValues={eliminatedValues}
         shakingValue={shakingValue}
         correctValue={correctValue}
+        accent="emerald"
         onSelect={handleSelectChoice}
       />
     </div>
