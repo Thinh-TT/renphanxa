@@ -1,3 +1,4 @@
-// Shared child-first UI primitives (BigButton, ProgressBar, StarReward, Confetti)
-// will be implemented in upcoming feature sessions.
-export {};
+export { BigButton } from './BigButton';
+export { Confetti } from './Confetti';
+export { ProgressBar } from './ProgressBar';
+export { StarReward } from './StarReward';

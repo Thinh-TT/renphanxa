@@ -1,10 +1,15 @@
+import { useState } from 'react';
 import { ArrowLeft } from 'lucide-react';
+import { ParentGate } from './ParentGate';
+import { SettingsPanel } from './SettingsPanel';
 
 interface ParentScreenProps {
   onBack: () => void;
 }
 
 export function ParentScreen({ onBack }: ParentScreenProps) {
+  const [unlocked, setUnlocked] = useState(false);
+
   return (
     <div className="flex flex-col gap-6">
       <header className="flex items-center gap-3">
@@ -16,12 +21,16 @@ export function ParentScreen({ onBack }: ParentScreenProps) {
         >
           <ArrowLeft className="h-6 w-6" />
         </button>
-        <h2 className="text-xl font-bold text-slate-900">Khu vực người lớn</h2>
+        <h1 className="text-xl font-extrabold text-slate-900">
+          Khu vực phụ huynh
+        </h1>
       </header>
 
-      <div className="rounded-3xl border border-dashed border-slate-300 bg-white p-8 text-center text-slate-600">
-        ParentGate, SettingsPanel và WeakSkillsReport sẽ được triển khai ở các phiên tiếp theo.
-      </div>
+      {unlocked ? (
+        <SettingsPanel />
+      ) : (
+        <ParentGate onUnlock={() => setUnlocked(true)} />
+      )}
     </div>
   );
 }

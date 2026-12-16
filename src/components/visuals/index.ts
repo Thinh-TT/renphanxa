@@ -1,3 +1,6 @@
-// SVG visual components (TenFrameSVG, DotClusterSVG, ShapeCanvasSVG)
-// will be implemented in upcoming feature sessions.
-export {};
+export { DotClusterSVG } from './DotClusterSVG';
+export type { VisualVisibility } from './DotClusterSVG';
+export { QuickMathCardSVG } from './QuickMathCardSVG';
+export { ShapeCanvasSVG } from './ShapeCanvasSVG';
+export { TenFrameSVG } from './TenFrameSVG';
+export type { TenFrameVisualState } from './TenFrameSVG';
