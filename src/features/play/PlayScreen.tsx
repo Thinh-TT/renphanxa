@@ -5,6 +5,9 @@ import { QuickMathPlayView } from './QuickMathPlayView';
 import { ShapeGroupingPlayView } from './ShapeGroupingPlayView';
 import { SubitizingPlayView } from './SubitizingPlayView';
 import { VnBlendingPlayView } from './VnBlendingPlayView';
+import { VnPhonicsContextPlayView } from './VnPhonicsContextPlayView';
+import { VnPhonicsTilesPlayView } from './VnPhonicsTilesPlayView';
+import { VnPhonicsWheelPlayView } from './VnPhonicsWheelPlayView';
 import { VnSentencePlayView } from './VnSentencePlayView';
 import { VnSightReadingPlayView } from './VnSightReadingPlayView';
 import { VnSpellingPlayView } from './VnSpellingPlayView';
@@ -38,6 +41,15 @@ export function PlayScreen({ mode, onBack }: PlayScreenProps) {
   }
   if (mode === 'vn-sentence') {
     return <VnSentencePlayView onBack={onBack} />;
+  }
+  if (mode === 'vn-phonics-tiles') {
+    return <VnPhonicsTilesPlayView onBack={onBack} />;
+  }
+  if (mode === 'vn-phonics-wheel') {
+    return <VnPhonicsWheelPlayView onBack={onBack} />;
+  }
+  if (mode === 'vn-phonics-context') {
+    return <VnPhonicsContextPlayView onBack={onBack} />;
   }
 
   return (

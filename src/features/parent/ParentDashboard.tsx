@@ -24,6 +24,8 @@ const MODE_LABELS: ReadonlyArray<{
   { mode: 'vn-spelling', subject: 'vietnamese', title: 'Thám tử chính tả' },
   { mode: 'vn-sight-reading', subject: 'vietnamese', title: 'Nhìn nhanh bắt chữ' },
   { mode: 'vn-sentence', subject: 'vietnamese', title: 'Xếp câu & Đọc hiểu' },
+  { mode: 'vn-phonics-tiles', subject: 'vietnamese', title: 'Ghép mảnh trực quan' },
+  { mode: 'vn-phonics-context', subject: 'vietnamese', title: 'Nghe – Nhìn ngữ cảnh' },
 ];
 
 const SKILL_LABELS: Record<string, string> = {
@@ -63,6 +65,11 @@ const SKILL_LABELS: Record<string, string> = {
   vn_cloze_noun: 'Điền danh từ vào câu',
   vn_cloze_verb: 'Điền động từ vào câu',
   vn_cloze_adj: 'Điền tính từ vào câu',
+  vn_ptiles_open: 'Ghép mảnh vần mở',
+  vn_ptiles_diphthong: 'Ghép mảnh vần đôi',
+  vn_ptiles_closed: 'Ghép mảnh vần có âm cuối',
+  vn_pctx_tone: 'Nghe – Nhìn phân biệt dấu thanh',
+  vn_pctx_onset: 'Nghe – Nhìn phân biệt âm đầu',
 };
 
 function isVietnameseSkill(skillKey: string): boolean {

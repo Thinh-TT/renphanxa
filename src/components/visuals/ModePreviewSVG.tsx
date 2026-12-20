@@ -266,6 +266,116 @@ export function ModePreviewSVG({ mode }: ModePreviewSVGProps) {
     );
   }
 
+  if (mode === 'vn-phonics-tiles') {
+    return (
+      <svg
+        viewBox="0 0 72 72"
+        className="h-16 w-16 shrink-0 select-none sm:h-18 sm:w-18"
+        aria-hidden="true"
+      >
+        <rect
+          x="4"
+          y="4"
+          width="64"
+          height="64"
+          rx="18"
+          fill="#e0f2fe"
+          stroke="#7dd3fc"
+          strokeWidth="2"
+        />
+        <rect x="10" y="18" width="22" height="24" rx="7" fill="#0ea5e9" />
+        <text x="21" y="35" textAnchor="middle" className="fill-white text-[14px] font-black">
+          b
+        </text>
+        <rect x="34" y="18" width="18" height="24" rx="7" fill="#fbbf24" />
+        <text x="43" y="35" textAnchor="middle" className="fill-amber-950 text-[14px] font-black">
+          a
+        </text>
+        <rect x="54" y="18" width="10" height="24" rx="5" fill="#fb7185" />
+        <text x="59" y="34" textAnchor="middle" className="fill-white text-[13px] font-black">
+          ´
+        </text>
+        <rect x="18" y="46" width="36" height="15" rx="7" fill="#ffffff" stroke="#38bdf8" strokeWidth="1.8" />
+        <text x="36" y="57" textAnchor="middle" className="fill-sky-800 text-[11px] font-black">
+          bá
+        </text>
+      </svg>
+    );
+  }
+
+  if (mode === 'vn-phonics-wheel') {
+    return (
+      <svg
+        viewBox="0 0 72 72"
+        className="h-16 w-16 shrink-0 select-none sm:h-18 sm:w-18"
+        aria-hidden="true"
+      >
+        <rect
+          x="4"
+          y="4"
+          width="64"
+          height="64"
+          rx="18"
+          fill="#d1fae5"
+          stroke="#6ee7b7"
+          strokeWidth="2"
+        />
+        <rect x="13" y="12" width="22" height="48" rx="9" fill="#ffffff" stroke="#34d399" strokeWidth="2" />
+        <text x="24" y="25" textAnchor="middle" className="fill-slate-400 text-[9px] font-bold">
+          b
+        </text>
+        <rect x="15" y="29" width="18" height="14" rx="5" fill="#10b981" />
+        <text x="24" y="40" textAnchor="middle" className="fill-white text-[11px] font-black">
+          c
+        </text>
+        <text x="24" y="54" textAnchor="middle" className="fill-slate-400 text-[9px] font-bold">
+          m
+        </text>
+        <rect x="38" y="24" width="22" height="24" rx="8" fill="#fbbf24" stroke="#f59e0b" strokeWidth="1.8" />
+        <text x="49" y="41" textAnchor="middle" className="fill-amber-950 text-[14px] font-black">
+          -a
+        </text>
+      </svg>
+    );
+  }
+
+  if (mode === 'vn-phonics-context') {
+    return (
+      <svg
+        viewBox="0 0 72 72"
+        className="h-16 w-16 shrink-0 select-none sm:h-18 sm:w-18"
+        aria-hidden="true"
+      >
+        <rect
+          x="4"
+          y="4"
+          width="64"
+          height="64"
+          rx="18"
+          fill="#f3e8ff"
+          stroke="#d8b4fe"
+          strokeWidth="2"
+        />
+        <rect x="12" y="14" width="22" height="20" rx="6" fill="#ffffff" stroke="#c084fc" strokeWidth="1.8" />
+        <text x="23" y="28" textAnchor="middle" className="fill-violet-800 text-[11px] font-black">
+          cá
+        </text>
+        <rect x="38" y="14" width="22" height="20" rx="6" fill="#8b5cf6" />
+        <text x="49" y="28" textAnchor="middle" className="fill-white text-[11px] font-black">
+          cà
+        </text>
+        <rect x="12" y="38" width="22" height="20" rx="6" fill="#ffffff" stroke="#c084fc" strokeWidth="1.8" />
+        <text x="23" y="52" textAnchor="middle" className="fill-violet-800 text-[11px] font-black">
+          cả
+        </text>
+        <rect x="38" y="38" width="22" height="20" rx="6" fill="#ffffff" stroke="#c084fc" strokeWidth="1.8" />
+        <text x="49" y="52" textAnchor="middle" className="fill-violet-800 text-[11px] font-black">
+          ca
+        </text>
+      </svg>
+    );
+  }
+
   return (
     <svg
       viewBox="0 0 72 72"
