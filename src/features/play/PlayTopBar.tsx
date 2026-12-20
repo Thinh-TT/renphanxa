@@ -8,7 +8,7 @@ import {
 } from 'lucide-react';
 import { ProgressBar } from '@/components/ui';
 
-type PlayAccent = 'sky' | 'emerald' | 'amber' | 'violet';
+type PlayAccent = 'sky' | 'emerald' | 'amber' | 'violet' | 'rose' | 'teal';
 
 interface PlayTopBarProps {
   current: number;
@@ -28,6 +28,8 @@ const ACCENT_ICON_TEXT: Record<PlayAccent, string> = {
   emerald: 'text-emerald-600',
   amber: 'text-amber-600',
   violet: 'text-violet-600',
+  rose: 'text-rose-600',
+  teal: 'text-teal-600',
 };
 
 const ACCENT_PILL: Record<PlayAccent, string> = {
@@ -35,6 +37,8 @@ const ACCENT_PILL: Record<PlayAccent, string> = {
   emerald: 'border-emerald-200 bg-emerald-50 text-emerald-900',
   amber: 'border-amber-200 bg-amber-50 text-amber-900',
   violet: 'border-violet-200 bg-violet-50 text-violet-900',
+  rose: 'border-rose-200 bg-rose-50 text-rose-900',
+  teal: 'border-teal-200 bg-teal-50 text-teal-900',
 };
 
 export function PlayTopBar({

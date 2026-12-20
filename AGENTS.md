@@ -20,23 +20,27 @@ Trước khi kết thúc bất kỳ thay đổi mã nguồn nào, luôn chạy `
 ## 2. Cấu trúc thư mục & Ranh giới module
 
 ```
-src/
-├── app/         # App shell, router trạng thái (Home / Play / Parent)
-├── components/
-│   ├── ui/      # BigButton, ProgressBar, StarReward, Confetti
-│   ├── keypad/  # ChoiceGrid (4 nút lớn), CustomNumPad (0-9, Xóa, Xác nhận)
-│   └── visuals/ # TenFrameSVG, DotClusterSVG, ShapeCanvasSVG
-├── engine/
-│   ├── types.ts
-│   ├── adaptive.ts    # Thuật toán trọng số lặp lại câu sai/chậm
-│   ├── audio.ts       # Web Audio API (OscillatorNode) + SpeechSynthesis (vi-VN)
-│   └── generators/    # subitizing, numberBonds, shapeGrouping, quickMath
-├── features/
-│   ├── home/    # Chọn 4 chế độ chơi + hiển thị streak
-│   ├── play/    # Màn hình chơi, gợi ý trực quan, tổng kết phiên
-│   └── parent/  # ParentGate, SettingsPanel, WeakSkillsReport
-└── store/
-    └── useAppStore.ts # Zustand + localStorage persist
+renphanxa/
+├── public/audio/vi-south/ # Gói audio MP3 tĩnh giọng nữ miền Nam (+ README ghi đè giọng gia đình)
+├── scripts/               # Script export danh mục & sinh audio VieNeu-TTS + ffmpeg
+└── src/
+    ├── app/         # App shell, router trạng thái (Home / Play / Parent)
+    ├── components/
+    │   ├── ui/      # BigButton, ProgressBar, StarReward, Confetti, Mascot
+    │   ├── keypad/  # ChoiceGrid, TextChoiceGrid, CustomNumPad (0-9, Xóa, Xác nhận)
+    │   └── visuals/ # TenFrameSVG, DotClusterSVG, ShapeCanvasSVG, vn/ (SVG phẳng + PlayCards)
+    ├── engine/
+    │   ├── types.ts
+    │   ├── adaptive.ts    # Thuật toán trọng số lặp lại câu sai/chậm
+    │   ├── audio.ts       # Web Audio API + Hybrid Audio (MP3 vi-south + SpeechSynthesis fallback)
+    │   ├── vietnamese/    # phonology, svgIds, lexicon, spellingBank, sentenceBank, audioManifest
+    │   └── generators/    # subitizing, numberBonds, shapeGrouping, quickMath, vnBlending, vnSpelling, vnSightReading, vnSentence
+    ├── features/
+    │   ├── home/    # Chọn 2 môn (Toán | Tiếng Việt) + 4 thẻ chế độ + streak/mục tiêu/hũ sao
+    │   ├── play/    # Màn hình chơi Toán & Tiếng Việt, gợi ý trực quan, tổng kết phiên
+    │   └── parent/  # ParentGate, SettingsPanel (2 tab), ParentDashboard (lọc môn)
+    └── store/
+        └── useAppStore.ts # Zustand + localStorage persist
 ```
 
 - **Tách biệt Engine và UI:** Các generator (`src/engine/generators/*`) và `src/engine/adaptive.ts` phải là pure TypeScript functions, không phụ thuộc React/DOM để test trực tiếp bằng Vitest trên Node.
@@ -49,9 +53,9 @@ src/
   - Kích thước nút tối thiểu `56x56px`; các nút đáp án ưu tiên từ `64px` trở lên.
   - Giữ `user-select: none` và `touch-action: manipulation` ở cấp toàn cục (`src/index.css`) để tránh zoom/bôi đen chữ khi bé chạm liên tục.
   - **Không dùng `<input>` hệ thống** cho câu trả lời của bé (tránh bật bàn phím ảo trên iPad/điện thoại). Dùng `ChoiceGrid` hoặc `CustomNumPad`.
-- **Âm thanh & Giọng đọc:**
+- **Âm thanh & Giọng đọc (Hybrid Audio):**
   - Dùng Web Audio API (`OscillatorNode`) tổng hợp âm thanh phản hồi (`ting` khi đúng, `boop` dịu khi sai), không phụ thuộc file audio ngoài.
-  - Web Speech API (`speechSynthesis`, ưu tiên giọng `vi-VN`) chỉ đọc khi bật cài đặt tương ứng hoặc bé bấm nút loa.
+  - Phần Tiếng Việt ưu tiên phát file MP3 tĩnh nhẹ tại `public/audio/vi-south/*.mp3` (giọng nữ miền Nam) và tự động fallback sang Web Speech API (`speechSynthesis`, ưu tiên giọng `vi-VN`) khi thiếu file hoặc thiết bị hạn chế; luôn có nút loa phát lại và tranh SVG phẳng nội bộ để chơi được ngay cả khi tắt loa.
 - **Phản hồi 2 bước khi sai:**
   - Sai lần 1: Rung nhẹ nút + tiếng `boop` dịu, giữ nguyên câu hỏi để bé thử lại.
   - Sai lần 2: Hiện gợi ý trực quan (khung 10 ô, làm mờ hình nhiễu, v.v.) giúp bé tự tìm ra đáp án thay vì ép bỏ qua.
@@ -60,10 +64,17 @@ src/
 
 Mọi generator bắt buộc tuân thủ các bất biến sau và phải có unit test Vitest kiểm chứng:
 
+### Bất biến cho Toán
 1. **Không số âm:** Phép trừ luôn đảm bảo `a >= b` (kết quả `>= 0`).
 2. **Đáp án nhiễu hợp lệ:** 3 đáp án nhiễu phải khác nhau đôi một, `>= 0`, không bao giờ trùng đáp án đúng, và nằm gần đáp án đúng (lệch `±1`, `±2`, `±3`, hoặc `±10` với bài tròn chục).
 3. **Khớp hình vẽ SVG:** Ở chế độ `shape-grouping`, số lượng hình thực tế render trên `ShapeCanvasSVG` phải khớp 100% với đáp án đúng và không chồng lấn tọa độ.
 4. **Không lặp liên tiếp:** Không sinh hai câu hỏi y hệt nhau ở 2 lượt kề nhau.
+
+### Bất biến cho Tiếng Việt
+1. **Toàn vẹn âm vị & từ vựng:** Mọi mục trong `lexicon.ts` phải thỏa `composeSyllable(onset, rime, tone) === targetSyllable` theo quy tắc bỏ dấu chuẩn GDPT 2018.
+2. **Khớp hình vẽ SVG nội bộ:** Mọi `svgId` trong `lexicon.ts`, `spellingBank.ts`, `sentenceBank.ts` phải tồn tại trong `VN_SVG_IDS` và `VN_ILLUSTRATION_MAP`.
+3. **Đáp án nhiễu sư phạm hợp lệ:** Các lựa chọn khác nhau đôi một, chứa đáp án đúng; `word-to-picture` có 4 thẻ `svgId` phân biệt; `order-words` không khởi đầu ở trạng thái đã xếp đúng sẵn.
+4. **Không lặp liên tiếp:** Không sinh hai mục cùng `id` ở 2 lượt kề nhau.
 
 ## 5. Adaptive Engine & Khu vực phụ huynh
 

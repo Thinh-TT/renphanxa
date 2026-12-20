@@ -1,4 +1,10 @@
-import type { AppSettings, GameMode, Question } from '../types';
+import type {
+  AppSettings,
+  GameMode,
+  MathGameMode,
+  Question,
+  VietnameseGameMode,
+} from '../types';
 
 export type QuestionGenerator = (settings: AppSettings) => Question;
 
@@ -7,9 +13,28 @@ export { generateQuickMathQuestion } from './quickMath';
 export { generateShapeGroupingQuestion } from './shapeGrouping';
 export { generateSubitizingQuestion } from './subitizing';
 
-export const GENERATOR_MODES: readonly GameMode[] = [
+export { generateVnBlendingQuestion } from './vnBlending';
+export { generateVnSentenceQuestion } from './vnSentence';
+export { generateVnSightReadingQuestion } from './vnSightReading';
+export { generateVnSpellingQuestion } from './vnSpelling';
+
+export const MATH_MODES: readonly MathGameMode[] = [
   'subitizing',
   'number-bonds',
   'shape-grouping',
   'quick-math',
+];
+
+export const VIETNAMESE_MODES: readonly VietnameseGameMode[] = [
+  'vn-blending',
+  'vn-spelling',
+  'vn-sight-reading',
+  'vn-sentence',
+];
+
+export const GENERATOR_MODES: readonly GameMode[] = [...MATH_MODES];
+
+export const ALL_GAME_MODES: readonly GameMode[] = [
+  ...MATH_MODES,
+  ...VIETNAMESE_MODES,
 ];

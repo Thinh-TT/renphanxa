@@ -1,4 +1,4 @@
-import { Flame, Settings, Star, Target } from 'lucide-react';
+import { BookOpen, Calculator, Flame, Settings, Star, Target } from 'lucide-react';
 import { Mascot } from '@/components/ui';
 import { ModePreviewSVG } from '@/components/visuals';
 import {
@@ -6,7 +6,7 @@ import {
   getEffectiveTodaySessions,
   getLocalDateKey,
 } from '@/engine/progress';
-import type { GameMode } from '@/engine/types';
+import type { GameMode, SubjectId } from '@/engine/types';
 import { useAppStore } from '@/store/useAppStore';
 
 interface HomeScreenProps {
@@ -14,13 +14,15 @@ interface HomeScreenProps {
   onOpenParent: () => void;
 }
 
-const MODE_CARDS: Array<{
+interface ModeCardMeta {
   mode: GameMode;
   title: string;
   subtitle: string;
   cardBgClass: string;
   pillClass: string;
-}> = [
+}
+
+const MATH_MODE_CARDS: readonly ModeCardMeta[] = [
   {
     mode: 'subitizing',
     title: 'Nhìn nhanh đoán số',
@@ -51,13 +53,66 @@ const MODE_CARDS: Array<{
   },
 ];
 
+const VIETNAMESE_MODE_CARDS: readonly ModeCardMeta[] = [
+  {
+    mode: 'vn-blending',
+    title: 'Ghép vần & Thanh điệu',
+    subtitle: 'Âm đầu, vần và 6 dấu thanh lớp 1',
+    cardBgClass: 'hover:border-rose-200',
+    pillClass: 'bg-rose-100 text-rose-800',
+  },
+  {
+    mode: 'vn-spelling',
+    title: 'Thám tử chính tả',
+    subtitle: 'Luật c/k, g/gh, ng/ngh và dấu hỏi/ngã',
+    cardBgClass: 'hover:border-teal-200',
+    pillClass: 'bg-teal-100 text-teal-800',
+  },
+  {
+    mode: 'vn-sight-reading',
+    title: 'Nhìn nhanh bắt chữ',
+    subtitle: 'Đọc trơn từ quen qua tranh minh họa',
+    cardBgClass: 'hover:border-amber-200',
+    pillClass: 'bg-amber-100 text-amber-800',
+  },
+  {
+    mode: 'vn-sentence',
+    title: 'Xếp câu & Đọc hiểu mini',
+    subtitle: 'Xếp thẻ từ thành câu và điền từ đúng',
+    cardBgClass: 'hover:border-violet-200',
+    pillClass: 'bg-violet-100 text-violet-800',
+  },
+];
+
+const SUBJECT_TABS: ReadonlyArray<{
+  id: SubjectId;
+  label: string;
+  activeClass: string;
+}> = [
+  {
+    id: 'math',
+    label: 'Toán',
+    activeClass: 'clay-btn-sky text-white',
+  },
+  {
+    id: 'vietnamese',
+    label: 'Tiếng Việt',
+    activeClass: 'clay-btn-pink text-white',
+  },
+];
+
 export function HomeScreen({ onSelectMode, onOpenParent }: HomeScreenProps) {
+  const activeSubject = useAppStore((s) => s.activeSubject);
+  const setActiveSubject = useAppStore((s) => s.setActiveSubject);
   const streakDays = useAppStore((s) => s.streakDays);
   const totalStars = useAppStore((s) => s.totalStars);
   const todaySessionsCount = useAppStore((s) => s.todaySessionsCount);
   const todaySessionsDate = useAppStore((s) => s.todaySessionsDate);
   const dailyGoalSessions = useAppStore((s) => s.settings.dailyGoalSessions ?? 2);
   const modeStats = useAppStore((s) => s.modeStats);
+
+  const visibleCards =
+    activeSubject === 'vietnamese' ? VIETNAMESE_MODE_CARDS : MATH_MODE_CARDS;
 
   const todayKey = getLocalDateKey();
   const effectiveToday = getEffectiveTodaySessions(
@@ -164,9 +219,39 @@ export function HomeScreen({ onSelectMode, onOpenParent }: HomeScreenProps) {
         </div>
       </section>
 
+      {/* 2-Subject Segmented Tab */}
+      <nav
+        className="clay-card-soft grid grid-cols-2 gap-2 p-1.5"
+        aria-label="Chọn môn học"
+      >
+        {SUBJECT_TABS.map((tab) => {
+          const isActive = activeSubject === tab.id;
+          return (
+            <button
+              key={tab.id}
+              type="button"
+              aria-pressed={isActive}
+              onClick={() => setActiveSubject(tab.id)}
+              className={`clay-btn font-display flex min-h-14 items-center justify-center gap-2 rounded-2xl text-lg font-extrabold transition-all sm:text-xl ${
+                isActive
+                  ? tab.activeClass
+                  : 'bg-transparent text-[var(--ink-muted)] hover:bg-white/70'
+              }`}
+            >
+              {tab.id === 'math' ? (
+                <Calculator className="h-5 w-5 shrink-0" />
+              ) : (
+                <BookOpen className="h-5 w-5 shrink-0" />
+              )}
+              <span>{tab.label}</span>
+            </button>
+          );
+        })}
+      </nav>
+
       {/* 4 Claymorphism Mode Cards */}
       <section className="grid grid-cols-1 gap-3.5 sm:grid-cols-2 sm:gap-4">
-        {MODE_CARDS.map(({ mode, title, subtitle, cardBgClass, pillClass }) => {
+        {visibleCards.map(({ mode, title, subtitle, cardBgClass, pillClass }) => {
           const sessions = modeStats[mode]?.sessionsCompleted ?? 0;
           return (
             <button

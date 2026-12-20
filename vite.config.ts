@@ -15,9 +15,9 @@ export default defineConfig({
       registerType: 'autoUpdate',
       includeAssets: ['favicon.svg', 'icons/icon-192.png', 'icons/icon-512.png'],
       manifest: {
-        name: 'Rèn Phản Xạ - Toán Lớp 1',
+        name: 'Rèn Phản Xạ - Toán & Tiếng Việt Lớp 1',
         short_name: 'Rèn Phản Xạ',
-        description: 'Ứng dụng rèn tư duy phản xạ toán học lớp 1',
+        description: 'Ứng dụng rèn tư duy phản xạ Toán và Tiếng Việt lớp 1',
         theme_color: '#FFF8EE',
         background_color: '#FFF8EE',
         display: 'standalone',
@@ -59,6 +59,20 @@ export default defineConfig({
               expiration: {
                 maxEntries: 20,
                 maxAgeSeconds: 60 * 60 * 24 * 365,
+              },
+              cacheableResponse: {
+                statuses: [0, 200],
+              },
+            },
+          },
+          {
+            urlPattern: /\/audio\/vi-south\/.*\.mp3$/i,
+            handler: 'CacheFirst',
+            options: {
+              cacheName: 'vn-audio-south',
+              expiration: {
+                maxEntries: 350,
+                maxAgeSeconds: 60 * 60 * 24 * 180,
               },
               cacheableResponse: {
                 statuses: [0, 200],

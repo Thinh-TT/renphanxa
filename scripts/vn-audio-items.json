@@ -1,0 +1,1462 @@
+[
+  {
+    "id": "sample_greeting",
+    "text": "Chào bé! Mình cùng luyện tiếng Việt mỗi ngày nhé!",
+    "category": "greeting"
+  },
+  {
+    "id": "onset_b",
+    "text": "bờ",
+    "category": "onset"
+  },
+  {
+    "id": "onset_c",
+    "text": "cờ",
+    "category": "onset"
+  },
+  {
+    "id": "onset_ch",
+    "text": "chờ",
+    "category": "onset"
+  },
+  {
+    "id": "onset_d",
+    "text": "dờ",
+    "category": "onset"
+  },
+  {
+    "id": "onset_dd",
+    "text": "đờ",
+    "category": "onset"
+  },
+  {
+    "id": "onset_g",
+    "text": "gờ",
+    "category": "onset"
+  },
+  {
+    "id": "onset_gh",
+    "text": "gờ",
+    "category": "onset"
+  },
+  {
+    "id": "onset_gi",
+    "text": "dờ",
+    "category": "onset"
+  },
+  {
+    "id": "onset_h",
+    "text": "hờ",
+    "category": "onset"
+  },
+  {
+    "id": "onset_k",
+    "text": "ca",
+    "category": "onset"
+  },
+  {
+    "id": "onset_kh",
+    "text": "khờ",
+    "category": "onset"
+  },
+  {
+    "id": "onset_l",
+    "text": "lờ",
+    "category": "onset"
+  },
+  {
+    "id": "onset_m",
+    "text": "mờ",
+    "category": "onset"
+  },
+  {
+    "id": "onset_n",
+    "text": "nờ",
+    "category": "onset"
+  },
+  {
+    "id": "onset_ng",
+    "text": "ngờ",
+    "category": "onset"
+  },
+  {
+    "id": "onset_ngh",
+    "text": "ngờ",
+    "category": "onset"
+  },
+  {
+    "id": "onset_nh",
+    "text": "nhờ",
+    "category": "onset"
+  },
+  {
+    "id": "onset_p",
+    "text": "pờ",
+    "category": "onset"
+  },
+  {
+    "id": "onset_ph",
+    "text": "phờ",
+    "category": "onset"
+  },
+  {
+    "id": "onset_qu",
+    "text": "quờ",
+    "category": "onset"
+  },
+  {
+    "id": "onset_r",
+    "text": "rờ",
+    "category": "onset"
+  },
+  {
+    "id": "onset_s",
+    "text": "sờ",
+    "category": "onset"
+  },
+  {
+    "id": "onset_t",
+    "text": "tờ",
+    "category": "onset"
+  },
+  {
+    "id": "onset_th",
+    "text": "thờ",
+    "category": "onset"
+  },
+  {
+    "id": "onset_tr",
+    "text": "trờ",
+    "category": "onset"
+  },
+  {
+    "id": "onset_v",
+    "text": "vờ",
+    "category": "onset"
+  },
+  {
+    "id": "onset_x",
+    "text": "xờ",
+    "category": "onset"
+  },
+  {
+    "id": "tone_ngang",
+    "text": "thanh ngang, không dấu",
+    "category": "tone"
+  },
+  {
+    "id": "tone_sac",
+    "text": "dấu sắc",
+    "category": "tone"
+  },
+  {
+    "id": "tone_huyen",
+    "text": "dấu huyền",
+    "category": "tone"
+  },
+  {
+    "id": "tone_hoi",
+    "text": "dấu hỏi",
+    "category": "tone"
+  },
+  {
+    "id": "tone_nga",
+    "text": "dấu ngã",
+    "category": "tone"
+  },
+  {
+    "id": "tone_nang",
+    "text": "dấu nặng",
+    "category": "tone"
+  },
+  {
+    "id": "word_ca",
+    "text": "con cá",
+    "category": "word"
+  },
+  {
+    "id": "syl_ca",
+    "text": "cá",
+    "category": "syllable"
+  },
+  {
+    "id": "rime_a",
+    "text": "a",
+    "category": "rime"
+  },
+  {
+    "id": "word_ga",
+    "text": "con gà",
+    "category": "word"
+  },
+  {
+    "id": "syl_ga",
+    "text": "gà",
+    "category": "syllable"
+  },
+  {
+    "id": "word_bo",
+    "text": "con bò",
+    "category": "word"
+  },
+  {
+    "id": "syl_bo",
+    "text": "bò",
+    "category": "syllable"
+  },
+  {
+    "id": "rime_o",
+    "text": "o",
+    "category": "rime"
+  },
+  {
+    "id": "word_tho",
+    "text": "con thỏ",
+    "category": "word"
+  },
+  {
+    "id": "syl_tho",
+    "text": "thỏ",
+    "category": "syllable"
+  },
+  {
+    "id": "word_cho",
+    "text": "con chó",
+    "category": "word"
+  },
+  {
+    "id": "syl_cho",
+    "text": "chó",
+    "category": "syllable"
+  },
+  {
+    "id": "word_de",
+    "text": "con dê",
+    "category": "word"
+  },
+  {
+    "id": "syl_de",
+    "text": "dê",
+    "category": "syllable"
+  },
+  {
+    "id": "rime_ee",
+    "text": "ê",
+    "category": "rime"
+  },
+  {
+    "id": "word_rua",
+    "text": "con rùa",
+    "category": "word"
+  },
+  {
+    "id": "syl_rua",
+    "text": "rùa",
+    "category": "syllable"
+  },
+  {
+    "id": "rime_ua",
+    "text": "ua",
+    "category": "rime"
+  },
+  {
+    "id": "word_nha",
+    "text": "ngôi nhà",
+    "category": "word"
+  },
+  {
+    "id": "syl_nha",
+    "text": "nhà",
+    "category": "syllable"
+  },
+  {
+    "id": "word_ghe",
+    "text": "cái ghế",
+    "category": "word"
+  },
+  {
+    "id": "syl_ghe",
+    "text": "ghế",
+    "category": "syllable"
+  },
+  {
+    "id": "word_mu",
+    "text": "cái mũ",
+    "category": "word"
+  },
+  {
+    "id": "syl_mu",
+    "text": "mũ",
+    "category": "syllable"
+  },
+  {
+    "id": "rime_u",
+    "text": "u",
+    "category": "rime"
+  },
+  {
+    "id": "word_no",
+    "text": "cái nơ",
+    "category": "word"
+  },
+  {
+    "id": "syl_no",
+    "text": "nơ",
+    "category": "syllable"
+  },
+  {
+    "id": "rime_ow",
+    "text": "ơ",
+    "category": "rime"
+  },
+  {
+    "id": "word_co",
+    "text": "lá cờ",
+    "category": "word"
+  },
+  {
+    "id": "syl_co",
+    "text": "cờ",
+    "category": "syllable"
+  },
+  {
+    "id": "word_xe",
+    "text": "xe ô tô",
+    "category": "word"
+  },
+  {
+    "id": "syl_xe",
+    "text": "xe",
+    "category": "syllable"
+  },
+  {
+    "id": "rime_e",
+    "text": "e",
+    "category": "rime"
+  },
+  {
+    "id": "word_la",
+    "text": "chiếc lá",
+    "category": "word"
+  },
+  {
+    "id": "syl_la",
+    "text": "lá",
+    "category": "syllable"
+  },
+  {
+    "id": "word_co_cay",
+    "text": "bụi cỏ",
+    "category": "word"
+  },
+  {
+    "id": "syl_co_hoi",
+    "text": "cỏ",
+    "category": "syllable"
+  },
+  {
+    "id": "word_khe",
+    "text": "quả khế",
+    "category": "word"
+  },
+  {
+    "id": "syl_khe",
+    "text": "khế",
+    "category": "syllable"
+  },
+  {
+    "id": "word_pho",
+    "text": "tô phở",
+    "category": "word"
+  },
+  {
+    "id": "syl_pho",
+    "text": "phở",
+    "category": "syllable"
+  },
+  {
+    "id": "word_dua",
+    "text": "dưa hấu",
+    "category": "word"
+  },
+  {
+    "id": "syl_dua",
+    "text": "dưa",
+    "category": "syllable"
+  },
+  {
+    "id": "rime_uwa",
+    "text": "ưa",
+    "category": "rime"
+  },
+  {
+    "id": "word_me",
+    "text": "mẹ hiền",
+    "category": "word"
+  },
+  {
+    "id": "syl_me",
+    "text": "mẹ",
+    "category": "syllable"
+  },
+  {
+    "id": "word_ba",
+    "text": "bà nội",
+    "category": "word"
+  },
+  {
+    "id": "syl_ba",
+    "text": "bà",
+    "category": "syllable"
+  },
+  {
+    "id": "word_lua",
+    "text": "ngọn lửa",
+    "category": "word"
+  },
+  {
+    "id": "syl_lua",
+    "text": "lửa",
+    "category": "syllable"
+  },
+  {
+    "id": "word_dia",
+    "text": "cái đĩa",
+    "category": "word"
+  },
+  {
+    "id": "syl_dia",
+    "text": "đĩa",
+    "category": "syllable"
+  },
+  {
+    "id": "rime_ia",
+    "text": "ia",
+    "category": "rime"
+  },
+  {
+    "id": "word_ngo",
+    "text": "bắp ngô",
+    "category": "word"
+  },
+  {
+    "id": "syl_ngo",
+    "text": "ngô",
+    "category": "syllable"
+  },
+  {
+    "id": "rime_oo",
+    "text": "ô",
+    "category": "rime"
+  },
+  {
+    "id": "word_ho",
+    "text": "con hổ",
+    "category": "word"
+  },
+  {
+    "id": "syl_ho",
+    "text": "hổ",
+    "category": "syllable"
+  },
+  {
+    "id": "word_meo",
+    "text": "con mèo",
+    "category": "word"
+  },
+  {
+    "id": "syl_meo",
+    "text": "mèo",
+    "category": "syllable"
+  },
+  {
+    "id": "rime_eo",
+    "text": "eo",
+    "category": "rime"
+  },
+  {
+    "id": "word_vit",
+    "text": "con vịt",
+    "category": "word"
+  },
+  {
+    "id": "syl_vit",
+    "text": "vịt",
+    "category": "syllable"
+  },
+  {
+    "id": "rime_it",
+    "text": "it",
+    "category": "rime"
+  },
+  {
+    "id": "word_ong",
+    "text": "con ong",
+    "category": "word"
+  },
+  {
+    "id": "syl_ong",
+    "text": "ong",
+    "category": "syllable"
+  },
+  {
+    "id": "rime_ong",
+    "text": "ong",
+    "category": "rime"
+  },
+  {
+    "id": "word_ech",
+    "text": "con ếch",
+    "category": "word"
+  },
+  {
+    "id": "syl_ech",
+    "text": "ếch",
+    "category": "syllable"
+  },
+  {
+    "id": "rime_eech",
+    "text": "êch",
+    "category": "rime"
+  },
+  {
+    "id": "word_trau",
+    "text": "con trâu",
+    "category": "word"
+  },
+  {
+    "id": "syl_trau",
+    "text": "trâu",
+    "category": "syllable"
+  },
+  {
+    "id": "rime_aau",
+    "text": "âu",
+    "category": "rime"
+  },
+  {
+    "id": "word_chim",
+    "text": "con chim",
+    "category": "word"
+  },
+  {
+    "id": "syl_chim",
+    "text": "chim",
+    "category": "syllable"
+  },
+  {
+    "id": "rime_im",
+    "text": "im",
+    "category": "rime"
+  },
+  {
+    "id": "word_sau",
+    "text": "con sâu",
+    "category": "word"
+  },
+  {
+    "id": "syl_sau",
+    "text": "sâu",
+    "category": "syllable"
+  },
+  {
+    "id": "word_soc",
+    "text": "con sóc",
+    "category": "word"
+  },
+  {
+    "id": "syl_soc",
+    "text": "sóc",
+    "category": "syllable"
+  },
+  {
+    "id": "rime_oc",
+    "text": "oc",
+    "category": "rime"
+  },
+  {
+    "id": "word_ran",
+    "text": "con rắn",
+    "category": "word"
+  },
+  {
+    "id": "syl_ran",
+    "text": "rắn",
+    "category": "syllable"
+  },
+  {
+    "id": "rime_awn",
+    "text": "ăn",
+    "category": "rime"
+  },
+  {
+    "id": "word_heo",
+    "text": "con heo",
+    "category": "word"
+  },
+  {
+    "id": "syl_heo",
+    "text": "heo",
+    "category": "syllable"
+  },
+  {
+    "id": "word_coc",
+    "text": "con cóc",
+    "category": "word"
+  },
+  {
+    "id": "syl_coc",
+    "text": "cóc",
+    "category": "syllable"
+  },
+  {
+    "id": "word_cam",
+    "text": "quả cam",
+    "category": "word"
+  },
+  {
+    "id": "syl_cam",
+    "text": "cam",
+    "category": "syllable"
+  },
+  {
+    "id": "rime_am",
+    "text": "am",
+    "category": "rime"
+  },
+  {
+    "id": "word_chanh",
+    "text": "quả chanh",
+    "category": "word"
+  },
+  {
+    "id": "syl_chanh",
+    "text": "chanh",
+    "category": "syllable"
+  },
+  {
+    "id": "rime_anh",
+    "text": "anh",
+    "category": "rime"
+  },
+  {
+    "id": "word_dau",
+    "text": "quả dâu",
+    "category": "word"
+  },
+  {
+    "id": "syl_dau",
+    "text": "dâu",
+    "category": "syllable"
+  },
+  {
+    "id": "word_sua",
+    "text": "hộp sữa",
+    "category": "word"
+  },
+  {
+    "id": "syl_sua",
+    "text": "sữa",
+    "category": "syllable"
+  },
+  {
+    "id": "word_banh_mi",
+    "text": "bánh mì",
+    "category": "word"
+  },
+  {
+    "id": "syl_banh",
+    "text": "bánh",
+    "category": "syllable"
+  },
+  {
+    "id": "word_trung",
+    "text": "quả trứng",
+    "category": "word"
+  },
+  {
+    "id": "syl_trung",
+    "text": "trứng",
+    "category": "syllable"
+  },
+  {
+    "id": "rime_uwng",
+    "text": "ưng",
+    "category": "rime"
+  },
+  {
+    "id": "word_xoi",
+    "text": "xôi gấc",
+    "category": "word"
+  },
+  {
+    "id": "syl_xoi",
+    "text": "xôi",
+    "category": "syllable"
+  },
+  {
+    "id": "rime_ooi",
+    "text": "ôi",
+    "category": "rime"
+  },
+  {
+    "id": "word_cu_cai",
+    "text": "củ cải",
+    "category": "word"
+  },
+  {
+    "id": "syl_cai",
+    "text": "cải",
+    "category": "syllable"
+  },
+  {
+    "id": "rime_ai",
+    "text": "ai",
+    "category": "rime"
+  },
+  {
+    "id": "word_ban",
+    "text": "cái bàn",
+    "category": "word"
+  },
+  {
+    "id": "syl_ban",
+    "text": "bàn",
+    "category": "syllable"
+  },
+  {
+    "id": "rime_an",
+    "text": "an",
+    "category": "rime"
+  },
+  {
+    "id": "word_keo",
+    "text": "cái kéo",
+    "category": "word"
+  },
+  {
+    "id": "syl_keo",
+    "text": "kéo",
+    "category": "syllable"
+  },
+  {
+    "id": "word_but",
+    "text": "bút chì",
+    "category": "word"
+  },
+  {
+    "id": "syl_but",
+    "text": "bút",
+    "category": "syllable"
+  },
+  {
+    "id": "rime_ut",
+    "text": "ut",
+    "category": "rime"
+  },
+  {
+    "id": "word_dep",
+    "text": "đôi dép",
+    "category": "word"
+  },
+  {
+    "id": "syl_dep",
+    "text": "dép",
+    "category": "syllable"
+  },
+  {
+    "id": "rime_ep",
+    "text": "ep",
+    "category": "rime"
+  },
+  {
+    "id": "word_choi",
+    "text": "cái chổi",
+    "category": "word"
+  },
+  {
+    "id": "syl_choi",
+    "text": "chổi",
+    "category": "syllable"
+  },
+  {
+    "id": "word_trong",
+    "text": "cái trống",
+    "category": "word"
+  },
+  {
+    "id": "syl_trong",
+    "text": "trống",
+    "category": "syllable"
+  },
+  {
+    "id": "rime_oong",
+    "text": "ông",
+    "category": "rime"
+  },
+  {
+    "id": "word_xeng",
+    "text": "cái xẻng",
+    "category": "word"
+  },
+  {
+    "id": "syl_xeng",
+    "text": "xẻng",
+    "category": "syllable"
+  },
+  {
+    "id": "rime_eng",
+    "text": "eng",
+    "category": "rime"
+  },
+  {
+    "id": "word_den_long",
+    "text": "đèn lồng",
+    "category": "word"
+  },
+  {
+    "id": "syl_den",
+    "text": "đèn",
+    "category": "syllable"
+  },
+  {
+    "id": "rime_en",
+    "text": "en",
+    "category": "rime"
+  },
+  {
+    "id": "word_chen",
+    "text": "cái chén",
+    "category": "word"
+  },
+  {
+    "id": "syl_chen",
+    "text": "chén",
+    "category": "syllable"
+  },
+  {
+    "id": "word_coc_nuoc",
+    "text": "chiếc cốc",
+    "category": "word"
+  },
+  {
+    "id": "syl_coc_uong",
+    "text": "cốc",
+    "category": "syllable"
+  },
+  {
+    "id": "rime_ooc",
+    "text": "ôc",
+    "category": "rime"
+  },
+  {
+    "id": "word_khan",
+    "text": "cái khăn",
+    "category": "word"
+  },
+  {
+    "id": "syl_khan",
+    "text": "khăn",
+    "category": "syllable"
+  },
+  {
+    "id": "word_mat_troi",
+    "text": "mặt trời",
+    "category": "word"
+  },
+  {
+    "id": "syl_troi",
+    "text": "trời",
+    "category": "syllable"
+  },
+  {
+    "id": "rime_owi",
+    "text": "ơi",
+    "category": "rime"
+  },
+  {
+    "id": "word_trang",
+    "text": "mặt trăng",
+    "category": "word"
+  },
+  {
+    "id": "syl_trang",
+    "text": "trăng",
+    "category": "syllable"
+  },
+  {
+    "id": "rime_awng",
+    "text": "ăng",
+    "category": "rime"
+  },
+  {
+    "id": "word_sao",
+    "text": "ngôi sao",
+    "category": "word"
+  },
+  {
+    "id": "syl_sao",
+    "text": "sao",
+    "category": "syllable"
+  },
+  {
+    "id": "rime_ao",
+    "text": "ao",
+    "category": "rime"
+  },
+  {
+    "id": "word_sen",
+    "text": "hoa sen",
+    "category": "word"
+  },
+  {
+    "id": "syl_sen",
+    "text": "sen",
+    "category": "syllable"
+  },
+  {
+    "id": "word_hoa_hong",
+    "text": "hoa hồng",
+    "category": "word"
+  },
+  {
+    "id": "syl_hong",
+    "text": "hồng",
+    "category": "syllable"
+  },
+  {
+    "id": "word_tre",
+    "text": "cây tre",
+    "category": "word"
+  },
+  {
+    "id": "syl_tre",
+    "text": "tre",
+    "category": "syllable"
+  },
+  {
+    "id": "word_bang",
+    "text": "cây bàng",
+    "category": "word"
+  },
+  {
+    "id": "syl_bang",
+    "text": "bàng",
+    "category": "syllable"
+  },
+  {
+    "id": "rime_ang",
+    "text": "ang",
+    "category": "rime"
+  },
+  {
+    "id": "word_may",
+    "text": "đám mây",
+    "category": "word"
+  },
+  {
+    "id": "syl_may",
+    "text": "mây",
+    "category": "syllable"
+  },
+  {
+    "id": "rime_aay",
+    "text": "ây",
+    "category": "rime"
+  },
+  {
+    "id": "word_gio",
+    "text": "gió thổi",
+    "category": "word"
+  },
+  {
+    "id": "syl_gio",
+    "text": "gió",
+    "category": "syllable"
+  },
+  {
+    "id": "word_kien",
+    "text": "con kiến",
+    "category": "word"
+  },
+  {
+    "id": "syl_kien",
+    "text": "kiến",
+    "category": "syllable"
+  },
+  {
+    "id": "rime_ieen",
+    "text": "iên",
+    "category": "rime"
+  },
+  {
+    "id": "word_huou",
+    "text": "con hươu",
+    "category": "word"
+  },
+  {
+    "id": "syl_huou",
+    "text": "hươu",
+    "category": "syllable"
+  },
+  {
+    "id": "rime_uwowu",
+    "text": "ươu",
+    "category": "rime"
+  },
+  {
+    "id": "word_ngua",
+    "text": "con ngựa",
+    "category": "word"
+  },
+  {
+    "id": "syl_ngua",
+    "text": "ngựa",
+    "category": "syllable"
+  },
+  {
+    "id": "word_chuot",
+    "text": "con chuột",
+    "category": "word"
+  },
+  {
+    "id": "syl_chuot",
+    "text": "chuột",
+    "category": "syllable"
+  },
+  {
+    "id": "rime_uoot",
+    "text": "uôt",
+    "category": "rime"
+  },
+  {
+    "id": "word_chuoi",
+    "text": "quả chuối",
+    "category": "word"
+  },
+  {
+    "id": "syl_chuoi",
+    "text": "chuối",
+    "category": "syllable"
+  },
+  {
+    "id": "rime_uooi",
+    "text": "uôi",
+    "category": "rime"
+  },
+  {
+    "id": "word_buoi",
+    "text": "quả bưởi",
+    "category": "word"
+  },
+  {
+    "id": "syl_buoi",
+    "text": "bưởi",
+    "category": "syllable"
+  },
+  {
+    "id": "rime_uwowi",
+    "text": "ươi",
+    "category": "rime"
+  },
+  {
+    "id": "word_xoai",
+    "text": "quả xoài",
+    "category": "word"
+  },
+  {
+    "id": "syl_xoai",
+    "text": "xoài",
+    "category": "syllable"
+  },
+  {
+    "id": "rime_oai",
+    "text": "oai",
+    "category": "rime"
+  },
+  {
+    "id": "word_hat_dau",
+    "text": "hạt đậu",
+    "category": "word"
+  },
+  {
+    "id": "syl_dau_hat",
+    "text": "đậu",
+    "category": "syllable"
+  },
+  {
+    "id": "word_nhan",
+    "text": "quả nhãn",
+    "category": "word"
+  },
+  {
+    "id": "syl_nhan",
+    "text": "nhãn",
+    "category": "syllable"
+  },
+  {
+    "id": "word_sach",
+    "text": "quyển sách",
+    "category": "word"
+  },
+  {
+    "id": "syl_sach",
+    "text": "sách",
+    "category": "syllable"
+  },
+  {
+    "id": "rime_ach",
+    "text": "ach",
+    "category": "rime"
+  },
+  {
+    "id": "word_giay",
+    "text": "đôi giày",
+    "category": "word"
+  },
+  {
+    "id": "syl_giay",
+    "text": "giày",
+    "category": "syllable"
+  },
+  {
+    "id": "rime_ay",
+    "text": "ay",
+    "category": "rime"
+  },
+  {
+    "id": "word_giuong",
+    "text": "cái giường",
+    "category": "word"
+  },
+  {
+    "id": "syl_giuong",
+    "text": "giường",
+    "category": "syllable"
+  },
+  {
+    "id": "rime_uwowng",
+    "text": "ương",
+    "category": "rime"
+  },
+  {
+    "id": "word_xe_dap",
+    "text": "xe đạp",
+    "category": "word"
+  },
+  {
+    "id": "syl_dap",
+    "text": "đạp",
+    "category": "syllable"
+  },
+  {
+    "id": "rime_ap",
+    "text": "ap",
+    "category": "rime"
+  },
+  {
+    "id": "word_thuoc",
+    "text": "cây thước",
+    "category": "word"
+  },
+  {
+    "id": "syl_thuoc",
+    "text": "thước",
+    "category": "syllable"
+  },
+  {
+    "id": "rime_uwowc",
+    "text": "ươc",
+    "category": "rime"
+  },
+  {
+    "id": "word_gieng",
+    "text": "cái giếng",
+    "category": "word"
+  },
+  {
+    "id": "syl_gieng",
+    "text": "giếng",
+    "category": "syllable"
+  },
+  {
+    "id": "rime_ieeng",
+    "text": "iêng",
+    "category": "rime"
+  },
+  {
+    "id": "word_dieu",
+    "text": "cánh diều",
+    "category": "word"
+  },
+  {
+    "id": "syl_dieu",
+    "text": "diều",
+    "category": "syllable"
+  },
+  {
+    "id": "rime_ieeu",
+    "text": "iêu",
+    "category": "rime"
+  },
+  {
+    "id": "word_thuyen",
+    "text": "thuyền buồm",
+    "category": "word"
+  },
+  {
+    "id": "syl_thuyen",
+    "text": "thuyền",
+    "category": "syllable"
+  },
+  {
+    "id": "rime_uyeen",
+    "text": "uyên",
+    "category": "rime"
+  },
+  {
+    "id": "word_vuon",
+    "text": "khu vườn",
+    "category": "word"
+  },
+  {
+    "id": "syl_vuon",
+    "text": "vườn",
+    "category": "syllable"
+  },
+  {
+    "id": "rime_uwown",
+    "text": "ươn",
+    "category": "rime"
+  },
+  {
+    "id": "word_nui",
+    "text": "ngọn núi",
+    "category": "word"
+  },
+  {
+    "id": "syl_nui",
+    "text": "núi",
+    "category": "syllable"
+  },
+  {
+    "id": "rime_ui",
+    "text": "ui",
+    "category": "rime"
+  },
+  {
+    "id": "word_huong_duong",
+    "text": "hướng dương",
+    "category": "word"
+  },
+  {
+    "id": "syl_duong",
+    "text": "dương",
+    "category": "syllable"
+  },
+  {
+    "id": "spell_ke_sach",
+    "text": "kệ sách",
+    "category": "spelling"
+  },
+  {
+    "id": "spell_ghi_bai",
+    "text": "ghi bài",
+    "category": "spelling"
+  },
+  {
+    "id": "spell_ban_go",
+    "text": "bàn gỗ",
+    "category": "spelling"
+  },
+  {
+    "id": "spell_ghe_bien",
+    "text": "con ghẹ",
+    "category": "spelling"
+  },
+  {
+    "id": "spell_cu_nghe",
+    "text": "củ nghệ",
+    "category": "spelling"
+  },
+  {
+    "id": "spell_nghi_ngoi",
+    "text": "nghỉ ngơi",
+    "category": "spelling"
+  },
+  {
+    "id": "spell_nghe_trong",
+    "text": "nghe trống",
+    "category": "spelling"
+  },
+  {
+    "id": "sent_be_di_hoc",
+    "text": "Bé đi học.",
+    "category": "sentence"
+  },
+  {
+    "id": "sent_me_nau_pho",
+    "text": "Mẹ nấu phở.",
+    "category": "sentence"
+  },
+  {
+    "id": "sent_ba_be_be",
+    "text": "Ba bế bé.",
+    "category": "sentence"
+  },
+  {
+    "id": "sent_bo_an_co",
+    "text": "Bò ăn cỏ.",
+    "category": "sentence"
+  },
+  {
+    "id": "sent_ca_boi_loi",
+    "text": "Cá bơi lội.",
+    "category": "sentence"
+  },
+  {
+    "id": "sent_ga_gay_som",
+    "text": "Gà gáy sớm.",
+    "category": "sentence"
+  },
+  {
+    "id": "sent_tho_an_la",
+    "text": "Thỏ ăn lá.",
+    "category": "sentence"
+  },
+  {
+    "id": "sent_be_an_cam",
+    "text": "Bé ăn quả cam.",
+    "category": "sentence"
+  },
+  {
+    "id": "sent_meo_bat_chuot",
+    "text": "Mèo bắt chuột.",
+    "category": "sentence"
+  },
+  {
+    "id": "sent_chim_hot_vang",
+    "text": "Chim hót trên cây.",
+    "category": "sentence"
+  },
+  {
+    "id": "sent_be_uong_sua",
+    "text": "Bé uống hộp sữa.",
+    "category": "sentence"
+  },
+  {
+    "id": "sent_ba_ke_chuyen",
+    "text": "Bà kể chuyện hay.",
+    "category": "sentence"
+  },
+  {
+    "id": "sent_hoa_sen_no",
+    "text": "Hoa sen nở đẹp.",
+    "category": "sentence"
+  },
+  {
+    "id": "sent_ong_lam_mat",
+    "text": "Chú ong làm mật.",
+    "category": "sentence"
+  },
+  {
+    "id": "sent_trang_sang_qua",
+    "text": "Đêm nay trăng sáng.",
+    "category": "sentence"
+  },
+  {
+    "id": "sent_be_thich_doc_sach",
+    "text": "Bé rất thích đọc sách.",
+    "category": "sentence"
+  },
+  {
+    "id": "sent_thuyen_ra_khoi",
+    "text": "Thuyền buồm lướt trên sóng.",
+    "category": "sentence"
+  },
+  {
+    "id": "sent_dieu_bay_cao",
+    "text": "Cánh diều bay rất cao.",
+    "category": "sentence"
+  },
+  {
+    "id": "sent_vuon_co_hoa",
+    "text": "Khu vườn có nhiều hoa.",
+    "category": "sentence"
+  },
+  {
+    "id": "sent_be_di_xe_dap",
+    "text": "Bé đạp xe ngoài sân.",
+    "category": "sentence"
+  },
+  {
+    "id": "sent_clz_ca_boi",
+    "text": "Con cá bơi dưới hồ.",
+    "category": "sentence"
+  },
+  {
+    "id": "sent_clz_tho_tai_dai",
+    "text": "Con thỏ có đôi tai dài.",
+    "category": "sentence"
+  },
+  {
+    "id": "sent_clz_cho_giu_nha",
+    "text": "Chú chó giữ nhà rất giỏi.",
+    "category": "sentence"
+  },
+  {
+    "id": "sent_clz_mat_troi",
+    "text": "Buổi sáng mặt trời tỏa nắng ấm.",
+    "category": "sentence"
+  },
+  {
+    "id": "sent_clz_chim_hot",
+    "text": "Chú chim hót líu lo trên cành.",
+    "category": "sentence"
+  },
+  {
+    "id": "sent_clz_meo_bat_chuot",
+    "text": "Mèo con thích nằm sưởi nắng.",
+    "category": "sentence"
+  },
+  {
+    "id": "sent_clz_dua_hau",
+    "text": "Quả dưa hấu có ruột màu đỏ.",
+    "category": "sentence"
+  },
+  {
+    "id": "sent_clz_chanh_chua",
+    "text": "Quả chanh có vị rất chua.",
+    "category": "sentence"
+  },
+  {
+    "id": "sent_clz_but_chi",
+    "text": "Bé cầm bút chì để vẽ tranh.",
+    "category": "sentence"
+  },
+  {
+    "id": "sent_clz_choi_quet_nha",
+    "text": "Bé dùng chổi quét nhà giúp mẹ.",
+    "category": "sentence"
+  },
+  {
+    "id": "sent_clz_ong_hut_mat",
+    "text": "Chú ong chăm chỉ hút mật hoa.",
+    "category": "sentence"
+  },
+  {
+    "id": "sent_clz_sach_hay",
+    "text": "Tối nào bé cũng đọc sách cùng mẹ.",
+    "category": "sentence"
+  },
+  {
+    "id": "sent_clz_chuoi_chin",
+    "text": "Nải chuối chín có màu vàng tươi.",
+    "category": "sentence"
+  },
+  {
+    "id": "sent_clz_gio_mat",
+    "text": "Có gió thổi, cánh diều bay cao.",
+    "category": "sentence"
+  }
+]

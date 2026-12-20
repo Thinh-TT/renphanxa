@@ -1,3 +1,4 @@
+import { useState } from 'react';
 import { Flame, Star, Target } from 'lucide-react';
 import { getSkillWeight } from '@/engine/adaptive';
 import {
@@ -5,20 +6,27 @@ import {
   getEffectiveTodaySessions,
   getLocalDateKey,
 } from '@/engine/progress';
-import type { GameMode } from '@/engine/types';
+import type { GameMode, SubjectId } from '@/engine/types';
 import { useAppStore } from '@/store/useAppStore';
+
+type SubjectFilter = 'all' | SubjectId;
 
 const MODE_LABELS: ReadonlyArray<{
   mode: GameMode;
+  subject: SubjectId;
   title: string;
 }> = [
-  { mode: 'subitizing', title: 'Nhìn nhanh đoán số' },
-  { mode: 'number-bonds', title: 'Ghép tròn 10' },
-  { mode: 'shape-grouping', title: 'Gom nhóm & Đếm hình' },
-  { mode: 'quick-math', title: 'Phản xạ cộng trừ' },
+  { mode: 'subitizing', subject: 'math', title: 'Nhìn nhanh đoán số' },
+  { mode: 'number-bonds', subject: 'math', title: 'Ghép tròn 10' },
+  { mode: 'shape-grouping', subject: 'math', title: 'Gom nhóm & Đếm hình' },
+  { mode: 'quick-math', subject: 'math', title: 'Phản xạ cộng trừ' },
+  { mode: 'vn-blending', subject: 'vietnamese', title: 'Ghép vần & Thanh điệu' },
+  { mode: 'vn-spelling', subject: 'vietnamese', title: 'Thám tử chính tả' },
+  { mode: 'vn-sight-reading', subject: 'vietnamese', title: 'Nhìn nhanh bắt chữ' },
+  { mode: 'vn-sentence', subject: 'vietnamese', title: 'Xếp câu & Đọc hiểu' },
 ];
 
-const MATH_SKILL_LABELS: Record<string, string> = {
+const SKILL_LABELS: Record<string, string> = {
   add_within_10: 'Cộng trong phạm vi 10',
   sub_within_10: 'Trừ trong phạm vi 10',
   missing_within_10: 'Điền ô trống (0–10)',
@@ -31,7 +39,35 @@ const MATH_SKILL_LABELS: Record<string, string> = {
   add_tens_100: 'Cộng tròn chục 0–100',
   sub_tens_100: 'Trừ tròn chục 0–100',
   missing_tens_100: 'Điền ô trống (tròn chục)',
+  vn_blend_open: 'Ghép vần mở',
+  vn_blend_closed: 'Ghép vần có âm cuối',
+  vn_tone_sac_huyen: 'Chọn dấu sắc / huyền',
+  vn_tone_hoi_nga: 'Chọn dấu hỏi / ngã',
+  vn_tone_nang: 'Chọn dấu nặng / ngang',
+  vn_assemble_syllable: 'Ghép mảnh âm – vần – dấu',
+  vn_rule_ck: 'Luật chính tả c / k',
+  vn_rule_ggh: 'Luật chính tả g / gh',
+  vn_rule_ngngh: 'Luật chính tả ng / ngh',
+  vn_pair_hoinga: 'Chính tả dấu hỏi / ngã',
+  vn_pair_dgi: 'Chính tả phụ âm d / gi',
+  vn_pair_trch: 'Chính tả phụ âm tr / ch',
+  vn_pair_sx: 'Chính tả phụ âm s / x',
+  vn_coda_nng: 'Vần cuối -n / -ng',
+  vn_coda_tc: 'Vần cuối -t / -c',
+  vn_read_cv: 'Đọc trơn tiếng mở',
+  vn_read_closed: 'Đọc trơn tiếng có âm cuối',
+  vn_read_compound: 'Đọc trơn từ 2 tiếng',
+  vn_sentence_3w: 'Xếp câu 3 từ',
+  vn_sentence_4w: 'Xếp câu 4 từ',
+  vn_sentence_5w: 'Xếp câu 5 từ',
+  vn_cloze_noun: 'Điền danh từ vào câu',
+  vn_cloze_verb: 'Điền động từ vào câu',
+  vn_cloze_adj: 'Điền tính từ vào câu',
 };
+
+function isVietnameseSkill(skillKey: string): boolean {
+  return skillKey.startsWith('vn_');
+}
 
 function formatSkillLabel(skillKey: string): string {
   if (skillKey.startsWith('subitizing_')) {
@@ -52,7 +88,7 @@ function formatSkillLabel(skillKey: string): string {
   if (skillKey === 'shape_filter_both') {
     return 'Đếm kết hợp hình & màu';
   }
-  return MATH_SKILL_LABELS[skillKey] ?? skillKey;
+  return SKILL_LABELS[skillKey] ?? skillKey;
 }
 
 function getAccuracyBarClass(pct: number): string {
@@ -97,6 +133,8 @@ export function ParentDashboard() {
   const modeStats = useAppStore((s) => s.modeStats);
   const skillMetrics = useAppStore((s) => s.skillMetrics);
 
+  const [subjectFilter, setSubjectFilter] = useState<SubjectFilter>('all');
+
   const todayKey = getLocalDateKey();
   const effectiveToday = getEffectiveTodaySessions(
     todaySessionsCount,
@@ -105,8 +143,17 @@ export function ParentDashboard() {
   );
   const goal = computeDailyGoalProgress(effectiveToday, dailyGoalSessions);
 
+  const visibleModes = MODE_LABELS.filter(
+    (m) => subjectFilter === 'all' || m.subject === subjectFilter,
+  );
+
   const trackedSkills = Object.values(skillMetrics)
-    .filter((m) => m.attempts > 0)
+    .filter((m) => {
+      if (m.attempts <= 0) return false;
+      if (subjectFilter === 'vietnamese') return isVietnameseSkill(m.skillKey);
+      if (subjectFilter === 'math') return !isVietnameseSkill(m.skillKey);
+      return true;
+    })
     .sort((a, b) => {
       const weightDiff = getSkillWeight(b) - getSkillWeight(a);
       if (weightDiff !== 0) {
@@ -157,17 +204,51 @@ export function ParentDashboard() {
         </div>
       </div>
 
-      {/* Row 2: 4-Mode Accuracy Bar Chart */}
+      {/* Row 2: Mode Accuracy Bar Chart with Subject Filter */}
       <section className="bento-card p-5">
-        <h2 className="text-base font-extrabold text-slate-900">
-          Độ chính xác theo 4 chế độ
-        </h2>
-        <p className="mt-0.5 text-xs text-slate-500">
-          Tính theo tỷ lệ trả lời đúng ngay lần chọn đầu tiên.
-        </p>
+        <div className="flex flex-wrap items-center justify-between gap-2">
+          <div>
+            <h2 className="text-base font-extrabold text-slate-900">
+              Độ chính xác theo chế độ
+            </h2>
+            <p className="mt-0.5 text-xs text-slate-500">
+              Tính theo tỷ lệ trả lời đúng ngay lần chọn đầu tiên.
+            </p>
+          </div>
+
+          <div
+            className="inline-flex rounded-xl border border-slate-200 bg-slate-50 p-1"
+            role="group"
+            aria-label="Lọc báo cáo theo môn"
+          >
+            {(
+              [
+                { id: 'all', label: 'Tất cả' },
+                { id: 'math', label: 'Toán' },
+                { id: 'vietnamese', label: 'Tiếng Việt' },
+              ] as const
+            ).map((opt) => {
+              const active = subjectFilter === opt.id;
+              return (
+                <button
+                  key={opt.id}
+                  type="button"
+                  onClick={() => setSubjectFilter(opt.id)}
+                  className={`min-h-9 rounded-lg px-3 text-xs font-extrabold transition-colors ${
+                    active
+                      ? 'bg-white text-slate-900 shadow-xs'
+                      : 'text-slate-500 hover:text-slate-800'
+                  }`}
+                >
+                  {opt.label}
+                </button>
+              );
+            })}
+          </div>
+        </div>
 
         <div className="mt-4 grid grid-cols-1 gap-3 sm:grid-cols-2">
-          {MODE_LABELS.map(({ mode, title }) => {
+          {visibleModes.map(({ mode, title }) => {
             const stat = modeStats[mode];
             const hasData = stat !== undefined && stat.totalAttempts > 0;
             const pct = hasData
