@@ -37,6 +37,8 @@ export interface AppState {
   todaySessionsCount: number;
   todaySessionsDate: string | null;
   modeStats: Partial<Record<GameMode, ModeStats>>;
+  wheelExploredRimes: string[];
+  wheelExploredSyllables: string[];
   setRoute: (route: AppRoute) => void;
   setActiveSubject: (subject: SubjectId) => void;
   setActiveMode: (mode: GameMode | null) => void;
@@ -54,6 +56,7 @@ export interface AppState {
       starsEarned?: number;
     },
   ) => void;
+  recordWheelExploration: (rime: string, syllable: string) => void;
   resetProgress: () => void;
 }
 
@@ -69,6 +72,7 @@ const DEFAULT_SETTINGS: AppSettings = {
   vnSpellingGroups: DEFAULT_VN_SPELLING_GROUPS,
   vnSightFlashMode: 'always',
   vnAutoSpeak: true,
+  phonicsReadingMode: 'spelling',
 };
 
 function computeNextStreak(
@@ -105,6 +109,8 @@ export const useAppStore = create<AppState>()(
       todaySessionsCount: 0,
       todaySessionsDate: null,
       modeStats: {},
+      wheelExploredRimes: [],
+      wheelExploredSyllables: [],
       setRoute: (route) => set({ route }),
       setActiveSubject: (activeSubject) => set({ activeSubject }),
       setActiveMode: (activeMode) => set({ activeMode }),
@@ -163,6 +169,24 @@ export const useAppStore = create<AppState>()(
             },
           };
         }),
+      recordWheelExploration: (rime, syllable) =>
+        set((state) => {
+          const prevRimes = state.wheelExploredRimes ?? [];
+          const prevSyls = state.wheelExploredSyllables ?? [];
+          const nextRimes =
+            rime && !prevRimes.includes(rime) ? [...prevRimes, rime] : prevRimes;
+          const nextSyls =
+            syllable && !prevSyls.includes(syllable) && prevSyls.length < 500
+              ? [...prevSyls, syllable]
+              : prevSyls;
+          if (nextRimes === prevRimes && nextSyls === prevSyls) {
+            return state;
+          }
+          return {
+            wheelExploredRimes: nextRimes,
+            wheelExploredSyllables: nextSyls,
+          };
+        }),
       resetProgress: () =>
         set({
           skillMetrics: {},
@@ -172,6 +196,8 @@ export const useAppStore = create<AppState>()(
           todaySessionsCount: 0,
           todaySessionsDate: null,
           modeStats: {},
+          wheelExploredRimes: [],
+          wheelExploredSyllables: [],
         }),
     }),
     {
@@ -186,6 +212,8 @@ export const useAppStore = create<AppState>()(
         todaySessionsCount: state.todaySessionsCount,
         todaySessionsDate: state.todaySessionsDate,
         modeStats: state.modeStats,
+        wheelExploredRimes: state.wheelExploredRimes,
+        wheelExploredSyllables: state.wheelExploredSyllables,
       }),
       merge: (persistedState, currentState) => {
         const persisted = persistedState as Partial<AppState> | undefined;
@@ -208,6 +236,8 @@ export const useAppStore = create<AppState>()(
           todaySessionsCount: persisted?.todaySessionsCount ?? 0,
           todaySessionsDate: persisted?.todaySessionsDate ?? null,
           modeStats: persisted?.modeStats ?? {},
+          wheelExploredRimes: persisted?.wheelExploredRimes ?? [],
+          wheelExploredSyllables: persisted?.wheelExploredSyllables ?? [],
           skillMetrics: persisted?.skillMetrics ?? {},
         };
       },

@@ -71,7 +71,7 @@ export default defineConfig({
             options: {
               cacheName: 'vn-audio-south',
               expiration: {
-                maxEntries: 350,
+                maxEntries: 1500,
                 maxAgeSeconds: 60 * 60 * 24 * 180,
               },
               cacheableResponse: {

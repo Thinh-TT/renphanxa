@@ -10,7 +10,12 @@ export type VietnameseGameMode =
   | 'vn-blending'
   | 'vn-spelling'
   | 'vn-sight-reading'
-  | 'vn-sentence';
+  | 'vn-sentence'
+  | 'vn-phonics-tiles'
+  | 'vn-phonics-wheel'
+  | 'vn-phonics-context';
+
+export type PhonicsReadingMode = 'spelling' | 'fluent';
 
 export type GameMode = MathGameMode | VietnameseGameMode;
 
@@ -63,6 +68,7 @@ export interface AppSettings {
   vnSpellingGroups?: VnSpellingGroup[];
   vnSightFlashMode?: VnSightFlashMode;
   vnAutoSpeak?: boolean;
+  phonicsReadingMode?: PhonicsReadingMode;
 }
 
 export interface SkillMetric {
@@ -239,11 +245,49 @@ export interface VnSentenceVisual {
   keywordHint?: string;
 }
 
+export interface PhonicsChoiceItem {
+  syllable: string;
+  onset: string;
+  rime: string;
+  tone: VnTone;
+  audioId: string;
+}
+
+export interface VnPhonicsTilesVisual {
+  kind: 'vn-phonics-tiles';
+  entryId: string;
+  word: string;
+  targetSyllable: string;
+  onset: string;
+  rime: string;
+  tone: VnTone;
+  svgId: string;
+  audioId: string;
+  targetAudioId: string;
+  phonicsAudioId: string;
+  onsetPool: string[];
+  rimePool: string[];
+  tonePool: VnTone[];
+}
+
+export interface VnPhonicsContextVisual {
+  kind: 'vn-phonics-context';
+  entryId: string;
+  displayWord: string;
+  contrastType: 'tone-contrast' | 'onset-contrast' | 'rime-contrast';
+  svgId: string;
+  wordAudioId: string;
+  target: PhonicsChoiceItem;
+  options: PhonicsChoiceItem[];
+}
+
 export type VnQuestionVisual =
   | VnBlendingVisual
   | VnSpellingVisual
   | VnSightReadingVisual
-  | VnSentenceVisual;
+  | VnSentenceVisual
+  | VnPhonicsTilesVisual
+  | VnPhonicsContextVisual;
 
 export interface VnQuestion {
   id: string;

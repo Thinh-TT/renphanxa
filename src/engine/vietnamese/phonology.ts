@@ -278,6 +278,23 @@ const RIME_ASCII_MAP: Record<string, string> = {
   ư: 'uw',
 };
 
+const CHECKED_CODAS = ['ch', 'c', 'p', 't'] as const;
+
+export const CHECKED_TONES: readonly VnTone[] = ['sac', 'nang'];
+
+/**
+ * Maps a Vietnamese onset grapheme to its audio clip ID (e.g. 'đ' -> 'onset_dd').
+ */
+export function onsetToAudioId(onset: string): string {
+  const key = onset.toLowerCase();
+  const reading = VN_ONSET_READINGS[key];
+  if (reading) {
+    return reading.clipId;
+  }
+  const slug = key.replace(/đ/g, 'dd').replace(/[^a-z0-9]/g, '');
+  return slug ? `onset_${slug}` : 'onset_empty';
+}
+
 /**
  * Converts a Vietnamese base rime into a strict ASCII audio clip ID (e.g. 'uyên' -> 'rime_uyeen').
  */
@@ -288,6 +305,79 @@ export function rimeToAudioId(rime: string): string {
     slug += RIME_ASCII_MAP[ch] ?? ch;
   }
   return `rime_${slug.replace(/[^a-z0-9]/g, '')}`;
+}
+
+/**
+ * Returns true when a rime ends in a checked obstruent coda (-c, -ch, -p, -t).
+ */
+export function isCheckedRime(rime: string): boolean {
+  const clean = stripTone(rime).toLowerCase();
+  return CHECKED_CODAS.some((coda) => clean.endsWith(coda));
+}
+
+/**
+ * Returns the tones legally permitted on a given rime according to Vietnamese phonology.
+ * Checked rimes (-c, -ch, -p, -t) only allow 'sac' and 'nang'.
+ */
+export function getAllowedTonesForRime(rime: string): readonly VnTone[] {
+  return isCheckedRime(rime) ? CHECKED_TONES : VN_TONE_ORDER;
+}
+
+/**
+ * Checks whether an onset + rime combination obeys Grade 1 GDPT 2018 orthographic rules
+ * (c/k, g/gh, ng/ngh before e/ê/i, and qu before rounded vowels u/ư/o/ô/ơ).
+ */
+export function isValidOnsetRimePair(onset: string, rime: string): boolean {
+  const cleanOnset = onset.trim().toLowerCase();
+  const cleanRime = stripTone(rime).trim().toLowerCase();
+  if (!cleanRime) {
+    return false;
+  }
+  if (!cleanOnset) {
+    return true;
+  }
+
+  const isFrontIE =
+    cleanRime.startsWith('e') ||
+    cleanRime.startsWith('ê') ||
+    cleanRime.startsWith('i');
+  const isFrontIEY = isFrontIE || cleanRime.startsWith('y');
+
+  if (cleanOnset === 'k') {
+    return isFrontIEY;
+  }
+  if (cleanOnset === 'gh' || cleanOnset === 'ngh') {
+    return isFrontIE;
+  }
+  if (cleanOnset === 'c') {
+    return !isFrontIEY;
+  }
+  if (cleanOnset === 'g' || cleanOnset === 'ng') {
+    return !isFrontIE;
+  }
+  if (cleanOnset === 'qu') {
+    const first = cleanRime[0] ?? '';
+    return !['u', 'ư', 'o', 'ô', 'ơ'].includes(first);
+  }
+
+  return true;
+}
+
+/**
+ * Converts (onset, rime, tone) into a collision-free strict ASCII phonics audio ID.
+ * Example: ('c', 'a', 'sac') -> 'syl_c_a_sac', ('đ', 'e', 'hoi') -> 'syl_dd_e_hoi'.
+ */
+export function syllableToPhonicsAudioId(
+  onset: string,
+  rime: string,
+  tone: VnTone,
+): string {
+  const cleanOnset = onset.trim().toLowerCase();
+  const onsetSlug = cleanOnset
+    ? cleanOnset.replace(/đ/g, 'dd').replace(/[^a-z0-9]/g, '')
+    : '0';
+  const rimeSlug = rimeToAudioId(rime).replace(/^rime_/, '');
+  return `syl_${onsetSlug}_${rimeSlug}_${tone}`;
 }
 
 /**
