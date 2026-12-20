@@ -35,7 +35,7 @@ export function SentenceCard({
         <div className="flex w-full items-center justify-center gap-3 sm:gap-4">
           <VnIllustrationSVG
             svgId={visual.svgId}
-            className="h-18 w-18 sm:h-22 sm:w-22"
+            className="h-22 w-22 sm:h-26 sm:w-26"
           />
           <button
             type="button"
@@ -129,7 +129,7 @@ export function SentenceCard({
       <div className="flex w-full items-center justify-center gap-3 sm:gap-4">
         <VnIllustrationSVG
           svgId={visual.svgId}
-          className="h-20 w-20 sm:h-24 sm:w-24"
+          className="h-24 w-24 sm:h-28 sm:w-28"
         />
         <button
           type="button"

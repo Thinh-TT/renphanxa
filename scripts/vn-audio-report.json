@@ -1,0 +1,28 @@
+{
+  "voice": "Thục Đoan",
+  "sample_rate": 48000,
+  "bitrate": "64k",
+  "temperature": 0.65,
+  "generated_count": 2,
+  "flagged_short": [],
+  "items": [
+    {
+      "id": "syl_vit",
+      "text": "vịt",
+      "category": "syllable",
+      "duration_sec": 0.375,
+      "size_kb": 3.4,
+      "attempts": 1,
+      "ok": true
+    },
+    {
+      "id": "rime_it",
+      "text": "it",
+      "category": "rime",
+      "duration_sec": 0.435,
+      "size_kb": 4.0,
+      "attempts": 1,
+      "ok": true
+    }
+  ]
+}

@@ -27,7 +27,7 @@ export function SpellingCard({
         <VnIllustrationSVG
           svgId={visual.svgId}
           alt={visual.fullWord}
-          className="h-22 w-22 sm:h-26 sm:w-26"
+          className="h-26 w-26 sm:h-30 sm:w-30"
         />
 
         <button

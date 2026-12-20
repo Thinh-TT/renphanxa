@@ -10,3 +10,5 @@ dev-dist
 Thumbs.db
 .venv-tts
 scripts/tmp-wav
+scripts/tmp-audition
+scripts/raw-images

@@ -27,6 +27,8 @@ export const VN_SVG_IDS = [
   'pig',
   'tiger',
   'mouse',
+  'crab',
+  'toad',
   // Food & Fruits (Quả & Đồ ăn)
   'orange',
   'banana',
@@ -46,12 +48,14 @@ export const VN_SVG_IDS = [
   'gac_fruit',
   'peanut',
   'longan',
+  'turmeric',
   // Objects & Family (Đồ vật & Gia đình)
   'house',
   'chair',
   'table',
   'scissors',
   'book',
+  'bookshelf',
   'pen',
   'hat',
   'shoe',

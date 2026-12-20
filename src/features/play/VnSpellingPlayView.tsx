@@ -182,7 +182,7 @@ export function VnSpellingPlayView({ onBack }: VnSpellingPlayViewProps) {
     }, 380);
 
     if (nextWrong >= 2 && visual) {
-      void playVietnameseAudio(visual.audioId, visual.ruleHint);
+      void playVietnameseAudio(visual.audioId, visual.fullWord);
     }
   };
 

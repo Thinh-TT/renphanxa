@@ -35,7 +35,7 @@ export function BlendingCard({
         <VnIllustrationSVG
           svgId={visual.svgId}
           alt={visual.word}
-          className="h-20 w-20 sm:h-24 sm:w-24"
+          className="h-24 w-24 sm:h-28 sm:w-28"
         />
 
         <div className="flex flex-col items-start gap-1.5">

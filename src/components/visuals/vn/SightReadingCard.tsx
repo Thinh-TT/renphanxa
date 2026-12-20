@@ -31,7 +31,7 @@ export function SightReadingCard({
           <VnIllustrationSVG
             svgId={visual.svgId}
             alt={visual.word}
-            className="h-28 w-28 sm:h-32 sm:w-32"
+            className="h-32 w-32 sm:h-36 sm:w-36"
           />
           <button
             type="button"
