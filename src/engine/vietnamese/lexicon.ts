@@ -542,7 +542,7 @@ export const VN_LEXICON: readonly VnLexiconEntry[] = [
     tone: 'sac',
     level: 'hk1-mid',
     category: 'animal',
-    svgId: 'frog',
+    svgId: 'toad',
     audioId: 'word_coc',
     targetAudioId: 'syl_coc',
     distractorWords: ['con sóc', 'con ốc', 'cái cốc'],

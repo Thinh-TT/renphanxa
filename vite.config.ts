@@ -79,6 +79,20 @@ export default defineConfig({
               },
             },
           },
+          {
+            urlPattern: /\/images\/vn\/.*\.(webp|png)$/i,
+            handler: 'CacheFirst',
+            options: {
+              cacheName: 'vn-images',
+              expiration: {
+                maxEntries: 150,
+                maxAgeSeconds: 60 * 60 * 24 * 180,
+              },
+              cacheableResponse: {
+                statuses: [0, 200],
+              },
+            },
+          },
         ],
       },
     }),

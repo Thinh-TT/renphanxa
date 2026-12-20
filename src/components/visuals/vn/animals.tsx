@@ -267,4 +267,28 @@ export const ANIMAL_SVGS = {
       <circle cx="60" cy="71" r="4" fill="#f472b6" />
     </g>
   ),
+  crab: () => (
+    <g>
+      <ellipse cx="60" cy="64" rx="28" ry="18" fill="#38bdf8" />
+      <circle cx="34" cy="40" r="10" fill="#0284c7" />
+      <circle cx="86" cy="40" r="10" fill="#0284c7" />
+      <path d="M36 52 L34 44 M84 52 L86 44 M34 72 L20 82 M86 72 L100 82 M42 78 L32 90 M78 78 L88 90" stroke="#0369a1" strokeWidth="4" strokeLinecap="round" />
+      <circle cx="50" cy="44" r="4" fill="#ffffff" />
+      <circle cx="70" cy="44" r="4" fill="#ffffff" />
+      <circle cx="50" cy="44" r="2.2" fill="#1e293b" />
+      <circle cx="70" cy="44" r="2.2" fill="#1e293b" />
+    </g>
+  ),
+  toad: () => (
+    <g>
+      <ellipse cx="60" cy="70" rx="30" ry="22" fill="#92754f" />
+      <ellipse cx="60" cy="76" rx="20" ry="13" fill="#e7dcc8" />
+      <circle cx="44" cy="48" r="8" fill="#92754f" />
+      <circle cx="76" cy="48" r="8" fill="#92754f" />
+      <circle cx="44" cy="48" r="3.5" fill="#1e293b" />
+      <circle cx="76" cy="48" r="3.5" fill="#1e293b" />
+      <circle cx="40" cy="66" r="3" fill="#785a32" />
+      <circle cx="80" cy="66" r="3" fill="#785a32" />
+    </g>
+  ),
 } satisfies Record<string, () => ReactElement>;

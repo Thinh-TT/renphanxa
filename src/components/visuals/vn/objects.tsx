@@ -213,4 +213,17 @@ export const OBJECT_SVGS = {
       <polygon points="56,78 64,78 60,90" fill="#ef4444" />
     </g>
   ),
+  bookshelf: () => (
+    <g>
+      <rect x="28" y="22" width="64" height="76" rx="8" fill="#d97706" />
+      <rect x="34" y="28" width="52" height="19" rx="3" fill="#92400e" />
+      <rect x="34" y="51" width="52" height="19" rx="3" fill="#92400e" />
+      <rect x="34" y="74" width="52" height="18" rx="3" fill="#92400e" />
+      <rect x="38" y="31" width="8" height="16" rx="1" fill="#fb7185" />
+      <rect x="48" y="31" width="8" height="16" rx="1" fill="#38bdf8" />
+      <rect x="58" y="31" width="8" height="16" rx="1" fill="#facc15" />
+      <rect x="42" y="54" width="8" height="16" rx="1" fill="#4ade80" />
+      <rect x="52" y="54" width="8" height="16" rx="1" fill="#fb7185" />
+    </g>
+  ),
 } satisfies Record<string, () => ReactElement>;

@@ -1,4 +1,8 @@
-import type { ReactElement } from 'react';
+import { type ReactElement, useEffect, useState } from 'react';
+import {
+  VN_AVAILABLE_IMAGE_IDS,
+  VN_IMAGE_BASE_PATH,
+} from '@/engine/vietnamese/imageManifest';
 import type { VnSvgId } from '@/engine/vietnamese/svgIds';
 import { ANIMAL_SVGS } from './animals';
 import { FOOD_SVGS } from './food';
@@ -21,8 +25,29 @@ interface VnIllustrationSVGProps {
 export function VnIllustrationSVG({
   svgId,
   alt,
-  className = 'h-24 w-24 sm:h-28 sm:w-28',
+  className = 'h-28 w-28 sm:h-32 sm:w-32',
 }: VnIllustrationSVGProps) {
+  const [imgFailed, setImgFailed] = useState(false);
+
+  useEffect(() => {
+    setImgFailed(false);
+  }, [svgId]);
+
+  if (VN_AVAILABLE_IMAGE_IDS.has(svgId) && !imgFailed) {
+    return (
+      <img
+        src={`${VN_IMAGE_BASE_PATH}/${svgId}.webp`}
+        alt={alt ?? ''}
+        aria-hidden={alt ? undefined : true}
+        loading="eager"
+        decoding="async"
+        draggable={false}
+        onError={() => setImgFailed(true)}
+        className={`shrink-0 select-none rounded-3xl border-2 border-amber-200/80 bg-[#fffbf5] object-cover shadow-xs ${className}`}
+      />
+    );
+  }
+
   const Renderer =
     VN_ILLUSTRATION_MAP[svgId as VnSvgId] ?? VN_ILLUSTRATION_MAP.star;
 

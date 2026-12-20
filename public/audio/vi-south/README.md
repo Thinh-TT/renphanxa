@@ -1,6 +1,6 @@
 # Gói Âm Thanh Tiếng Việt (Giọng Nữ Miền Nam)
 
-Các file `.mp3` trong thư mục này được tạo bằng VieNeu-TTS (CPU) và nén mono `24kHz / 48kbps`.
+Các file `.mp3` trong thư mục này được tạo bằng **VieNeu-TTS v3 Turbo** (giọng `Thục Đoan`, nén mono `48kHz / 64k`).
 
 ## Cách thay bằng giọng người nhà (mẹ / chị)
 1. Thu âm từ/cụm từ tương ứng trong bảng bên dưới, xuất ra `.mp3`.

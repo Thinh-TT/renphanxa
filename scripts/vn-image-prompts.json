@@ -1,0 +1,895 @@
+{
+  "style": "3D Claymorphism",
+  "backgroundHex": "#FFFBF5",
+  "targetSizePx": 512,
+  "format": "webp",
+  "totalUsed": 84,
+  "pilotCount": 10,
+  "skippedUnusedIds": [
+    "lion",
+    "gac_fruit",
+    "ink"
+  ],
+  "entries": [
+    {
+      "svgId": "cat",
+      "category": "animal",
+      "pilot": true,
+      "viLabels": [
+        "con mèo",
+        "[Câu] Mèo bắt chuột.",
+        "[Câu] Mèo con thích nằm sưởi nắng."
+      ],
+      "subjectEn": "one adorable sitting orange tabby kitten with big dark glossy eyes, tiny pink nose, curled tail, cheerful expression",
+      "prompt": "Single cute 3D claymorphism figurine illustration for a Vietnamese grade-1 kids learning app, handcrafted soft matte polymer clay texture with gentle rounded chunky shapes, cheerful vibrant pastel colors, soft warm studio lighting from top-left, subtle soft ground shadow directly underneath, centered single subject filling about 70% of the frame with generous clean margin, one adorable sitting orange tabby kitten with big dark glossy eyes, tiny pink nose, curled tail, cheerful expression, isolated on a completely plain flat solid warm cream background (#FFFBF5), crisp clear silhouette easy to recognize at small 96x96 icon size, square 1:1 composition, zero text, no letters, no numbers, no watermark, no logo, no frame, no border, no clutter."
+    },
+    {
+      "svgId": "fish",
+      "category": "animal",
+      "pilot": true,
+      "viLabels": [
+        "con cá",
+        "con ghẹ",
+        "[Câu] Cá bơi lội.",
+        "[Câu] Con cá bơi dưới hồ."
+      ],
+      "subjectEn": "one cheerful plump sky-blue and orange tropical fish in clean side profile with cute rounded fins and big eye",
+      "prompt": "Single cute 3D claymorphism figurine illustration for a Vietnamese grade-1 kids learning app, handcrafted soft matte polymer clay texture with gentle rounded chunky shapes, cheerful vibrant pastel colors, soft warm studio lighting from top-left, subtle soft ground shadow directly underneath, centered single subject filling about 70% of the frame with generous clean margin, one cheerful plump sky-blue and orange tropical fish in clean side profile with cute rounded fins and big eye, isolated on a completely plain flat solid warm cream background (#FFFBF5), crisp clear silhouette easy to recognize at small 96x96 icon size, square 1:1 composition, zero text, no letters, no numbers, no watermark, no logo, no frame, no border, no clutter."
+    },
+    {
+      "svgId": "rabbit",
+      "category": "animal",
+      "pilot": true,
+      "viLabels": [
+        "con thỏ",
+        "[Câu] Thỏ ăn lá.",
+        "[Câu] Con thỏ có đôi tai dài."
+      ],
+      "subjectEn": "one adorable white fluffy bunny rabbit sitting with long upright pink-inner ears, rosy cheeks, tiny pink nose",
+      "prompt": "Single cute 3D claymorphism figurine illustration for a Vietnamese grade-1 kids learning app, handcrafted soft matte polymer clay texture with gentle rounded chunky shapes, cheerful vibrant pastel colors, soft warm studio lighting from top-left, subtle soft ground shadow directly underneath, centered single subject filling about 70% of the frame with generous clean margin, one adorable white fluffy bunny rabbit sitting with long upright pink-inner ears, rosy cheeks, tiny pink nose, isolated on a completely plain flat solid warm cream background (#FFFBF5), crisp clear silhouette easy to recognize at small 96x96 icon size, square 1:1 composition, zero text, no letters, no numbers, no watermark, no logo, no frame, no border, no clutter."
+    },
+    {
+      "svgId": "orange",
+      "category": "food",
+      "pilot": true,
+      "viLabels": [
+        "quả cam",
+        "[Câu] Bé ăn quả cam."
+      ],
+      "subjectEn": "one fresh plump bright tangerine orange fruit with smooth dimpled peel and one cute green leaf on top",
+      "prompt": "Single cute 3D claymorphism figurine illustration for a Vietnamese grade-1 kids learning app, handcrafted soft matte polymer clay texture with gentle rounded chunky shapes, cheerful vibrant pastel colors, soft warm studio lighting from top-left, subtle soft ground shadow directly underneath, centered single subject filling about 70% of the frame with generous clean margin, one fresh plump bright tangerine orange fruit with smooth dimpled peel and one cute green leaf on top, isolated on a completely plain flat solid warm cream background (#FFFBF5), crisp clear silhouette easy to recognize at small 96x96 icon size, square 1:1 composition, zero text, no letters, no numbers, no watermark, no logo, no frame, no border, no clutter."
+    },
+    {
+      "svgId": "pho",
+      "category": "food",
+      "pilot": true,
+      "viLabels": [
+        "tô phở",
+        "[Câu] Mẹ nấu phở."
+      ],
+      "subjectEn": "one cozy round ceramic bowl of Vietnamese pho noodle soup showing warm golden broth, white rice noodles, green scallions, red chili slice, and a tiny wooden spoon",
+      "prompt": "Single cute 3D claymorphism figurine illustration for a Vietnamese grade-1 kids learning app, handcrafted soft matte polymer clay texture with gentle rounded chunky shapes, cheerful vibrant pastel colors, soft warm studio lighting from top-left, subtle soft ground shadow directly underneath, centered single subject filling about 70% of the frame with generous clean margin, one cozy round ceramic bowl of Vietnamese pho noodle soup showing warm golden broth, white rice noodles, green scallions, red chili slice, and a tiny wooden spoon, isolated on a completely plain flat solid warm cream background (#FFFBF5), crisp clear silhouette easy to recognize at small 96x96 icon size, square 1:1 composition, zero text, no letters, no numbers, no watermark, no logo, no frame, no border, no clutter."
+    },
+    {
+      "svgId": "watermelon",
+      "category": "food",
+      "pilot": true,
+      "viLabels": [
+        "dưa hấu",
+        "[Câu] Quả dưa hấu có ruột màu đỏ."
+      ],
+      "subjectEn": "one thick appetizing triangular slice of ripe watermelon showing bright red juicy flesh, tiny dark seeds, and crisp green rind",
+      "prompt": "Single cute 3D claymorphism figurine illustration for a Vietnamese grade-1 kids learning app, handcrafted soft matte polymer clay texture with gentle rounded chunky shapes, cheerful vibrant pastel colors, soft warm studio lighting from top-left, subtle soft ground shadow directly underneath, centered single subject filling about 70% of the frame with generous clean margin, one thick appetizing triangular slice of ripe watermelon showing bright red juicy flesh, tiny dark seeds, and crisp green rind, isolated on a completely plain flat solid warm cream background (#FFFBF5), crisp clear silhouette easy to recognize at small 96x96 icon size, square 1:1 composition, zero text, no letters, no numbers, no watermark, no logo, no frame, no border, no clutter."
+    },
+    {
+      "svgId": "book",
+      "category": "object",
+      "pilot": true,
+      "viLabels": [
+        "quyển sách",
+        "kệ sách",
+        "[Câu] Bé rất thích đọc sách.",
+        "[Câu] Tối nào bé cũng đọc sách cùng mẹ."
+      ],
+      "subjectEn": "one chunky slightly tilted closed hardcover storybook in coral-red and cream with golden spine detail and a ribbon bookmark (completely blank cover, no text)",
+      "prompt": "Single cute 3D claymorphism figurine illustration for a Vietnamese grade-1 kids learning app, handcrafted soft matte polymer clay texture with gentle rounded chunky shapes, cheerful vibrant pastel colors, soft warm studio lighting from top-left, subtle soft ground shadow directly underneath, centered single subject filling about 70% of the frame with generous clean margin, one chunky slightly tilted closed hardcover storybook in coral-red and cream with golden spine detail and a ribbon bookmark (completely blank cover, no text), isolated on a completely plain flat solid warm cream background (#FFFBF5), crisp clear silhouette easy to recognize at small 96x96 icon size, square 1:1 composition, zero text, no letters, no numbers, no watermark, no logo, no frame, no border, no clutter."
+    },
+    {
+      "svgId": "scissors",
+      "category": "object",
+      "pilot": true,
+      "viLabels": [
+        "cái kéo"
+      ],
+      "subjectEn": "one cute safe rounded-tip kids craft pair of scissors with bright teal-blue clay handles and smooth matte silver blades slightly open",
+      "prompt": "Single cute 3D claymorphism figurine illustration for a Vietnamese grade-1 kids learning app, handcrafted soft matte polymer clay texture with gentle rounded chunky shapes, cheerful vibrant pastel colors, soft warm studio lighting from top-left, subtle soft ground shadow directly underneath, centered single subject filling about 70% of the frame with generous clean margin, one cute safe rounded-tip kids craft pair of scissors with bright teal-blue clay handles and smooth matte silver blades slightly open, isolated on a completely plain flat solid warm cream background (#FFFBF5), crisp clear silhouette easy to recognize at small 96x96 icon size, square 1:1 composition, zero text, no letters, no numbers, no watermark, no logo, no frame, no border, no clutter."
+    },
+    {
+      "svgId": "lotus",
+      "category": "nature",
+      "pilot": true,
+      "viLabels": [
+        "hoa sen",
+        "[Câu] Hoa sen nở đẹp."
+      ],
+      "subjectEn": "one gorgeous serene blooming soft pastel pink Vietnamese lotus flower with golden center resting atop a round flat jade-green lily pad",
+      "prompt": "Single cute 3D claymorphism figurine illustration for a Vietnamese grade-1 kids learning app, handcrafted soft matte polymer clay texture with gentle rounded chunky shapes, cheerful vibrant pastel colors, soft warm studio lighting from top-left, subtle soft ground shadow directly underneath, centered single subject filling about 70% of the frame with generous clean margin, one gorgeous serene blooming soft pastel pink Vietnamese lotus flower with golden center resting atop a round flat jade-green lily pad, isolated on a completely plain flat solid warm cream background (#FFFBF5), crisp clear silhouette easy to recognize at small 96x96 icon size, square 1:1 composition, zero text, no letters, no numbers, no watermark, no logo, no frame, no border, no clutter."
+    },
+    {
+      "svgId": "sun",
+      "category": "nature",
+      "pilot": true,
+      "viLabels": [
+        "mặt trời",
+        "[Câu] Buổi sáng mặt trời tỏa nắng ấm."
+      ],
+      "subjectEn": "one joyful warm glowing golden-yellow round sun with plump rounded rays radiating evenly around it and a tiny subtle sweet smile",
+      "prompt": "Single cute 3D claymorphism figurine illustration for a Vietnamese grade-1 kids learning app, handcrafted soft matte polymer clay texture with gentle rounded chunky shapes, cheerful vibrant pastel colors, soft warm studio lighting from top-left, subtle soft ground shadow directly underneath, centered single subject filling about 70% of the frame with generous clean margin, one joyful warm glowing golden-yellow round sun with plump rounded rays radiating evenly around it and a tiny subtle sweet smile, isolated on a completely plain flat solid warm cream background (#FFFBF5), crisp clear silhouette easy to recognize at small 96x96 icon size, square 1:1 composition, zero text, no letters, no numbers, no watermark, no logo, no frame, no border, no clutter."
+    },
+    {
+      "svgId": "ant",
+      "category": "animal",
+      "pilot": false,
+      "viLabels": [
+        "con kiến"
+      ],
+      "subjectEn": "one friendly smiling reddish-brown ant standing in side-three-quarter view with big round eyes and tiny antennae",
+      "prompt": "Single cute 3D claymorphism figurine illustration for a Vietnamese grade-1 kids learning app, handcrafted soft matte polymer clay texture with gentle rounded chunky shapes, cheerful vibrant pastel colors, soft warm studio lighting from top-left, subtle soft ground shadow directly underneath, centered single subject filling about 70% of the frame with generous clean margin, one friendly smiling reddish-brown ant standing in side-three-quarter view with big round eyes and tiny antennae, isolated on a completely plain flat solid warm cream background (#FFFBF5), crisp clear silhouette easy to recognize at small 96x96 icon size, square 1:1 composition, zero text, no letters, no numbers, no watermark, no logo, no frame, no border, no clutter."
+    },
+    {
+      "svgId": "bee",
+      "category": "animal",
+      "pilot": false,
+      "viLabels": [
+        "con ong",
+        "[Câu] Chú ong làm mật.",
+        "[Câu] Chú ong chăm chỉ hút mật hoa."
+      ],
+      "subjectEn": "one chubby happy yellow-and-black striped honeybee floating gently with tiny translucent white clay wings and cute smile",
+      "prompt": "Single cute 3D claymorphism figurine illustration for a Vietnamese grade-1 kids learning app, handcrafted soft matte polymer clay texture with gentle rounded chunky shapes, cheerful vibrant pastel colors, soft warm studio lighting from top-left, subtle soft ground shadow directly underneath, centered single subject filling about 70% of the frame with generous clean margin, one chubby happy yellow-and-black striped honeybee floating gently with tiny translucent white clay wings and cute smile, isolated on a completely plain flat solid warm cream background (#FFFBF5), crisp clear silhouette easy to recognize at small 96x96 icon size, square 1:1 composition, zero text, no letters, no numbers, no watermark, no logo, no frame, no border, no clutter."
+    },
+    {
+      "svgId": "bird",
+      "category": "animal",
+      "pilot": false,
+      "viLabels": [
+        "con chim",
+        "[Câu] Chim hót trên cây.",
+        "[Câu] Chú chim hót líu lo trên cành."
+      ],
+      "subjectEn": "one cute cheerful small blue-and-yellow songbird perched with fluffy clay wings and bright orange beak",
+      "prompt": "Single cute 3D claymorphism figurine illustration for a Vietnamese grade-1 kids learning app, handcrafted soft matte polymer clay texture with gentle rounded chunky shapes, cheerful vibrant pastel colors, soft warm studio lighting from top-left, subtle soft ground shadow directly underneath, centered single subject filling about 70% of the frame with generous clean margin, one cute cheerful small blue-and-yellow songbird perched with fluffy clay wings and bright orange beak, isolated on a completely plain flat solid warm cream background (#FFFBF5), crisp clear silhouette easy to recognize at small 96x96 icon size, square 1:1 composition, zero text, no letters, no numbers, no watermark, no logo, no frame, no border, no clutter."
+    },
+    {
+      "svgId": "buffalo",
+      "category": "animal",
+      "pilot": false,
+      "viLabels": [
+        "con trâu"
+      ],
+      "subjectEn": "one gentle adorable Vietnamese grey water buffalo with curved crescent horns, big friendly eyes, standing calmly",
+      "prompt": "Single cute 3D claymorphism figurine illustration for a Vietnamese grade-1 kids learning app, handcrafted soft matte polymer clay texture with gentle rounded chunky shapes, cheerful vibrant pastel colors, soft warm studio lighting from top-left, subtle soft ground shadow directly underneath, centered single subject filling about 70% of the frame with generous clean margin, one gentle adorable Vietnamese grey water buffalo with curved crescent horns, big friendly eyes, standing calmly, isolated on a completely plain flat solid warm cream background (#FFFBF5), crisp clear silhouette easy to recognize at small 96x96 icon size, square 1:1 composition, zero text, no letters, no numbers, no watermark, no logo, no frame, no border, no clutter."
+    },
+    {
+      "svgId": "chicken",
+      "category": "animal",
+      "pilot": false,
+      "viLabels": [
+        "con gà",
+        "[Câu] Gà gáy sớm."
+      ],
+      "subjectEn": "one cute plump yellow-and-white hen chicken with small red comb, orange beak, fluffy rounded wings",
+      "prompt": "Single cute 3D claymorphism figurine illustration for a Vietnamese grade-1 kids learning app, handcrafted soft matte polymer clay texture with gentle rounded chunky shapes, cheerful vibrant pastel colors, soft warm studio lighting from top-left, subtle soft ground shadow directly underneath, centered single subject filling about 70% of the frame with generous clean margin, one cute plump yellow-and-white hen chicken with small red comb, orange beak, fluffy rounded wings, isolated on a completely plain flat solid warm cream background (#FFFBF5), crisp clear silhouette easy to recognize at small 96x96 icon size, square 1:1 composition, zero text, no letters, no numbers, no watermark, no logo, no frame, no border, no clutter."
+    },
+    {
+      "svgId": "cow",
+      "category": "animal",
+      "pilot": false,
+      "viLabels": [
+        "con bò",
+        "[Câu] Bò ăn cỏ."
+      ],
+      "subjectEn": "one cute chubby white cow with soft dark brown spots, pastel pink muzzle, tiny horns, friendly smile",
+      "prompt": "Single cute 3D claymorphism figurine illustration for a Vietnamese grade-1 kids learning app, handcrafted soft matte polymer clay texture with gentle rounded chunky shapes, cheerful vibrant pastel colors, soft warm studio lighting from top-left, subtle soft ground shadow directly underneath, centered single subject filling about 70% of the frame with generous clean margin, one cute chubby white cow with soft dark brown spots, pastel pink muzzle, tiny horns, friendly smile, isolated on a completely plain flat solid warm cream background (#FFFBF5), crisp clear silhouette easy to recognize at small 96x96 icon size, square 1:1 composition, zero text, no letters, no numbers, no watermark, no logo, no frame, no border, no clutter."
+    },
+    {
+      "svgId": "deer",
+      "category": "animal",
+      "pilot": false,
+      "viLabels": [
+        "con hươu"
+      ],
+      "subjectEn": "one sweet baby fawn deer with soft warm brown body, tiny white spots, gentle rounded ears and antlers",
+      "prompt": "Single cute 3D claymorphism figurine illustration for a Vietnamese grade-1 kids learning app, handcrafted soft matte polymer clay texture with gentle rounded chunky shapes, cheerful vibrant pastel colors, soft warm studio lighting from top-left, subtle soft ground shadow directly underneath, centered single subject filling about 70% of the frame with generous clean margin, one sweet baby fawn deer with soft warm brown body, tiny white spots, gentle rounded ears and antlers, isolated on a completely plain flat solid warm cream background (#FFFBF5), crisp clear silhouette easy to recognize at small 96x96 icon size, square 1:1 composition, zero text, no letters, no numbers, no watermark, no logo, no frame, no border, no clutter."
+    },
+    {
+      "svgId": "dog",
+      "category": "animal",
+      "pilot": false,
+      "viLabels": [
+        "con chó",
+        "[Câu] Chú chó giữ nhà rất giỏi."
+      ],
+      "subjectEn": "one happy playful golden puppy dog sitting with floppy brown ears, tiny wagging tail, big warm eyes",
+      "prompt": "Single cute 3D claymorphism figurine illustration for a Vietnamese grade-1 kids learning app, handcrafted soft matte polymer clay texture with gentle rounded chunky shapes, cheerful vibrant pastel colors, soft warm studio lighting from top-left, subtle soft ground shadow directly underneath, centered single subject filling about 70% of the frame with generous clean margin, one happy playful golden puppy dog sitting with floppy brown ears, tiny wagging tail, big warm eyes, isolated on a completely plain flat solid warm cream background (#FFFBF5), crisp clear silhouette easy to recognize at small 96x96 icon size, square 1:1 composition, zero text, no letters, no numbers, no watermark, no logo, no frame, no border, no clutter."
+    },
+    {
+      "svgId": "duck",
+      "category": "animal",
+      "pilot": false,
+      "viLabels": [
+        "con vịt"
+      ],
+      "subjectEn": "one adorable plump yellow duckling with bright orange bill and tiny orange webbed feet",
+      "prompt": "Single cute 3D claymorphism figurine illustration for a Vietnamese grade-1 kids learning app, handcrafted soft matte polymer clay texture with gentle rounded chunky shapes, cheerful vibrant pastel colors, soft warm studio lighting from top-left, subtle soft ground shadow directly underneath, centered single subject filling about 70% of the frame with generous clean margin, one adorable plump yellow duckling with bright orange bill and tiny orange webbed feet, isolated on a completely plain flat solid warm cream background (#FFFBF5), crisp clear silhouette easy to recognize at small 96x96 icon size, square 1:1 composition, zero text, no letters, no numbers, no watermark, no logo, no frame, no border, no clutter."
+    },
+    {
+      "svgId": "frog",
+      "category": "animal",
+      "pilot": false,
+      "viLabels": [
+        "con ếch",
+        "con cóc"
+      ],
+      "subjectEn": "one cute plump bright green smiling frog sitting upright with rosy cheeks and big friendly eyes",
+      "prompt": "Single cute 3D claymorphism figurine illustration for a Vietnamese grade-1 kids learning app, handcrafted soft matte polymer clay texture with gentle rounded chunky shapes, cheerful vibrant pastel colors, soft warm studio lighting from top-left, subtle soft ground shadow directly underneath, centered single subject filling about 70% of the frame with generous clean margin, one cute plump bright green smiling frog sitting upright with rosy cheeks and big friendly eyes, isolated on a completely plain flat solid warm cream background (#FFFBF5), crisp clear silhouette easy to recognize at small 96x96 icon size, square 1:1 composition, zero text, no letters, no numbers, no watermark, no logo, no frame, no border, no clutter."
+    },
+    {
+      "svgId": "goat",
+      "category": "animal",
+      "pilot": false,
+      "viLabels": [
+        "con dê"
+      ],
+      "subjectEn": "one friendly little white-cream goat with small curved horns, tiny beard, gentle cute face",
+      "prompt": "Single cute 3D claymorphism figurine illustration for a Vietnamese grade-1 kids learning app, handcrafted soft matte polymer clay texture with gentle rounded chunky shapes, cheerful vibrant pastel colors, soft warm studio lighting from top-left, subtle soft ground shadow directly underneath, centered single subject filling about 70% of the frame with generous clean margin, one friendly little white-cream goat with small curved horns, tiny beard, gentle cute face, isolated on a completely plain flat solid warm cream background (#FFFBF5), crisp clear silhouette easy to recognize at small 96x96 icon size, square 1:1 composition, zero text, no letters, no numbers, no watermark, no logo, no frame, no border, no clutter."
+    },
+    {
+      "svgId": "horse",
+      "category": "animal",
+      "pilot": false,
+      "viLabels": [
+        "con ngựa"
+      ],
+      "subjectEn": "one adorable toy-like chestnut brown pony horse with fluffy dark mane and tail, standing cheerfully",
+      "prompt": "Single cute 3D claymorphism figurine illustration for a Vietnamese grade-1 kids learning app, handcrafted soft matte polymer clay texture with gentle rounded chunky shapes, cheerful vibrant pastel colors, soft warm studio lighting from top-left, subtle soft ground shadow directly underneath, centered single subject filling about 70% of the frame with generous clean margin, one adorable toy-like chestnut brown pony horse with fluffy dark mane and tail, standing cheerfully, isolated on a completely plain flat solid warm cream background (#FFFBF5), crisp clear silhouette easy to recognize at small 96x96 icon size, square 1:1 composition, zero text, no letters, no numbers, no watermark, no logo, no frame, no border, no clutter."
+    },
+    {
+      "svgId": "mouse",
+      "category": "animal",
+      "pilot": false,
+      "viLabels": [
+        "con chuột"
+      ],
+      "subjectEn": "one tiny adorable grey mouse with large round pink-lined ears, small black nose, curled tail",
+      "prompt": "Single cute 3D claymorphism figurine illustration for a Vietnamese grade-1 kids learning app, handcrafted soft matte polymer clay texture with gentle rounded chunky shapes, cheerful vibrant pastel colors, soft warm studio lighting from top-left, subtle soft ground shadow directly underneath, centered single subject filling about 70% of the frame with generous clean margin, one tiny adorable grey mouse with large round pink-lined ears, small black nose, curled tail, isolated on a completely plain flat solid warm cream background (#FFFBF5), crisp clear silhouette easy to recognize at small 96x96 icon size, square 1:1 composition, zero text, no letters, no numbers, no watermark, no logo, no frame, no border, no clutter."
+    },
+    {
+      "svgId": "pig",
+      "category": "animal",
+      "pilot": false,
+      "viLabels": [
+        "con heo"
+      ],
+      "subjectEn": "one plump happy pastel pink piglet with round snout, floppy ears, tiny curly tail",
+      "prompt": "Single cute 3D claymorphism figurine illustration for a Vietnamese grade-1 kids learning app, handcrafted soft matte polymer clay texture with gentle rounded chunky shapes, cheerful vibrant pastel colors, soft warm studio lighting from top-left, subtle soft ground shadow directly underneath, centered single subject filling about 70% of the frame with generous clean margin, one plump happy pastel pink piglet with round snout, floppy ears, tiny curly tail, isolated on a completely plain flat solid warm cream background (#FFFBF5), crisp clear silhouette easy to recognize at small 96x96 icon size, square 1:1 composition, zero text, no letters, no numbers, no watermark, no logo, no frame, no border, no clutter."
+    },
+    {
+      "svgId": "snake",
+      "category": "animal",
+      "pilot": false,
+      "viLabels": [
+        "con rắn"
+      ],
+      "subjectEn": "one friendly non-scary cute bright green coiled little garden snake with big smiling eyes",
+      "prompt": "Single cute 3D claymorphism figurine illustration for a Vietnamese grade-1 kids learning app, handcrafted soft matte polymer clay texture with gentle rounded chunky shapes, cheerful vibrant pastel colors, soft warm studio lighting from top-left, subtle soft ground shadow directly underneath, centered single subject filling about 70% of the frame with generous clean margin, one friendly non-scary cute bright green coiled little garden snake with big smiling eyes, isolated on a completely plain flat solid warm cream background (#FFFBF5), crisp clear silhouette easy to recognize at small 96x96 icon size, square 1:1 composition, zero text, no letters, no numbers, no watermark, no logo, no frame, no border, no clutter."
+    },
+    {
+      "svgId": "squirrel",
+      "category": "animal",
+      "pilot": false,
+      "viLabels": [
+        "con sóc"
+      ],
+      "subjectEn": "one cute reddish-orange squirrel with big fluffy curled tail holding a tiny acorn",
+      "prompt": "Single cute 3D claymorphism figurine illustration for a Vietnamese grade-1 kids learning app, handcrafted soft matte polymer clay texture with gentle rounded chunky shapes, cheerful vibrant pastel colors, soft warm studio lighting from top-left, subtle soft ground shadow directly underneath, centered single subject filling about 70% of the frame with generous clean margin, one cute reddish-orange squirrel with big fluffy curled tail holding a tiny acorn, isolated on a completely plain flat solid warm cream background (#FFFBF5), crisp clear silhouette easy to recognize at small 96x96 icon size, square 1:1 composition, zero text, no letters, no numbers, no watermark, no logo, no frame, no border, no clutter."
+    },
+    {
+      "svgId": "tiger",
+      "category": "animal",
+      "pilot": false,
+      "viLabels": [
+        "con hổ"
+      ],
+      "subjectEn": "one cute friendly baby orange tiger cub with soft dark brown stripes and round ears",
+      "prompt": "Single cute 3D claymorphism figurine illustration for a Vietnamese grade-1 kids learning app, handcrafted soft matte polymer clay texture with gentle rounded chunky shapes, cheerful vibrant pastel colors, soft warm studio lighting from top-left, subtle soft ground shadow directly underneath, centered single subject filling about 70% of the frame with generous clean margin, one cute friendly baby orange tiger cub with soft dark brown stripes and round ears, isolated on a completely plain flat solid warm cream background (#FFFBF5), crisp clear silhouette easy to recognize at small 96x96 icon size, square 1:1 composition, zero text, no letters, no numbers, no watermark, no logo, no frame, no border, no clutter."
+    },
+    {
+      "svgId": "turtle",
+      "category": "animal",
+      "pilot": false,
+      "viLabels": [
+        "con rùa"
+      ],
+      "subjectEn": "one adorable little green turtle with smooth rounded olive-emerald patterned shell and cheerful face",
+      "prompt": "Single cute 3D claymorphism figurine illustration for a Vietnamese grade-1 kids learning app, handcrafted soft matte polymer clay texture with gentle rounded chunky shapes, cheerful vibrant pastel colors, soft warm studio lighting from top-left, subtle soft ground shadow directly underneath, centered single subject filling about 70% of the frame with generous clean margin, one adorable little green turtle with smooth rounded olive-emerald patterned shell and cheerful face, isolated on a completely plain flat solid warm cream background (#FFFBF5), crisp clear silhouette easy to recognize at small 96x96 icon size, square 1:1 composition, zero text, no letters, no numbers, no watermark, no logo, no frame, no border, no clutter."
+    },
+    {
+      "svgId": "worm",
+      "category": "animal",
+      "pilot": false,
+      "viLabels": [
+        "con sâu"
+      ],
+      "subjectEn": "one cute chubby segmented lime-green cartoon caterpillar worm with a tiny happy smile",
+      "prompt": "Single cute 3D claymorphism figurine illustration for a Vietnamese grade-1 kids learning app, handcrafted soft matte polymer clay texture with gentle rounded chunky shapes, cheerful vibrant pastel colors, soft warm studio lighting from top-left, subtle soft ground shadow directly underneath, centered single subject filling about 70% of the frame with generous clean margin, one cute chubby segmented lime-green cartoon caterpillar worm with a tiny happy smile, isolated on a completely plain flat solid warm cream background (#FFFBF5), crisp clear silhouette easy to recognize at small 96x96 icon size, square 1:1 composition, zero text, no letters, no numbers, no watermark, no logo, no frame, no border, no clutter."
+    },
+    {
+      "svgId": "banana",
+      "category": "food",
+      "pilot": false,
+      "viLabels": [
+        "quả chuối",
+        "[Câu] Nải chuối chín có màu vàng tươi."
+      ],
+      "subjectEn": "one neat small bunch of three ripe bright yellow bananas with smooth rounded clay tips and tiny brown stem",
+      "prompt": "Single cute 3D claymorphism figurine illustration for a Vietnamese grade-1 kids learning app, handcrafted soft matte polymer clay texture with gentle rounded chunky shapes, cheerful vibrant pastel colors, soft warm studio lighting from top-left, subtle soft ground shadow directly underneath, centered single subject filling about 70% of the frame with generous clean margin, one neat small bunch of three ripe bright yellow bananas with smooth rounded clay tips and tiny brown stem, isolated on a completely plain flat solid warm cream background (#FFFBF5), crisp clear silhouette easy to recognize at small 96x96 icon size, square 1:1 composition, zero text, no letters, no numbers, no watermark, no logo, no frame, no border, no clutter."
+    },
+    {
+      "svgId": "bread",
+      "category": "food",
+      "pilot": false,
+      "viLabels": [
+        "bánh mì"
+      ],
+      "subjectEn": "one golden-brown crusty Vietnamese banh mi baguette bread loaf with classic diagonal score lines on top",
+      "prompt": "Single cute 3D claymorphism figurine illustration for a Vietnamese grade-1 kids learning app, handcrafted soft matte polymer clay texture with gentle rounded chunky shapes, cheerful vibrant pastel colors, soft warm studio lighting from top-left, subtle soft ground shadow directly underneath, centered single subject filling about 70% of the frame with generous clean margin, one golden-brown crusty Vietnamese banh mi baguette bread loaf with classic diagonal score lines on top, isolated on a completely plain flat solid warm cream background (#FFFBF5), crisp clear silhouette easy to recognize at small 96x96 icon size, square 1:1 composition, zero text, no letters, no numbers, no watermark, no logo, no frame, no border, no clutter."
+    },
+    {
+      "svgId": "corn",
+      "category": "food",
+      "pilot": false,
+      "viLabels": [
+        "bắp ngô"
+      ],
+      "subjectEn": "one bright golden-yellow corn cob on the cob half-peeled in crisp green husk leaves showing plump kernels",
+      "prompt": "Single cute 3D claymorphism figurine illustration for a Vietnamese grade-1 kids learning app, handcrafted soft matte polymer clay texture with gentle rounded chunky shapes, cheerful vibrant pastel colors, soft warm studio lighting from top-left, subtle soft ground shadow directly underneath, centered single subject filling about 70% of the frame with generous clean margin, one bright golden-yellow corn cob on the cob half-peeled in crisp green husk leaves showing plump kernels, isolated on a completely plain flat solid warm cream background (#FFFBF5), crisp clear silhouette easy to recognize at small 96x96 icon size, square 1:1 composition, zero text, no letters, no numbers, no watermark, no logo, no frame, no border, no clutter."
+    },
+    {
+      "svgId": "egg",
+      "category": "food",
+      "pilot": false,
+      "viLabels": [
+        "quả trứng"
+      ],
+      "subjectEn": "one smooth plump cream-white oval chicken egg standing upright with a very subtle warm speckled tint",
+      "prompt": "Single cute 3D claymorphism figurine illustration for a Vietnamese grade-1 kids learning app, handcrafted soft matte polymer clay texture with gentle rounded chunky shapes, cheerful vibrant pastel colors, soft warm studio lighting from top-left, subtle soft ground shadow directly underneath, centered single subject filling about 70% of the frame with generous clean margin, one smooth plump cream-white oval chicken egg standing upright with a very subtle warm speckled tint, isolated on a completely plain flat solid warm cream background (#FFFBF5), crisp clear silhouette easy to recognize at small 96x96 icon size, square 1:1 composition, zero text, no letters, no numbers, no watermark, no logo, no frame, no border, no clutter."
+    },
+    {
+      "svgId": "lemon",
+      "category": "food",
+      "pilot": false,
+      "viLabels": [
+        "quả chanh",
+        "[Câu] Quả chanh có vị rất chua."
+      ],
+      "subjectEn": "one fresh bright green-yellow round Vietnamese lime lemon with a tiny green leaf on top and a small slice beside it",
+      "prompt": "Single cute 3D claymorphism figurine illustration for a Vietnamese grade-1 kids learning app, handcrafted soft matte polymer clay texture with gentle rounded chunky shapes, cheerful vibrant pastel colors, soft warm studio lighting from top-left, subtle soft ground shadow directly underneath, centered single subject filling about 70% of the frame with generous clean margin, one fresh bright green-yellow round Vietnamese lime lemon with a tiny green leaf on top and a small slice beside it, isolated on a completely plain flat solid warm cream background (#FFFBF5), crisp clear silhouette easy to recognize at small 96x96 icon size, square 1:1 composition, zero text, no letters, no numbers, no watermark, no logo, no frame, no border, no clutter."
+    },
+    {
+      "svgId": "longan",
+      "category": "food",
+      "pilot": false,
+      "viLabels": [
+        "quả nhãn"
+      ],
+      "subjectEn": "one small neat cluster of plump warm tan-brown Vietnamese longan fruits on a short brown twig with one peeled showing white flesh",
+      "prompt": "Single cute 3D claymorphism figurine illustration for a Vietnamese grade-1 kids learning app, handcrafted soft matte polymer clay texture with gentle rounded chunky shapes, cheerful vibrant pastel colors, soft warm studio lighting from top-left, subtle soft ground shadow directly underneath, centered single subject filling about 70% of the frame with generous clean margin, one small neat cluster of plump warm tan-brown Vietnamese longan fruits on a short brown twig with one peeled showing white flesh, isolated on a completely plain flat solid warm cream background (#FFFBF5), crisp clear silhouette easy to recognize at small 96x96 icon size, square 1:1 composition, zero text, no letters, no numbers, no watermark, no logo, no frame, no border, no clutter."
+    },
+    {
+      "svgId": "mango",
+      "category": "food",
+      "pilot": false,
+      "viLabels": [
+        "quả xoài"
+      ],
+      "subjectEn": "one ripe plump golden-yellow teardrop-shaped mango fruit with a small glossy green leaf",
+      "prompt": "Single cute 3D claymorphism figurine illustration for a Vietnamese grade-1 kids learning app, handcrafted soft matte polymer clay texture with gentle rounded chunky shapes, cheerful vibrant pastel colors, soft warm studio lighting from top-left, subtle soft ground shadow directly underneath, centered single subject filling about 70% of the frame with generous clean margin, one ripe plump golden-yellow teardrop-shaped mango fruit with a small glossy green leaf, isolated on a completely plain flat solid warm cream background (#FFFBF5), crisp clear silhouette easy to recognize at small 96x96 icon size, square 1:1 composition, zero text, no letters, no numbers, no watermark, no logo, no frame, no border, no clutter."
+    },
+    {
+      "svgId": "milk",
+      "category": "food",
+      "pilot": false,
+      "viLabels": [
+        "hộp sữa",
+        "[Câu] Bé uống hộp sữa."
+      ],
+      "subjectEn": "one cute white-and-sky-blue rectangular kids milk carton box with a tiny striped bent drinking straw and simple droplet icon (no text)",
+      "prompt": "Single cute 3D claymorphism figurine illustration for a Vietnamese grade-1 kids learning app, handcrafted soft matte polymer clay texture with gentle rounded chunky shapes, cheerful vibrant pastel colors, soft warm studio lighting from top-left, subtle soft ground shadow directly underneath, centered single subject filling about 70% of the frame with generous clean margin, one cute white-and-sky-blue rectangular kids milk carton box with a tiny striped bent drinking straw and simple droplet icon (no text), isolated on a completely plain flat solid warm cream background (#FFFBF5), crisp clear silhouette easy to recognize at small 96x96 icon size, square 1:1 composition, zero text, no letters, no numbers, no watermark, no logo, no frame, no border, no clutter."
+    },
+    {
+      "svgId": "peanut",
+      "category": "food",
+      "pilot": false,
+      "viLabels": [
+        "hạt đậu"
+      ],
+      "subjectEn": "two warm beige textured peanut pods side by side with one half-open showing two plump pale peanuts",
+      "prompt": "Single cute 3D claymorphism figurine illustration for a Vietnamese grade-1 kids learning app, handcrafted soft matte polymer clay texture with gentle rounded chunky shapes, cheerful vibrant pastel colors, soft warm studio lighting from top-left, subtle soft ground shadow directly underneath, centered single subject filling about 70% of the frame with generous clean margin, two warm beige textured peanut pods side by side with one half-open showing two plump pale peanuts, isolated on a completely plain flat solid warm cream background (#FFFBF5), crisp clear silhouette easy to recognize at small 96x96 icon size, square 1:1 composition, zero text, no letters, no numbers, no watermark, no logo, no frame, no border, no clutter."
+    },
+    {
+      "svgId": "pomelo",
+      "category": "food",
+      "pilot": false,
+      "viLabels": [
+        "quả bưởi"
+      ],
+      "subjectEn": "one large plump pale lime-green Vietnamese pomelo grapefruit with a cute stem and one small green leaf",
+      "prompt": "Single cute 3D claymorphism figurine illustration for a Vietnamese grade-1 kids learning app, handcrafted soft matte polymer clay texture with gentle rounded chunky shapes, cheerful vibrant pastel colors, soft warm studio lighting from top-left, subtle soft ground shadow directly underneath, centered single subject filling about 70% of the frame with generous clean margin, one large plump pale lime-green Vietnamese pomelo grapefruit with a cute stem and one small green leaf, isolated on a completely plain flat solid warm cream background (#FFFBF5), crisp clear silhouette easy to recognize at small 96x96 icon size, square 1:1 composition, zero text, no letters, no numbers, no watermark, no logo, no frame, no border, no clutter."
+    },
+    {
+      "svgId": "radish",
+      "category": "food",
+      "pilot": false,
+      "viLabels": [
+        "củ cải"
+      ],
+      "subjectEn": "one fresh plump white daikon radish root with a bright leafy green crown sprouting on top",
+      "prompt": "Single cute 3D claymorphism figurine illustration for a Vietnamese grade-1 kids learning app, handcrafted soft matte polymer clay texture with gentle rounded chunky shapes, cheerful vibrant pastel colors, soft warm studio lighting from top-left, subtle soft ground shadow directly underneath, centered single subject filling about 70% of the frame with generous clean margin, one fresh plump white daikon radish root with a bright leafy green crown sprouting on top, isolated on a completely plain flat solid warm cream background (#FFFBF5), crisp clear silhouette easy to recognize at small 96x96 icon size, square 1:1 composition, zero text, no letters, no numbers, no watermark, no logo, no frame, no border, no clutter."
+    },
+    {
+      "svgId": "starfruit",
+      "category": "food",
+      "pilot": false,
+      "viLabels": [
+        "quả khế",
+        "củ nghệ"
+      ],
+      "subjectEn": "one ripe golden-yellow Vietnamese starfruit (carambola) standing next to a crisp five-pointed star slice showing its iconic shape",
+      "prompt": "Single cute 3D claymorphism figurine illustration for a Vietnamese grade-1 kids learning app, handcrafted soft matte polymer clay texture with gentle rounded chunky shapes, cheerful vibrant pastel colors, soft warm studio lighting from top-left, subtle soft ground shadow directly underneath, centered single subject filling about 70% of the frame with generous clean margin, one ripe golden-yellow Vietnamese starfruit (carambola) standing next to a crisp five-pointed star slice showing its iconic shape, isolated on a completely plain flat solid warm cream background (#FFFBF5), crisp clear silhouette easy to recognize at small 96x96 icon size, square 1:1 composition, zero text, no letters, no numbers, no watermark, no logo, no frame, no border, no clutter."
+    },
+    {
+      "svgId": "sticky_rice",
+      "category": "food",
+      "pilot": false,
+      "viLabels": [
+        "xôi gấc"
+      ],
+      "subjectEn": "one small neat round plate holding a mound of vibrant red-orange Vietnamese xoi gac sticky rice wrapped slightly in a green banana leaf",
+      "prompt": "Single cute 3D claymorphism figurine illustration for a Vietnamese grade-1 kids learning app, handcrafted soft matte polymer clay texture with gentle rounded chunky shapes, cheerful vibrant pastel colors, soft warm studio lighting from top-left, subtle soft ground shadow directly underneath, centered single subject filling about 70% of the frame with generous clean margin, one small neat round plate holding a mound of vibrant red-orange Vietnamese xoi gac sticky rice wrapped slightly in a green banana leaf, isolated on a completely plain flat solid warm cream background (#FFFBF5), crisp clear silhouette easy to recognize at small 96x96 icon size, square 1:1 composition, zero text, no letters, no numbers, no watermark, no logo, no frame, no border, no clutter."
+    },
+    {
+      "svgId": "strawberry",
+      "category": "food",
+      "pilot": false,
+      "viLabels": [
+        "quả dâu"
+      ],
+      "subjectEn": "one plump glossy bright red strawberry with tiny yellow clay seeds and a fresh leafy green cap",
+      "prompt": "Single cute 3D claymorphism figurine illustration for a Vietnamese grade-1 kids learning app, handcrafted soft matte polymer clay texture with gentle rounded chunky shapes, cheerful vibrant pastel colors, soft warm studio lighting from top-left, subtle soft ground shadow directly underneath, centered single subject filling about 70% of the frame with generous clean margin, one plump glossy bright red strawberry with tiny yellow clay seeds and a fresh leafy green cap, isolated on a completely plain flat solid warm cream background (#FFFBF5), crisp clear silhouette easy to recognize at small 96x96 icon size, square 1:1 composition, zero text, no letters, no numbers, no watermark, no logo, no frame, no border, no clutter."
+    },
+    {
+      "svgId": "bed",
+      "category": "object",
+      "pilot": false,
+      "viLabels": [
+        "cái giường",
+        "nghỉ ngơi"
+      ],
+      "subjectEn": "one cozy cute wooden single kids bed with fluffy sky-blue clay blanket and plump white pillow in three-quarter view",
+      "prompt": "Single cute 3D claymorphism figurine illustration for a Vietnamese grade-1 kids learning app, handcrafted soft matte polymer clay texture with gentle rounded chunky shapes, cheerful vibrant pastel colors, soft warm studio lighting from top-left, subtle soft ground shadow directly underneath, centered single subject filling about 70% of the frame with generous clean margin, one cozy cute wooden single kids bed with fluffy sky-blue clay blanket and plump white pillow in three-quarter view, isolated on a completely plain flat solid warm cream background (#FFFBF5), crisp clear silhouette easy to recognize at small 96x96 icon size, square 1:1 composition, zero text, no letters, no numbers, no watermark, no logo, no frame, no border, no clutter."
+    },
+    {
+      "svgId": "bicycle",
+      "category": "object",
+      "pilot": false,
+      "viLabels": [
+        "xe đạp",
+        "[Câu] Bé đạp xe ngoài sân."
+      ],
+      "subjectEn": "one cheerful small red-and-cream kids bicycle in clean side profile with round dark tires, brown seat, and front basket",
+      "prompt": "Single cute 3D claymorphism figurine illustration for a Vietnamese grade-1 kids learning app, handcrafted soft matte polymer clay texture with gentle rounded chunky shapes, cheerful vibrant pastel colors, soft warm studio lighting from top-left, subtle soft ground shadow directly underneath, centered single subject filling about 70% of the frame with generous clean margin, one cheerful small red-and-cream kids bicycle in clean side profile with round dark tires, brown seat, and front basket, isolated on a completely plain flat solid warm cream background (#FFFBF5), crisp clear silhouette easy to recognize at small 96x96 icon size, square 1:1 composition, zero text, no letters, no numbers, no watermark, no logo, no frame, no border, no clutter."
+    },
+    {
+      "svgId": "bowl",
+      "category": "object",
+      "pilot": false,
+      "viLabels": [
+        "cái chén"
+      ],
+      "subjectEn": "one neat round pastel sky-blue ceramic rice bowl with simple cream rim, slightly elevated three-quarter view",
+      "prompt": "Single cute 3D claymorphism figurine illustration for a Vietnamese grade-1 kids learning app, handcrafted soft matte polymer clay texture with gentle rounded chunky shapes, cheerful vibrant pastel colors, soft warm studio lighting from top-left, subtle soft ground shadow directly underneath, centered single subject filling about 70% of the frame with generous clean margin, one neat round pastel sky-blue ceramic rice bowl with simple cream rim, slightly elevated three-quarter view, isolated on a completely plain flat solid warm cream background (#FFFBF5), crisp clear silhouette easy to recognize at small 96x96 icon size, square 1:1 composition, zero text, no letters, no numbers, no watermark, no logo, no frame, no border, no clutter."
+    },
+    {
+      "svgId": "broom",
+      "category": "object",
+      "pilot": false,
+      "viLabels": [
+        "cái chổi",
+        "[Câu] Bé dùng chổi quét nhà giúp mẹ."
+      ],
+      "subjectEn": "one classic Vietnamese soft golden straw house broom with smooth warm wooden handle angled slightly",
+      "prompt": "Single cute 3D claymorphism figurine illustration for a Vietnamese grade-1 kids learning app, handcrafted soft matte polymer clay texture with gentle rounded chunky shapes, cheerful vibrant pastel colors, soft warm studio lighting from top-left, subtle soft ground shadow directly underneath, centered single subject filling about 70% of the frame with generous clean margin, one classic Vietnamese soft golden straw house broom with smooth warm wooden handle angled slightly, isolated on a completely plain flat solid warm cream background (#FFFBF5), crisp clear silhouette easy to recognize at small 96x96 icon size, square 1:1 composition, zero text, no letters, no numbers, no watermark, no logo, no frame, no border, no clutter."
+    },
+    {
+      "svgId": "car",
+      "category": "object",
+      "pilot": false,
+      "viLabels": [
+        "xe ô tô"
+      ],
+      "subjectEn": "one adorable chunky rounded bright red toy sedan car in side-three-quarter view with light blue clay windows and dark tires",
+      "prompt": "Single cute 3D claymorphism figurine illustration for a Vietnamese grade-1 kids learning app, handcrafted soft matte polymer clay texture with gentle rounded chunky shapes, cheerful vibrant pastel colors, soft warm studio lighting from top-left, subtle soft ground shadow directly underneath, centered single subject filling about 70% of the frame with generous clean margin, one adorable chunky rounded bright red toy sedan car in side-three-quarter view with light blue clay windows and dark tires, isolated on a completely plain flat solid warm cream background (#FFFBF5), crisp clear silhouette easy to recognize at small 96x96 icon size, square 1:1 composition, zero text, no letters, no numbers, no watermark, no logo, no frame, no border, no clutter."
+    },
+    {
+      "svgId": "chair",
+      "category": "object",
+      "pilot": false,
+      "viLabels": [
+        "cái ghế"
+      ],
+      "subjectEn": "one cute sturdy miniature warm-oak wooden school chair in clean three-quarter view",
+      "prompt": "Single cute 3D claymorphism figurine illustration for a Vietnamese grade-1 kids learning app, handcrafted soft matte polymer clay texture with gentle rounded chunky shapes, cheerful vibrant pastel colors, soft warm studio lighting from top-left, subtle soft ground shadow directly underneath, centered single subject filling about 70% of the frame with generous clean margin, one cute sturdy miniature warm-oak wooden school chair in clean three-quarter view, isolated on a completely plain flat solid warm cream background (#FFFBF5), crisp clear silhouette easy to recognize at small 96x96 icon size, square 1:1 composition, zero text, no letters, no numbers, no watermark, no logo, no frame, no border, no clutter."
+    },
+    {
+      "svgId": "cup",
+      "category": "object",
+      "pilot": false,
+      "viLabels": [
+        "chiếc cốc"
+      ],
+      "subjectEn": "one cheerful rounded pastel teal drinking mug cup with chunky curved handle and slight glossy rim",
+      "prompt": "Single cute 3D claymorphism figurine illustration for a Vietnamese grade-1 kids learning app, handcrafted soft matte polymer clay texture with gentle rounded chunky shapes, cheerful vibrant pastel colors, soft warm studio lighting from top-left, subtle soft ground shadow directly underneath, centered single subject filling about 70% of the frame with generous clean margin, one cheerful rounded pastel teal drinking mug cup with chunky curved handle and slight glossy rim, isolated on a completely plain flat solid warm cream background (#FFFBF5), crisp clear silhouette easy to recognize at small 96x96 icon size, square 1:1 composition, zero text, no letters, no numbers, no watermark, no logo, no frame, no border, no clutter."
+    },
+    {
+      "svgId": "dad",
+      "category": "object",
+      "pilot": false,
+      "viLabels": [
+        "[Câu] Ba bế bé."
+      ],
+      "subjectEn": "one warm friendly Vietnamese father gently hugging and holding a happy smiling toddler child in his arms, upper-body chibi clay figurine",
+      "prompt": "Single cute 3D claymorphism figurine illustration for a Vietnamese grade-1 kids learning app, handcrafted soft matte polymer clay texture with gentle rounded chunky shapes, cheerful vibrant pastel colors, soft warm studio lighting from top-left, subtle soft ground shadow directly underneath, centered single subject filling about 70% of the frame with generous clean margin, one warm friendly Vietnamese father gently hugging and holding a happy smiling toddler child in his arms, upper-body chibi clay figurine, isolated on a completely plain flat solid warm cream background (#FFFBF5), crisp clear silhouette easy to recognize at small 96x96 icon size, square 1:1 composition, zero text, no letters, no numbers, no watermark, no logo, no frame, no border, no clutter."
+    },
+    {
+      "svgId": "drum",
+      "category": "object",
+      "pilot": false,
+      "viLabels": [
+        "cái trống",
+        "nghe trống"
+      ],
+      "subjectEn": "one vibrant traditional red-and-gold round Vietnamese school drum on a tiny wooden tilt with two cute drumsticks",
+      "prompt": "Single cute 3D claymorphism figurine illustration for a Vietnamese grade-1 kids learning app, handcrafted soft matte polymer clay texture with gentle rounded chunky shapes, cheerful vibrant pastel colors, soft warm studio lighting from top-left, subtle soft ground shadow directly underneath, centered single subject filling about 70% of the frame with generous clean margin, one vibrant traditional red-and-gold round Vietnamese school drum on a tiny wooden tilt with two cute drumsticks, isolated on a completely plain flat solid warm cream background (#FFFBF5), crisp clear silhouette easy to recognize at small 96x96 icon size, square 1:1 composition, zero text, no letters, no numbers, no watermark, no logo, no frame, no border, no clutter."
+    },
+    {
+      "svgId": "flag",
+      "category": "object",
+      "pilot": false,
+      "viLabels": [
+        "lá cờ"
+      ],
+      "subjectEn": "one cheerful bright red waving flag with a single crisp golden-yellow five-pointed star centered on a smooth wooden flagpole",
+      "prompt": "Single cute 3D claymorphism figurine illustration for a Vietnamese grade-1 kids learning app, handcrafted soft matte polymer clay texture with gentle rounded chunky shapes, cheerful vibrant pastel colors, soft warm studio lighting from top-left, subtle soft ground shadow directly underneath, centered single subject filling about 70% of the frame with generous clean margin, one cheerful bright red waving flag with a single crisp golden-yellow five-pointed star centered on a smooth wooden flagpole, isolated on a completely plain flat solid warm cream background (#FFFBF5), crisp clear silhouette easy to recognize at small 96x96 icon size, square 1:1 composition, zero text, no letters, no numbers, no watermark, no logo, no frame, no border, no clutter."
+    },
+    {
+      "svgId": "grandma",
+      "category": "object",
+      "pilot": false,
+      "viLabels": [
+        "bà nội",
+        "[Câu] Bà kể chuyện hay."
+      ],
+      "subjectEn": "one warm kindly smiling Vietnamese grandmother with neat silver-grey hair bun, wearing a gentle lavender traditional ao ba ba blouse, chibi clay figurine",
+      "prompt": "Single cute 3D claymorphism figurine illustration for a Vietnamese grade-1 kids learning app, handcrafted soft matte polymer clay texture with gentle rounded chunky shapes, cheerful vibrant pastel colors, soft warm studio lighting from top-left, subtle soft ground shadow directly underneath, centered single subject filling about 70% of the frame with generous clean margin, one warm kindly smiling Vietnamese grandmother with neat silver-grey hair bun, wearing a gentle lavender traditional ao ba ba blouse, chibi clay figurine, isolated on a completely plain flat solid warm cream background (#FFFBF5), crisp clear silhouette easy to recognize at small 96x96 icon size, square 1:1 composition, zero text, no letters, no numbers, no watermark, no logo, no frame, no border, no clutter."
+    },
+    {
+      "svgId": "hat",
+      "category": "object",
+      "pilot": false,
+      "viLabels": [
+        "cái mũ"
+      ],
+      "subjectEn": "one cute rounded pastel yellow sun cap hat with a bright sky-blue brim and small top button",
+      "prompt": "Single cute 3D claymorphism figurine illustration for a Vietnamese grade-1 kids learning app, handcrafted soft matte polymer clay texture with gentle rounded chunky shapes, cheerful vibrant pastel colors, soft warm studio lighting from top-left, subtle soft ground shadow directly underneath, centered single subject filling about 70% of the frame with generous clean margin, one cute rounded pastel yellow sun cap hat with a bright sky-blue brim and small top button, isolated on a completely plain flat solid warm cream background (#FFFBF5), crisp clear silhouette easy to recognize at small 96x96 icon size, square 1:1 composition, zero text, no letters, no numbers, no watermark, no logo, no frame, no border, no clutter."
+    },
+    {
+      "svgId": "house",
+      "category": "object",
+      "pilot": false,
+      "viLabels": [
+        "ngôi nhà"
+      ],
+      "subjectEn": "one cozy charming small Vietnamese village house with warm cream walls, terracotta red tiled roof, cute arched wooden door, and tiny window",
+      "prompt": "Single cute 3D claymorphism figurine illustration for a Vietnamese grade-1 kids learning app, handcrafted soft matte polymer clay texture with gentle rounded chunky shapes, cheerful vibrant pastel colors, soft warm studio lighting from top-left, subtle soft ground shadow directly underneath, centered single subject filling about 70% of the frame with generous clean margin, one cozy charming small Vietnamese village house with warm cream walls, terracotta red tiled roof, cute arched wooden door, and tiny window, isolated on a completely plain flat solid warm cream background (#FFFBF5), crisp clear silhouette easy to recognize at small 96x96 icon size, square 1:1 composition, zero text, no letters, no numbers, no watermark, no logo, no frame, no border, no clutter."
+    },
+    {
+      "svgId": "kid_school",
+      "category": "object",
+      "pilot": false,
+      "viLabels": [
+        "[Câu] Bé đi học."
+      ],
+      "subjectEn": "one joyful cute Vietnamese first-grade student wearing crisp white shirt, navy shorts, and tiny bright backpack walking happily, full-body chibi clay figurine",
+      "prompt": "Single cute 3D claymorphism figurine illustration for a Vietnamese grade-1 kids learning app, handcrafted soft matte polymer clay texture with gentle rounded chunky shapes, cheerful vibrant pastel colors, soft warm studio lighting from top-left, subtle soft ground shadow directly underneath, centered single subject filling about 70% of the frame with generous clean margin, one joyful cute Vietnamese first-grade student wearing crisp white shirt, navy shorts, and tiny bright backpack walking happily, full-body chibi clay figurine, isolated on a completely plain flat solid warm cream background (#FFFBF5), crisp clear silhouette easy to recognize at small 96x96 icon size, square 1:1 composition, zero text, no letters, no numbers, no watermark, no logo, no frame, no border, no clutter."
+    },
+    {
+      "svgId": "lantern",
+      "category": "object",
+      "pilot": false,
+      "viLabels": [
+        "đèn lồng"
+      ],
+      "subjectEn": "one glowing festive round bright red Vietnamese Mid-Autumn paper lantern with golden trim and hanging silk tassel",
+      "prompt": "Single cute 3D claymorphism figurine illustration for a Vietnamese grade-1 kids learning app, handcrafted soft matte polymer clay texture with gentle rounded chunky shapes, cheerful vibrant pastel colors, soft warm studio lighting from top-left, subtle soft ground shadow directly underneath, centered single subject filling about 70% of the frame with generous clean margin, one glowing festive round bright red Vietnamese Mid-Autumn paper lantern with golden trim and hanging silk tassel, isolated on a completely plain flat solid warm cream background (#FFFBF5), crisp clear silhouette easy to recognize at small 96x96 icon size, square 1:1 composition, zero text, no letters, no numbers, no watermark, no logo, no frame, no border, no clutter."
+    },
+    {
+      "svgId": "mom",
+      "category": "object",
+      "pilot": false,
+      "viLabels": [
+        "mẹ hiền"
+      ],
+      "subjectEn": "one gentle smiling loving Vietnamese mother with neat dark hair, wearing a soft pastel rose-pink blouse, warm upper-body chibi clay figurine",
+      "prompt": "Single cute 3D claymorphism figurine illustration for a Vietnamese grade-1 kids learning app, handcrafted soft matte polymer clay texture with gentle rounded chunky shapes, cheerful vibrant pastel colors, soft warm studio lighting from top-left, subtle soft ground shadow directly underneath, centered single subject filling about 70% of the frame with generous clean margin, one gentle smiling loving Vietnamese mother with neat dark hair, wearing a soft pastel rose-pink blouse, warm upper-body chibi clay figurine, isolated on a completely plain flat solid warm cream background (#FFFBF5), crisp clear silhouette easy to recognize at small 96x96 icon size, square 1:1 composition, zero text, no letters, no numbers, no watermark, no logo, no frame, no border, no clutter."
+    },
+    {
+      "svgId": "pen",
+      "category": "object",
+      "pilot": false,
+      "viLabels": [
+        "bút chì",
+        "ghi bài",
+        "[Câu] Bé cầm bút chì để vẽ tranh."
+      ],
+      "subjectEn": "one chunky classic bright yellow wooden school pencil diagonally tilted with pink eraser tip, silver ferrule, and sharpened graphite point",
+      "prompt": "Single cute 3D claymorphism figurine illustration for a Vietnamese grade-1 kids learning app, handcrafted soft matte polymer clay texture with gentle rounded chunky shapes, cheerful vibrant pastel colors, soft warm studio lighting from top-left, subtle soft ground shadow directly underneath, centered single subject filling about 70% of the frame with generous clean margin, one chunky classic bright yellow wooden school pencil diagonally tilted with pink eraser tip, silver ferrule, and sharpened graphite point, isolated on a completely plain flat solid warm cream background (#FFFBF5), crisp clear silhouette easy to recognize at small 96x96 icon size, square 1:1 composition, zero text, no letters, no numbers, no watermark, no logo, no frame, no border, no clutter."
+    },
+    {
+      "svgId": "plate",
+      "category": "object",
+      "pilot": false,
+      "viLabels": [
+        "cái đĩa"
+      ],
+      "subjectEn": "one clean round glossy cream-white ceramic dinner plate with a thin soft teal border rim in elevated three-quarter view",
+      "prompt": "Single cute 3D claymorphism figurine illustration for a Vietnamese grade-1 kids learning app, handcrafted soft matte polymer clay texture with gentle rounded chunky shapes, cheerful vibrant pastel colors, soft warm studio lighting from top-left, subtle soft ground shadow directly underneath, centered single subject filling about 70% of the frame with generous clean margin, one clean round glossy cream-white ceramic dinner plate with a thin soft teal border rim in elevated three-quarter view, isolated on a completely plain flat solid warm cream background (#FFFBF5), crisp clear silhouette easy to recognize at small 96x96 icon size, square 1:1 composition, zero text, no letters, no numbers, no watermark, no logo, no frame, no border, no clutter."
+    },
+    {
+      "svgId": "ribbon",
+      "category": "object",
+      "pilot": false,
+      "viLabels": [
+        "cái nơ"
+      ],
+      "subjectEn": "one adorable plump puffy bright coral-pink fabric bow ribbon with soft rounded loops and short tails",
+      "prompt": "Single cute 3D claymorphism figurine illustration for a Vietnamese grade-1 kids learning app, handcrafted soft matte polymer clay texture with gentle rounded chunky shapes, cheerful vibrant pastel colors, soft warm studio lighting from top-left, subtle soft ground shadow directly underneath, centered single subject filling about 70% of the frame with generous clean margin, one adorable plump puffy bright coral-pink fabric bow ribbon with soft rounded loops and short tails, isolated on a completely plain flat solid warm cream background (#FFFBF5), crisp clear silhouette easy to recognize at small 96x96 icon size, square 1:1 composition, zero text, no letters, no numbers, no watermark, no logo, no frame, no border, no clutter."
+    },
+    {
+      "svgId": "ruler",
+      "category": "object",
+      "pilot": false,
+      "viLabels": [
+        "cây thước"
+      ],
+      "subjectEn": "one chunky pastel amber-yellow wooden school ruler angled diagonally with simple short tick marks only (no numbers or text)",
+      "prompt": "Single cute 3D claymorphism figurine illustration for a Vietnamese grade-1 kids learning app, handcrafted soft matte polymer clay texture with gentle rounded chunky shapes, cheerful vibrant pastel colors, soft warm studio lighting from top-left, subtle soft ground shadow directly underneath, centered single subject filling about 70% of the frame with generous clean margin, one chunky pastel amber-yellow wooden school ruler angled diagonally with simple short tick marks only (no numbers or text), isolated on a completely plain flat solid warm cream background (#FFFBF5), crisp clear silhouette easy to recognize at small 96x96 icon size, square 1:1 composition, zero text, no letters, no numbers, no watermark, no logo, no frame, no border, no clutter."
+    },
+    {
+      "svgId": "sandal",
+      "category": "object",
+      "pilot": false,
+      "viLabels": [
+        "đôi dép"
+      ],
+      "subjectEn": "one neat cute matching pair of bright turquoise-blue kids strap sandals resting slightly angled together",
+      "prompt": "Single cute 3D claymorphism figurine illustration for a Vietnamese grade-1 kids learning app, handcrafted soft matte polymer clay texture with gentle rounded chunky shapes, cheerful vibrant pastel colors, soft warm studio lighting from top-left, subtle soft ground shadow directly underneath, centered single subject filling about 70% of the frame with generous clean margin, one neat cute matching pair of bright turquoise-blue kids strap sandals resting slightly angled together, isolated on a completely plain flat solid warm cream background (#FFFBF5), crisp clear silhouette easy to recognize at small 96x96 icon size, square 1:1 composition, zero text, no letters, no numbers, no watermark, no logo, no frame, no border, no clutter."
+    },
+    {
+      "svgId": "scarf",
+      "category": "object",
+      "pilot": false,
+      "viLabels": [
+        "cái khăn"
+      ],
+      "subjectEn": "one cozy neatly draped soft pastel sky-blue knitted scarf with chunky rounded fringed ends",
+      "prompt": "Single cute 3D claymorphism figurine illustration for a Vietnamese grade-1 kids learning app, handcrafted soft matte polymer clay texture with gentle rounded chunky shapes, cheerful vibrant pastel colors, soft warm studio lighting from top-left, subtle soft ground shadow directly underneath, centered single subject filling about 70% of the frame with generous clean margin, one cozy neatly draped soft pastel sky-blue knitted scarf with chunky rounded fringed ends, isolated on a completely plain flat solid warm cream background (#FFFBF5), crisp clear silhouette easy to recognize at small 96x96 icon size, square 1:1 composition, zero text, no letters, no numbers, no watermark, no logo, no frame, no border, no clutter."
+    },
+    {
+      "svgId": "shoe",
+      "category": "object",
+      "pilot": false,
+      "viLabels": [
+        "đôi giày"
+      ],
+      "subjectEn": "one neat cute matching pair of chunky rounded red-and-white kids sneakers with thick cream soles",
+      "prompt": "Single cute 3D claymorphism figurine illustration for a Vietnamese grade-1 kids learning app, handcrafted soft matte polymer clay texture with gentle rounded chunky shapes, cheerful vibrant pastel colors, soft warm studio lighting from top-left, subtle soft ground shadow directly underneath, centered single subject filling about 70% of the frame with generous clean margin, one neat cute matching pair of chunky rounded red-and-white kids sneakers with thick cream soles, isolated on a completely plain flat solid warm cream background (#FFFBF5), crisp clear silhouette easy to recognize at small 96x96 icon size, square 1:1 composition, zero text, no letters, no numbers, no watermark, no logo, no frame, no border, no clutter."
+    },
+    {
+      "svgId": "shovel",
+      "category": "object",
+      "pilot": false,
+      "viLabels": [
+        "cái xẻng"
+      ],
+      "subjectEn": "one cute sturdy miniature garden shovel spade with smooth warm wooden handle and pastel blue rounded metal scoop",
+      "prompt": "Single cute 3D claymorphism figurine illustration for a Vietnamese grade-1 kids learning app, handcrafted soft matte polymer clay texture with gentle rounded chunky shapes, cheerful vibrant pastel colors, soft warm studio lighting from top-left, subtle soft ground shadow directly underneath, centered single subject filling about 70% of the frame with generous clean margin, one cute sturdy miniature garden shovel spade with smooth warm wooden handle and pastel blue rounded metal scoop, isolated on a completely plain flat solid warm cream background (#FFFBF5), crisp clear silhouette easy to recognize at small 96x96 icon size, square 1:1 composition, zero text, no letters, no numbers, no watermark, no logo, no frame, no border, no clutter."
+    },
+    {
+      "svgId": "table",
+      "category": "object",
+      "pilot": false,
+      "viLabels": [
+        "cái bàn",
+        "bàn gỗ"
+      ],
+      "subjectEn": "one sturdy rounded warm honey-wood kids study table desk with four chunky legs in clean three-quarter view",
+      "prompt": "Single cute 3D claymorphism figurine illustration for a Vietnamese grade-1 kids learning app, handcrafted soft matte polymer clay texture with gentle rounded chunky shapes, cheerful vibrant pastel colors, soft warm studio lighting from top-left, subtle soft ground shadow directly underneath, centered single subject filling about 70% of the frame with generous clean margin, one sturdy rounded warm honey-wood kids study table desk with four chunky legs in clean three-quarter view, isolated on a completely plain flat solid warm cream background (#FFFBF5), crisp clear silhouette easy to recognize at small 96x96 icon size, square 1:1 composition, zero text, no letters, no numbers, no watermark, no logo, no frame, no border, no clutter."
+    },
+    {
+      "svgId": "bamboo",
+      "category": "nature",
+      "pilot": false,
+      "viLabels": [
+        "cây tre"
+      ],
+      "subjectEn": "one neat compact cluster of three smooth jade-green Vietnamese bamboo stalks with segmented joints and crisp pointed green leaves",
+      "prompt": "Single cute 3D claymorphism figurine illustration for a Vietnamese grade-1 kids learning app, handcrafted soft matte polymer clay texture with gentle rounded chunky shapes, cheerful vibrant pastel colors, soft warm studio lighting from top-left, subtle soft ground shadow directly underneath, centered single subject filling about 70% of the frame with generous clean margin, one neat compact cluster of three smooth jade-green Vietnamese bamboo stalks with segmented joints and crisp pointed green leaves, isolated on a completely plain flat solid warm cream background (#FFFBF5), crisp clear silhouette easy to recognize at small 96x96 icon size, square 1:1 composition, zero text, no letters, no numbers, no watermark, no logo, no frame, no border, no clutter."
+    },
+    {
+      "svgId": "banyan_tree",
+      "category": "nature",
+      "pilot": false,
+      "viLabels": [
+        "cây bàng"
+      ],
+      "subjectEn": "one lush adorable round-canopy green tropical banyan shade tree with warm thick brown trunk and small visible roots",
+      "prompt": "Single cute 3D claymorphism figurine illustration for a Vietnamese grade-1 kids learning app, handcrafted soft matte polymer clay texture with gentle rounded chunky shapes, cheerful vibrant pastel colors, soft warm studio lighting from top-left, subtle soft ground shadow directly underneath, centered single subject filling about 70% of the frame with generous clean margin, one lush adorable round-canopy green tropical banyan shade tree with warm thick brown trunk and small visible roots, isolated on a completely plain flat solid warm cream background (#FFFBF5), crisp clear silhouette easy to recognize at small 96x96 icon size, square 1:1 composition, zero text, no letters, no numbers, no watermark, no logo, no frame, no border, no clutter."
+    },
+    {
+      "svgId": "cloud",
+      "category": "nature",
+      "pilot": false,
+      "viLabels": [
+        "đám mây"
+      ],
+      "subjectEn": "one soft fluffy plump sky-white cartoon cloud with subtle pastel baby-blue underside shading",
+      "prompt": "Single cute 3D claymorphism figurine illustration for a Vietnamese grade-1 kids learning app, handcrafted soft matte polymer clay texture with gentle rounded chunky shapes, cheerful vibrant pastel colors, soft warm studio lighting from top-left, subtle soft ground shadow directly underneath, centered single subject filling about 70% of the frame with generous clean margin, one soft fluffy plump sky-white cartoon cloud with subtle pastel baby-blue underside shading, isolated on a completely plain flat solid warm cream background (#FFFBF5), crisp clear silhouette easy to recognize at small 96x96 icon size, square 1:1 composition, zero text, no letters, no numbers, no watermark, no logo, no frame, no border, no clutter."
+    },
+    {
+      "svgId": "fire",
+      "category": "nature",
+      "pilot": false,
+      "viLabels": [
+        "ngọn lửa"
+      ],
+      "subjectEn": "one cute cozy bright orange-and-golden stylized campfire flame with tiny warm rounded logs at the base",
+      "prompt": "Single cute 3D claymorphism figurine illustration for a Vietnamese grade-1 kids learning app, handcrafted soft matte polymer clay texture with gentle rounded chunky shapes, cheerful vibrant pastel colors, soft warm studio lighting from top-left, subtle soft ground shadow directly underneath, centered single subject filling about 70% of the frame with generous clean margin, one cute cozy bright orange-and-golden stylized campfire flame with tiny warm rounded logs at the base, isolated on a completely plain flat solid warm cream background (#FFFBF5), crisp clear silhouette easy to recognize at small 96x96 icon size, square 1:1 composition, zero text, no letters, no numbers, no watermark, no logo, no frame, no border, no clutter."
+    },
+    {
+      "svgId": "garden",
+      "category": "nature",
+      "pilot": false,
+      "viLabels": [
+        "khu vườn",
+        "[Câu] Khu vườn có nhiều hoa."
+      ],
+      "subjectEn": "one charming miniature circular clay patch of bright green garden grass blooming with colorful red, yellow, and pink tiny flowers and a white picket fence arc",
+      "prompt": "Single cute 3D claymorphism figurine illustration for a Vietnamese grade-1 kids learning app, handcrafted soft matte polymer clay texture with gentle rounded chunky shapes, cheerful vibrant pastel colors, soft warm studio lighting from top-left, subtle soft ground shadow directly underneath, centered single subject filling about 70% of the frame with generous clean margin, one charming miniature circular clay patch of bright green garden grass blooming with colorful red, yellow, and pink tiny flowers and a white picket fence arc, isolated on a completely plain flat solid warm cream background (#FFFBF5), crisp clear silhouette easy to recognize at small 96x96 icon size, square 1:1 composition, zero text, no letters, no numbers, no watermark, no logo, no frame, no border, no clutter."
+    },
+    {
+      "svgId": "grass",
+      "category": "nature",
+      "pilot": false,
+      "viLabels": [
+        "bụi cỏ"
+      ],
+      "subjectEn": "one neat plump tuft clump of fresh bright emerald-green grass blades sprouting from a tiny mound of soft brown soil",
+      "prompt": "Single cute 3D claymorphism figurine illustration for a Vietnamese grade-1 kids learning app, handcrafted soft matte polymer clay texture with gentle rounded chunky shapes, cheerful vibrant pastel colors, soft warm studio lighting from top-left, subtle soft ground shadow directly underneath, centered single subject filling about 70% of the frame with generous clean margin, one neat plump tuft clump of fresh bright emerald-green grass blades sprouting from a tiny mound of soft brown soil, isolated on a completely plain flat solid warm cream background (#FFFBF5), crisp clear silhouette easy to recognize at small 96x96 icon size, square 1:1 composition, zero text, no letters, no numbers, no watermark, no logo, no frame, no border, no clutter."
+    },
+    {
+      "svgId": "kite",
+      "category": "nature",
+      "pilot": false,
+      "viLabels": [
+        "cánh diều",
+        "[Câu] Cánh diều bay rất cao.",
+        "[Câu] Có gió thổi, cánh diều bay cao."
+      ],
+      "subjectEn": "one cheerful colorful diamond-shaped flying kite in sky-blue, coral-red, and yellow with a wavy tail ribbon of tiny bows",
+      "prompt": "Single cute 3D claymorphism figurine illustration for a Vietnamese grade-1 kids learning app, handcrafted soft matte polymer clay texture with gentle rounded chunky shapes, cheerful vibrant pastel colors, soft warm studio lighting from top-left, subtle soft ground shadow directly underneath, centered single subject filling about 70% of the frame with generous clean margin, one cheerful colorful diamond-shaped flying kite in sky-blue, coral-red, and yellow with a wavy tail ribbon of tiny bows, isolated on a completely plain flat solid warm cream background (#FFFBF5), crisp clear silhouette easy to recognize at small 96x96 icon size, square 1:1 composition, zero text, no letters, no numbers, no watermark, no logo, no frame, no border, no clutter."
+    },
+    {
+      "svgId": "leaf",
+      "category": "nature",
+      "pilot": false,
+      "viLabels": [
+        "chiếc lá"
+      ],
+      "subjectEn": "one fresh plump vibrant emerald-green single tree leaf angled slightly with soft raised rounded veins",
+      "prompt": "Single cute 3D claymorphism figurine illustration for a Vietnamese grade-1 kids learning app, handcrafted soft matte polymer clay texture with gentle rounded chunky shapes, cheerful vibrant pastel colors, soft warm studio lighting from top-left, subtle soft ground shadow directly underneath, centered single subject filling about 70% of the frame with generous clean margin, one fresh plump vibrant emerald-green single tree leaf angled slightly with soft raised rounded veins, isolated on a completely plain flat solid warm cream background (#FFFBF5), crisp clear silhouette easy to recognize at small 96x96 icon size, square 1:1 composition, zero text, no letters, no numbers, no watermark, no logo, no frame, no border, no clutter."
+    },
+    {
+      "svgId": "moon",
+      "category": "nature",
+      "pilot": false,
+      "viLabels": [
+        "mặt trăng",
+        "[Câu] Đêm nay trăng sáng."
+      ],
+      "subjectEn": "one cozy plump glowing soft golden-yellow crescent moon slightly tilted with two tiny round golden stars nearby",
+      "prompt": "Single cute 3D claymorphism figurine illustration for a Vietnamese grade-1 kids learning app, handcrafted soft matte polymer clay texture with gentle rounded chunky shapes, cheerful vibrant pastel colors, soft warm studio lighting from top-left, subtle soft ground shadow directly underneath, centered single subject filling about 70% of the frame with generous clean margin, one cozy plump glowing soft golden-yellow crescent moon slightly tilted with two tiny round golden stars nearby, isolated on a completely plain flat solid warm cream background (#FFFBF5), crisp clear silhouette easy to recognize at small 96x96 icon size, square 1:1 composition, zero text, no letters, no numbers, no watermark, no logo, no frame, no border, no clutter."
+    },
+    {
+      "svgId": "mountain",
+      "category": "nature",
+      "pilot": false,
+      "viLabels": [
+        "ngọn núi"
+      ],
+      "subjectEn": "one cute chunky rounded green mountain peak with a small snow-cream rounded cap and tiny puffy white cloud at its side",
+      "prompt": "Single cute 3D claymorphism figurine illustration for a Vietnamese grade-1 kids learning app, handcrafted soft matte polymer clay texture with gentle rounded chunky shapes, cheerful vibrant pastel colors, soft warm studio lighting from top-left, subtle soft ground shadow directly underneath, centered single subject filling about 70% of the frame with generous clean margin, one cute chunky rounded green mountain peak with a small snow-cream rounded cap and tiny puffy white cloud at its side, isolated on a completely plain flat solid warm cream background (#FFFBF5), crisp clear silhouette easy to recognize at small 96x96 icon size, square 1:1 composition, zero text, no letters, no numbers, no watermark, no logo, no frame, no border, no clutter."
+    },
+    {
+      "svgId": "rose",
+      "category": "nature",
+      "pilot": false,
+      "viLabels": [
+        "hoa hồng"
+      ],
+      "subjectEn": "one lovely single blooming soft crimson-red rose flower with layered swirled clay petals on a short green leafy stem",
+      "prompt": "Single cute 3D claymorphism figurine illustration for a Vietnamese grade-1 kids learning app, handcrafted soft matte polymer clay texture with gentle rounded chunky shapes, cheerful vibrant pastel colors, soft warm studio lighting from top-left, subtle soft ground shadow directly underneath, centered single subject filling about 70% of the frame with generous clean margin, one lovely single blooming soft crimson-red rose flower with layered swirled clay petals on a short green leafy stem, isolated on a completely plain flat solid warm cream background (#FFFBF5), crisp clear silhouette easy to recognize at small 96x96 icon size, square 1:1 composition, zero text, no letters, no numbers, no watermark, no logo, no frame, no border, no clutter."
+    },
+    {
+      "svgId": "sailboat",
+      "category": "nature",
+      "pilot": false,
+      "viLabels": [
+        "thuyền buồm",
+        "[Câu] Thuyền buồm lướt trên sóng."
+      ],
+      "subjectEn": "one adorable sturdy wooden sailboat with warm brown hull, crisp white-and-coral billowing triangular sail, resting on a tiny swirl of bright blue wave",
+      "prompt": "Single cute 3D claymorphism figurine illustration for a Vietnamese grade-1 kids learning app, handcrafted soft matte polymer clay texture with gentle rounded chunky shapes, cheerful vibrant pastel colors, soft warm studio lighting from top-left, subtle soft ground shadow directly underneath, centered single subject filling about 70% of the frame with generous clean margin, one adorable sturdy wooden sailboat with warm brown hull, crisp white-and-coral billowing triangular sail, resting on a tiny swirl of bright blue wave, isolated on a completely plain flat solid warm cream background (#FFFBF5), crisp clear silhouette easy to recognize at small 96x96 icon size, square 1:1 composition, zero text, no letters, no numbers, no watermark, no logo, no frame, no border, no clutter."
+    },
+    {
+      "svgId": "star",
+      "category": "nature",
+      "pilot": false,
+      "viLabels": [
+        "ngôi sao"
+      ],
+      "subjectEn": "one plump puffy chubby five-pointed golden-yellow star figurine with smooth beveled edges and cheerful warm glow",
+      "prompt": "Single cute 3D claymorphism figurine illustration for a Vietnamese grade-1 kids learning app, handcrafted soft matte polymer clay texture with gentle rounded chunky shapes, cheerful vibrant pastel colors, soft warm studio lighting from top-left, subtle soft ground shadow directly underneath, centered single subject filling about 70% of the frame with generous clean margin, one plump puffy chubby five-pointed golden-yellow star figurine with smooth beveled edges and cheerful warm glow, isolated on a completely plain flat solid warm cream background (#FFFBF5), crisp clear silhouette easy to recognize at small 96x96 icon size, square 1:1 composition, zero text, no letters, no numbers, no watermark, no logo, no frame, no border, no clutter."
+    },
+    {
+      "svgId": "sunflower",
+      "category": "nature",
+      "pilot": false,
+      "viLabels": [
+        "hướng dương"
+      ],
+      "subjectEn": "one cheerful bright golden-yellow sunflower blossom with rich dark brown textured center disk on a sturdy green leafy stem",
+      "prompt": "Single cute 3D claymorphism figurine illustration for a Vietnamese grade-1 kids learning app, handcrafted soft matte polymer clay texture with gentle rounded chunky shapes, cheerful vibrant pastel colors, soft warm studio lighting from top-left, subtle soft ground shadow directly underneath, centered single subject filling about 70% of the frame with generous clean margin, one cheerful bright golden-yellow sunflower blossom with rich dark brown textured center disk on a sturdy green leafy stem, isolated on a completely plain flat solid warm cream background (#FFFBF5), crisp clear silhouette easy to recognize at small 96x96 icon size, square 1:1 composition, zero text, no letters, no numbers, no watermark, no logo, no frame, no border, no clutter."
+    },
+    {
+      "svgId": "well",
+      "category": "nature",
+      "pilot": false,
+      "viLabels": [
+        "cái giếng"
+      ],
+      "subjectEn": "one charming miniature traditional Vietnamese round stone village water well with tiny red clay tiled canopy and small wooden bucket",
+      "prompt": "Single cute 3D claymorphism figurine illustration for a Vietnamese grade-1 kids learning app, handcrafted soft matte polymer clay texture with gentle rounded chunky shapes, cheerful vibrant pastel colors, soft warm studio lighting from top-left, subtle soft ground shadow directly underneath, centered single subject filling about 70% of the frame with generous clean margin, one charming miniature traditional Vietnamese round stone village water well with tiny red clay tiled canopy and small wooden bucket, isolated on a completely plain flat solid warm cream background (#FFFBF5), crisp clear silhouette easy to recognize at small 96x96 icon size, square 1:1 composition, zero text, no letters, no numbers, no watermark, no logo, no frame, no border, no clutter."
+    },
+    {
+      "svgId": "wind",
+      "category": "nature",
+      "pilot": false,
+      "viLabels": [
+        "gió thổi"
+      ],
+      "subjectEn": "one playful whimsical swirling gust of pastel sky-blue wind curl ribbons pushing two tiny floating green leaves",
+      "prompt": "Single cute 3D claymorphism figurine illustration for a Vietnamese grade-1 kids learning app, handcrafted soft matte polymer clay texture with gentle rounded chunky shapes, cheerful vibrant pastel colors, soft warm studio lighting from top-left, subtle soft ground shadow directly underneath, centered single subject filling about 70% of the frame with generous clean margin, one playful whimsical swirling gust of pastel sky-blue wind curl ribbons pushing two tiny floating green leaves, isolated on a completely plain flat solid warm cream background (#FFFBF5), crisp clear silhouette easy to recognize at small 96x96 icon size, square 1:1 composition, zero text, no letters, no numbers, no watermark, no logo, no frame, no border, no clutter."
+    }
+  ]
+}

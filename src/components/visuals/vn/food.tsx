@@ -149,4 +149,12 @@ export const FOOD_SVGS = {
       <circle cx="37" cy="55" r="4" fill="#fde68a" opacity="0.5" />
     </g>
   ),
+  turmeric: () => (
+    <g>
+      <ellipse cx="52" cy="64" rx="22" ry="15" fill="#b47b3a" transform="rotate(-18 52 64)" />
+      <circle cx="74" cy="74" r="14" fill="#f59e0b" stroke="#b47b3a" strokeWidth="3" />
+      <circle cx="74" cy="74" r="8" fill="#fbbf24" />
+      <path d="M58 46 Q62 28 74 34 Q68 46 58 46 Z" fill="#22c55e" />
+    </g>
+  ),
 } satisfies Record<string, () => ReactElement>;
