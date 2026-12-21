@@ -53,6 +53,30 @@ const MATH_MODE_CARDS: readonly ModeCardMeta[] = [
   },
 ];
 
+const PHONICS_MODE_CARDS: readonly ModeCardMeta[] = [
+  {
+    mode: 'vn-phonics-tiles',
+    title: 'Ghép mảnh trực quan',
+    subtitle: 'Chạm hoặc kéo Âm đầu + Vần + Thanh',
+    cardBgClass: 'hover:border-sky-200',
+    pillClass: 'bg-sky-100 text-sky-800',
+  },
+  {
+    mode: 'vn-phonics-wheel',
+    title: 'Bánh xe Họ vần',
+    subtitle: 'Vuốt bánh xe ghép 27 phụ âm × 51 vần',
+    cardBgClass: 'hover:border-emerald-200',
+    pillClass: 'bg-emerald-100 text-emerald-800',
+  },
+  {
+    mode: 'vn-phonics-context',
+    title: 'Nghe – Nhìn ngữ cảnh',
+    subtitle: 'Phân biệt dấu thanh & âm đầu qua tranh',
+    cardBgClass: 'hover:border-violet-200',
+    pillClass: 'bg-violet-100 text-violet-800',
+  },
+];
+
 const VIETNAMESE_MODE_CARDS: readonly ModeCardMeta[] = [
   {
     mode: 'vn-blending',
@@ -110,6 +134,7 @@ export function HomeScreen({ onSelectMode, onOpenParent }: HomeScreenProps) {
   const todaySessionsDate = useAppStore((s) => s.todaySessionsDate);
   const dailyGoalSessions = useAppStore((s) => s.settings.dailyGoalSessions ?? 2);
   const modeStats = useAppStore((s) => s.modeStats);
+  const wheelExploredSyllables = useAppStore((s) => s.wheelExploredSyllables);
 
   const visibleCards =
     activeSubject === 'vietnamese' ? VIETNAMESE_MODE_CARDS : MATH_MODE_CARDS;
@@ -249,37 +274,135 @@ export function HomeScreen({ onSelectMode, onOpenParent }: HomeScreenProps) {
         })}
       </nav>
 
-      {/* 4 Claymorphism Mode Cards */}
-      <section className="grid grid-cols-1 gap-3.5 sm:grid-cols-2 sm:gap-4">
-        {visibleCards.map(({ mode, title, subtitle, cardBgClass, pillClass }) => {
-          const sessions = modeStats[mode]?.sessionsCompleted ?? 0;
-          return (
-            <button
-              key={mode}
-              type="button"
-              onClick={() => onSelectMode(mode)}
-              className={`clay-card clay-btn flex min-h-24 items-center gap-4 p-4 text-left sm:p-5 ${cardBgClass}`}
-            >
-              <ModePreviewSVG mode={mode} />
-              <div className="min-w-0 flex-1">
-                <div className="font-display text-xl leading-snug font-extrabold text-[var(--ink-kid)]">
-                  {title}
+      {/* Mode Cards */}
+      {activeSubject === 'vietnamese' ? (
+        <div className="flex flex-col gap-5">
+          {/* New Phonics Section */}
+          <section className="flex flex-col gap-2.5">
+            <div className="flex items-center justify-between px-1">
+              <h2 className="font-display text-lg font-extrabold text-[var(--ink-kid)]">
+                Học đánh vần
+              </h2>
+              <span className="rounded-full bg-pink-100 px-2.5 py-0.5 text-[11px] font-extrabold text-pink-700">
+                Mới
+              </span>
+            </div>
+            <div className="grid grid-cols-1 gap-3.5 sm:grid-cols-2 sm:gap-4">
+              {PHONICS_MODE_CARDS.map(
+                ({ mode, title, subtitle, cardBgClass, pillClass }) => {
+                  const sessions = modeStats[mode]?.sessionsCompleted ?? 0;
+                  const exploredCount = wheelExploredSyllables?.length ?? 0;
+                  return (
+                    <button
+                      key={mode}
+                      type="button"
+                      onClick={() => onSelectMode(mode)}
+                      className={`clay-card clay-btn flex min-h-24 items-center gap-4 p-4 text-left sm:p-5 ${cardBgClass} ${
+                        mode === 'vn-phonics-context' ? 'sm:col-span-2' : ''
+                      }`}
+                    >
+                      <ModePreviewSVG mode={mode} />
+                      <div className="min-w-0 flex-1">
+                        <div className="font-display text-xl leading-snug font-extrabold text-[var(--ink-kid)]">
+                          {title}
+                        </div>
+                        <div className="mt-0.5 text-sm font-semibold text-[var(--ink-muted)]">
+                          {subtitle}
+                        </div>
+                        {mode === 'vn-phonics-wheel' && exploredCount > 0 ? (
+                          <span
+                            className={`tabular-nums mt-2 inline-flex rounded-full px-2.5 py-0.5 text-[11px] font-extrabold ${pillClass}`}
+                          >
+                            Đã ghép {exploredCount} tiếng
+                          </span>
+                        ) : (
+                          sessions > 0 && (
+                            <span
+                              className={`tabular-nums mt-2 inline-flex rounded-full px-2.5 py-0.5 text-[11px] font-extrabold ${pillClass}`}
+                            >
+                              Đã luyện {sessions} phiên
+                            </span>
+                          )
+                        )}
+                      </div>
+                    </button>
+                  );
+                },
+              )}
+            </div>
+          </section>
+
+          {/* Existing 4 Vietnamese HK1 Modes */}
+          <section className="flex flex-col gap-2.5">
+            <h2 className="font-display px-1 text-lg font-extrabold text-[var(--ink-kid)]">
+              Luyện phản xạ
+            </h2>
+            <div className="grid grid-cols-1 gap-3.5 sm:grid-cols-2 sm:gap-4">
+              {visibleCards.map(
+                ({ mode, title, subtitle, cardBgClass, pillClass }) => {
+                  const sessions = modeStats[mode]?.sessionsCompleted ?? 0;
+                  return (
+                    <button
+                      key={mode}
+                      type="button"
+                      onClick={() => onSelectMode(mode)}
+                      className={`clay-card clay-btn flex min-h-24 items-center gap-4 p-4 text-left sm:p-5 ${cardBgClass}`}
+                    >
+                      <ModePreviewSVG mode={mode} />
+                      <div className="min-w-0 flex-1">
+                        <div className="font-display text-xl leading-snug font-extrabold text-[var(--ink-kid)]">
+                          {title}
+                        </div>
+                        <div className="mt-0.5 text-sm font-semibold text-[var(--ink-muted)]">
+                          {subtitle}
+                        </div>
+                        {sessions > 0 && (
+                          <span
+                            className={`tabular-nums mt-2 inline-flex rounded-full px-2.5 py-0.5 text-[11px] font-extrabold ${pillClass}`}
+                          >
+                            Đã luyện {sessions} phiên
+                          </span>
+                        )}
+                      </div>
+                    </button>
+                  );
+                },
+              )}
+            </div>
+          </section>
+        </div>
+      ) : (
+        <section className="grid grid-cols-1 gap-3.5 sm:grid-cols-2 sm:gap-4">
+          {visibleCards.map(({ mode, title, subtitle, cardBgClass, pillClass }) => {
+            const sessions = modeStats[mode]?.sessionsCompleted ?? 0;
+            return (
+              <button
+                key={mode}
+                type="button"
+                onClick={() => onSelectMode(mode)}
+                className={`clay-card clay-btn flex min-h-24 items-center gap-4 p-4 text-left sm:p-5 ${cardBgClass}`}
+              >
+                <ModePreviewSVG mode={mode} />
+                <div className="min-w-0 flex-1">
+                  <div className="font-display text-xl leading-snug font-extrabold text-[var(--ink-kid)]">
+                    {title}
+                  </div>
+                  <div className="mt-0.5 text-sm font-semibold text-[var(--ink-muted)]">
+                    {subtitle}
+                  </div>
+                  {sessions > 0 && (
+                    <span
+                      className={`tabular-nums mt-2 inline-flex rounded-full px-2.5 py-0.5 text-[11px] font-extrabold ${pillClass}`}
+                    >
+                      Đã luyện {sessions} phiên
+                    </span>
+                  )}
                 </div>
-                <div className="mt-0.5 text-sm font-semibold text-[var(--ink-muted)]">
-                  {subtitle}
-                </div>
-                {sessions > 0 && (
-                  <span
-                    className={`tabular-nums mt-2 inline-flex rounded-full px-2.5 py-0.5 text-[11px] font-extrabold ${pillClass}`}
-                  >
-                    Đã luyện {sessions} phiên
-                  </span>
-                )}
-              </div>
-            </button>
-          );
-        })}
-      </section>
+              </button>
+            );
+          })}
+        </section>
+      )}
     </div>
   );
 }

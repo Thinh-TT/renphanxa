@@ -1,7 +1,5 @@
-import {
-  VN_AUDIO_BASE_PATH,
-  VN_AVAILABLE_AUDIO_IDS,
-} from './vietnamese/audioManifest';
+import { VN_AVAILABLE_AUDIO_IDS } from './vietnamese/audioManifest';
+import { getVnAudioUrl } from './vietnamese/audioPaths';
 
 let sharedAudioCtx: AudioContext | null = null;
 let sharedAudioEl: HTMLAudioElement | null = null;
@@ -222,7 +220,7 @@ function playStaticClip(
       }
       const el = sharedAudioEl;
       el.pause();
-      el.src = `${VN_AUDIO_BASE_PATH}/${clipId}.mp3`;
+      el.src = getVnAudioUrl(clipId);
       el.playbackRate = rate;
 
       const cleanup = () => {

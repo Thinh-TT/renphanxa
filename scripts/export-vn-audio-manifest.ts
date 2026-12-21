@@ -3,7 +3,16 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { VN_LEXICON } from '../src/engine/vietnamese/lexicon.ts';
 import {
+  PHONICS_CONTEXT_BANK,
+} from '../src/engine/vietnamese/phonics/contextBank.ts';
+import {
+  getValidOnsetsForRime,
+  PHONICS_RIMES,
+} from '../src/engine/vietnamese/phonics/phonicsCatalog.ts';
+import {
+  composeSyllable,
   rimeToAudioId,
+  syllableToPhonicsAudioId,
   VN_ONSET_READINGS,
   VN_TONE_META,
 } from '../src/engine/vietnamese/phonology.ts';
@@ -63,6 +72,33 @@ for (const sp of VN_SPELLING_BANK) {
 // 6. Sentences
 for (const sent of VN_SENTENCE_BANK) {
   addItem(sent.audioId, sent.fullSentence, 'sentence');
+}
+
+// 7. Phonics minimal-pair context targets & distractors (collision-free syl_<onset>_<rime>_<tone>)
+for (const entry of PHONICS_CONTEXT_BANK) {
+  for (const item of [entry.target, ...entry.distractors]) {
+    addItem(item.audioId, item.syllable, 'syllable');
+  }
+}
+
+// 8. Phonics Tiles lexicon syllables in collision-free format
+for (const entry of VN_LEXICON) {
+  if (entry.onset.trim()) {
+    const id = syllableToPhonicsAudioId(entry.onset, entry.rime, entry.tone);
+    addItem(id, entry.targetSyllable, 'syllable');
+  }
+}
+
+// 9. Complete Blending Wheel combinations (Package 4: all 51 rimes × all valid onsets × all allowed tones)
+for (const rimeMeta of PHONICS_RIMES) {
+  const onsets = getValidOnsetsForRime(rimeMeta.rime);
+  for (const onset of onsets) {
+    for (const tone of rimeMeta.allowedTones) {
+      const syllable = composeSyllable(onset.grapheme, rimeMeta.rime, tone);
+      const id = syllableToPhonicsAudioId(onset.grapheme, rimeMeta.rime, tone);
+      addItem(id, syllable, 'syllable');
+    }
+  }
 }
 
 const items = Array.from(itemsMap.values());

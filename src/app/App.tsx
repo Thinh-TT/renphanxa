@@ -1,3 +1,4 @@
+import { FullscreenButton } from '@/components/ui';
 import { HomeScreen } from '@/features/home/HomeScreen';
 import { ParentScreen } from '@/features/parent/ParentScreen';
 import { PlayScreen } from '@/features/play/PlayScreen';
@@ -48,6 +49,7 @@ export function App() {
           <ParentScreen onBack={() => setRoute('home')} />
         )}
       </main>
+      <FullscreenButton />
     </div>
   );
 }

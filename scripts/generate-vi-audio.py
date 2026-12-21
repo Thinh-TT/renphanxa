@@ -64,6 +64,43 @@ AUDITION_CLIP_IDS = [
 ]
 
 SHORT_CATEGORIES = {"onset", "rime", "syllable"}
+PHONICS_TONES = {"ngang", "sac", "huyen", "hoi", "nga", "nang"}
+
+
+def clip_relative_path(cid: str) -> Path:
+    """Deterministic subdirectory mapping matching src/engine/vietnamese/audioPaths.ts."""
+    if cid.startswith("onset_"):
+        return Path("onsets") / f"{cid}.mp3"
+    if cid.startswith("rime_"):
+        return Path("rimes") / f"{cid}.mp3"
+    if cid.startswith("tone_"):
+        return Path("tones") / f"{cid}.mp3"
+    if cid.startswith("word_"):
+        return Path("words") / f"{cid}.mp3"
+    if cid.startswith("sent_"):
+        return Path("sentences") / f"{cid}.mp3"
+    if cid.startswith("spell_"):
+        return Path("spelling") / f"{cid}.mp3"
+    if cid.startswith("syl_"):
+        parts = cid.split("_")
+        if len(parts) == 4 and parts[3] in PHONICS_TONES:
+            return Path("syllables") / parts[2] / f"{cid}.mp3"
+        return Path("syllables") / "legacy" / f"{cid}.mp3"
+    return Path("misc") / f"{cid}.mp3"
+
+
+def migrate_flat_mp3s() -> int:
+    """Moves any legacy flat public/audio/vi-south/*.mp3 files into their organized subdirectories."""
+    moved = 0
+    for flat_path in list(OUT_MP3_DIR.glob("*.mp3")):
+        target_path = OUT_MP3_DIR / clip_relative_path(flat_path.stem)
+        target_path.parent.mkdir(parents=True, exist_ok=True)
+        if not target_path.exists():
+            shutil.move(str(flat_path), str(target_path))
+            moved += 1
+        elif flat_path.stat().st_size == target_path.stat().st_size:
+            flat_path.unlink()
+    return moved
 
 
 def slugify_voice(name: str) -> str:
@@ -474,6 +511,9 @@ def main() -> int:
     ensure_espeak_env()
     TMP_WAV_DIR.mkdir(parents=True, exist_ok=True)
     OUT_MP3_DIR.mkdir(parents=True, exist_ok=True)
+    migrated_count = migrate_flat_mp3s()
+    if migrated_count:
+        print(f"Migrated {migrated_count} existing flat MP3 files into organized subdirectories.")
 
     all_items: list[dict[str, str]] = json.loads(ITEMS_JSON.read_text(encoding="utf-8"))
     overrides = load_overrides()
@@ -503,9 +543,11 @@ def main() -> int:
     flagged: list[str] = []
     total = len(items)
 
+    generated_since_checkpoint = 0
     for idx, item in enumerate(items, start=1):
         cid = item["id"]
-        mp3_path = OUT_MP3_DIR / f"{cid}.mp3"
+        mp3_path = OUT_MP3_DIR / clip_relative_path(cid)
+        mp3_path.parent.mkdir(parents=True, exist_ok=True)
         if mp3_path.exists() and not args.force and mp3_path.stat().st_size > 500:
             continue
 
@@ -539,9 +581,16 @@ def main() -> int:
             }
         )
         status = "OK" if ok else "SHORT!"
-        print(f"[{idx}/{total}] {status:<6} {mp3_path.name:<28} {dur:.2f}s  {size_kb:.1f}KB  ({item['text']})")
+        print(f"[{idx}/{total}] {status:<6} {mp3_path.name:<28} {dur:.2f}s  {size_kb:.1f}KB  ({item['text']})", flush=True)
 
-    all_mp3_ids = [p.stem for p in OUT_MP3_DIR.glob("*.mp3") if p.stat().st_size > 500]
+        generated_since_checkpoint += 1
+        if generated_since_checkpoint >= 500:
+            checkpoint_ids = [p.stem for p in OUT_MP3_DIR.rglob("*.mp3") if p.stat().st_size > 500]
+            write_manifest_ts(checkpoint_ids)
+            generated_since_checkpoint = 0
+
+    all_mp3_paths = [p for p in OUT_MP3_DIR.rglob("*.mp3") if p.stat().st_size > 500]
+    all_mp3_ids = [p.stem for p in all_mp3_paths]
     write_manifest_ts(all_mp3_ids)
     write_readme(
         all_items,
@@ -566,7 +615,7 @@ def main() -> int:
         encoding="utf-8",
     )
 
-    total_mb = sum((OUT_MP3_DIR / f"{i}.mp3").stat().st_size for i in all_mp3_ids) / (1024 * 1024)
+    total_mb = sum(p.stat().st_size for p in all_mp3_paths) / (1024 * 1024)
     print(
         f"Done. Active manifest clips: {len(all_mp3_ids)} ({total_mb:.2f} MB total). "
         f"Flagged short: {len(flagged)}"
